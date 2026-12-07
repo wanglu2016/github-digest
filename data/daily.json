@@ -1,0 +1,647 @@
+{
+  "generated_at": "2026-12-07T04:39:29.762923Z",
+  "user": "wanglu2016",
+  "following_count": 10,
+  "successful_count": 10,
+  "errors": [],
+  "possibly_truncated_users": [
+    "hax",
+    "dbourdeau",
+    "DeanChensj",
+    "thejesh23"
+  ],
+  "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
+  "window_start": "2026-12-06T04:39:29.762923Z",
+  "days": 1,
+  "candidate_count": 20,
+  "candidates": [
+    {
+      "repo": "thejesh23/sigdrift",
+      "url": "https://github.com/thejesh23/sigdrift",
+      "score": 7,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "push",
+        "release",
+        "star"
+      ],
+      "last_activity": "2026-12-06T20:01:01Z",
+      "event_count": 37,
+      "evidence": [
+        {
+          "id": "22467851299",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "release",
+          "at": "2026-12-06T20:01:01Z",
+          "detail": "v0.9.1"
+        },
+        {
+          "id": "29376710591",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-06T20:00:59Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "22456411568",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "release",
+          "at": "2026-12-06T16:44:03Z",
+          "detail": "v0.9.0"
+        },
+        {
+          "id": "29356277583",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-06T16:05:27Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29370729159",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-06T15:23:10Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29374838399",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-06T15:20:36Z",
+          "detail": "refs/heads/golden-corpus"
+        },
+        {
+          "id": "22450582548",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "release",
+          "at": "2026-12-06T15:03:57Z",
+          "detail": "v0.8.0"
+        },
+        {
+          "id": "29350363454",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-06T15:03:55Z",
+          "detail": "refs/heads/main"
+        }
+      ]
+    },
+    {
+      "repo": "GoogleCloudPlatform/knowledge-compiler",
+      "url": "https://github.com/GoogleCloudPlatform/knowledge-compiler",
+      "score": 4,
+      "actors": [
+        "Evostructs"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-07T01:47:05Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "22488333169",
+          "actor": "Evostructs",
+          "repo": "GoogleCloudPlatform/knowledge-compiler",
+          "type": "star",
+          "at": "2026-12-07T01:47:05Z"
+        }
+      ]
+    },
+    {
+      "repo": "gitpython-developers/GitPython",
+      "url": "https://github.com/gitpython-developers/GitPython",
+      "score": 4,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-06T21:30:24Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "22473083213",
+          "actor": "thejesh23",
+          "repo": "gitpython-developers/GitPython",
+          "type": "star",
+          "at": "2026-12-06T21:30:24Z"
+        }
+      ]
+    },
+    {
+      "repo": "libracoder/kiri",
+      "url": "https://github.com/libracoder/kiri",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-06T22:19:52Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "22475954308",
+          "actor": "thejesh23",
+          "repo": "libracoder/kiri",
+          "type": "fork",
+          "at": "2026-12-06T22:19:52Z",
+          "detail": "thejesh23/kiri"
+        }
+      ]
+    },
+    {
+      "repo": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-06T22:13:32Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "22475594048",
+          "actor": "thejesh23",
+          "repo": "debpalash/VoiceStudio",
+          "type": "fork",
+          "at": "2026-12-06T22:13:32Z",
+          "detail": "thejesh23/VoiceStudio"
+        }
+      ]
+    },
+    {
+      "repo": "rtk-ai/rtk",
+      "url": "https://github.com/rtk-ai/rtk",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-06T22:12:33Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "22475537991",
+          "actor": "thejesh23",
+          "repo": "rtk-ai/rtk",
+          "type": "fork",
+          "at": "2026-12-06T22:12:33Z",
+          "detail": "thejesh23/rtk"
+        }
+      ]
+    },
+    {
+      "repo": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-06T21:57:57Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "22474680691",
+          "actor": "thejesh23",
+          "repo": "bytedance/deer-flow",
+          "type": "fork",
+          "at": "2026-12-06T21:57:57Z",
+          "detail": "thejesh23/deer-flow"
+        }
+      ]
+    },
+    {
+      "repo": "langgenius/dify",
+      "url": "https://github.com/langgenius/dify",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-06T21:47:54Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "22474108959",
+          "actor": "thejesh23",
+          "repo": "langgenius/dify",
+          "type": "fork",
+          "at": "2026-12-06T21:47:54Z",
+          "detail": "thejesh23/dify"
+        }
+      ]
+    },
+    {
+      "repo": "mui/material-ui",
+      "url": "https://github.com/mui/material-ui",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-06T21:47:36Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "22474096099",
+          "actor": "thejesh23",
+          "repo": "mui/material-ui",
+          "type": "fork",
+          "at": "2026-12-06T21:47:36Z",
+          "detail": "thejesh23/material-ui"
+        }
+      ]
+    },
+    {
+      "repo": "ag2ai/faststream",
+      "url": "https://github.com/ag2ai/faststream",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-06T14:09:31Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "22447509531",
+          "actor": "thejesh23",
+          "repo": "ag2ai/faststream",
+          "type": "fork",
+          "at": "2026-12-06T14:09:31Z",
+          "detail": "thejesh23/faststream"
+        }
+      ]
+    },
+    {
+      "repo": "pyserial/pyserial",
+      "url": "https://github.com/pyserial/pyserial",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-06T09:30:17Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "22433216907",
+          "actor": "thejesh23",
+          "repo": "pyserial/pyserial",
+          "type": "fork",
+          "at": "2026-12-06T09:30:17Z",
+          "detail": "thejesh23/pyserial"
+        }
+      ]
+    },
+    {
+      "repo": "h5py/h5py",
+      "url": "https://github.com/h5py/h5py",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-06T09:30:01Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "22433203557",
+          "actor": "thejesh23",
+          "repo": "h5py/h5py",
+          "type": "fork",
+          "at": "2026-12-06T09:30:01Z",
+          "detail": "thejesh23/h5py"
+        }
+      ]
+    },
+    {
+      "repo": "aio-libs/aiohttp",
+      "url": "https://github.com/aio-libs/aiohttp",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-06T09:16:48Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "22432572830",
+          "actor": "thejesh23",
+          "repo": "aio-libs/aiohttp",
+          "type": "fork",
+          "at": "2026-12-06T09:16:48Z",
+          "detail": "thejesh23/aiohttp"
+        }
+      ]
+    },
+    {
+      "repo": "pyca/cryptography",
+      "url": "https://github.com/pyca/cryptography",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-06T07:36:24Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "22427950101",
+          "actor": "thejesh23",
+          "repo": "pyca/cryptography",
+          "type": "fork",
+          "at": "2026-12-06T07:36:24Z",
+          "detail": "thejesh23/cryptography"
+        }
+      ]
+    },
+    {
+      "repo": "dbourdeau/cyphersolver",
+      "url": "https://github.com/dbourdeau/cyphersolver",
+      "score": 1,
+      "actors": [
+        "dbourdeau"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2026-12-07T00:44:17Z",
+      "event_count": 19,
+      "evidence": [
+        {
+          "id": "29379130643",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-07T00:44:17Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29380545912",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-06T22:33:34Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29379184499",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-06T20:30:35Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29346535596",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-06T18:26:43Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29360979190",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-06T18:05:37Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29355120221",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-06T18:02:57Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29341876938",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-06T17:39:33Z",
+          "detail": "refs/heads/owed17-W2"
+        },
+        {
+          "id": "29382350494",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-06T17:31:15Z",
+          "detail": "refs/heads/main"
+        }
+      ]
+    },
+    {
+      "repo": "thejesh23/VoiceStudio",
+      "url": "https://github.com/thejesh23/VoiceStudio",
+      "score": 1,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2026-12-06T22:40:44Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "29369682194",
+          "actor": "thejesh23",
+          "repo": "thejesh23/VoiceStudio",
+          "type": "push",
+          "at": "2026-12-06T22:40:44Z",
+          "detail": "refs/heads/fix/omnivoice-punctuation-literals"
+        }
+      ]
+    },
+    {
+      "repo": "DeanChensj/jiangshan-map",
+      "url": "https://github.com/DeanChensj/jiangshan-map",
+      "score": 1,
+      "actors": [
+        "DeanChensj"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2026-12-06T16:47:53Z",
+      "event_count": 7,
+      "evidence": [
+        {
+          "id": "29336956925",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-06T16:47:53Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29354689972",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-06T15:48:38Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29372533259",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-06T15:00:08Z",
+          "detail": "refs/heads/fix/milestones-p0-polish"
+        },
+        {
+          "id": "29327702445",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-06T05:40:38Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29324568063",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-06T05:28:11Z",
+          "detail": "refs/heads/feat/sandtable-ux-p0"
+        },
+        {
+          "id": "29292123681",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-06T05:15:08Z",
+          "detail": "refs/heads/feat/person-kumarajiva-songtsen"
+        },
+        {
+          "id": "29325518372",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-06T05:08:54Z",
+          "detail": "refs/heads/main"
+        }
+      ]
+    },
+    {
+      "repo": "yxjsxy/jiangshan-map",
+      "url": "https://github.com/yxjsxy/jiangshan-map",
+      "score": 1,
+      "actors": [
+        "DeanChensj"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2026-12-06T15:46:43Z",
+      "event_count": 2,
+      "evidence": [
+        {
+          "id": "29331774477",
+          "actor": "DeanChensj",
+          "repo": "yxjsxy/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-06T15:46:43Z",
+          "detail": "refs/heads/codex/map-card-person-compare"
+        },
+        {
+          "id": "29351063588",
+          "actor": "DeanChensj",
+          "repo": "yxjsxy/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-06T15:11:20Z",
+          "detail": "refs/heads/codex/map-card-person-compare"
+        }
+      ]
+    },
+    {
+      "repo": "thejesh23/git-log-ai",
+      "url": "https://github.com/thejesh23/git-log-ai",
+      "score": 1,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2026-12-06T13:23:06Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "29341375447",
+          "actor": "thejesh23",
+          "repo": "thejesh23/git-log-ai",
+          "type": "push",
+          "at": "2026-12-06T13:23:06Z",
+          "detail": "refs/heads/main"
+        }
+      ]
+    },
+    {
+      "repo": "thejesh23/aiohttp",
+      "url": "https://github.com/thejesh23/aiohttp",
+      "score": 1,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2026-12-06T09:17:16Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "29313669866",
+          "actor": "thejesh23",
+          "repo": "thejesh23/aiohttp",
+          "type": "push",
+          "at": "2026-12-06T09:17:16Z",
+          "detail": "refs/heads/docs-param-names"
+        }
+      ]
+    }
+  ]
+}

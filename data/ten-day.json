@@ -1,0 +1,686 @@
+{
+  "generated_at": "2026-12-07T04:39:29.762923Z",
+  "user": "wanglu2016",
+  "following_count": 10,
+  "successful_count": 10,
+  "errors": [],
+  "possibly_truncated_users": [
+    "hax",
+    "dbourdeau",
+    "DeanChensj",
+    "thejesh23"
+  ],
+  "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
+  "window_start": "2026-11-27T04:39:29.762923Z",
+  "days": 10,
+  "candidate_count": 69,
+  "candidates": [
+    {
+      "repo": "thejesh23/sigdrift",
+      "url": "https://github.com/thejesh23/sigdrift",
+      "score": 7,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "push",
+        "release",
+        "star"
+      ],
+      "last_activity": "2026-12-06T20:01:01Z",
+      "event_count": 37,
+      "evidence": [
+        {
+          "id": "22467851299",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "release",
+          "at": "2026-12-06T20:01:01Z",
+          "detail": "v0.9.1"
+        },
+        {
+          "id": "29376710591",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-06T20:00:59Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "22456411568",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "release",
+          "at": "2026-12-06T16:44:03Z",
+          "detail": "v0.9.0"
+        },
+        {
+          "id": "29356277583",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-06T16:05:27Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29370729159",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-06T15:23:10Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29374838399",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-06T15:20:36Z",
+          "detail": "refs/heads/golden-corpus"
+        },
+        {
+          "id": "22450582548",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "release",
+          "at": "2026-12-06T15:03:57Z",
+          "detail": "v0.8.0"
+        },
+        {
+          "id": "29350363454",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-06T15:03:55Z",
+          "detail": "refs/heads/main"
+        }
+      ]
+    },
+    {
+      "repo": "DeanChensj/jiangshan-map",
+      "url": "https://github.com/DeanChensj/jiangshan-map",
+      "score": 6,
+      "actors": [
+        "DeanChensj"
+      ],
+      "types": [
+        "push",
+        "release"
+      ],
+      "last_activity": "2026-12-06T16:47:53Z",
+      "event_count": 64,
+      "evidence": [
+        {
+          "id": "29336956925",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-06T16:47:53Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29354689972",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-06T15:48:38Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29372533259",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-06T15:00:08Z",
+          "detail": "refs/heads/fix/milestones-p0-polish"
+        },
+        {
+          "id": "29327702445",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-06T05:40:38Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29324568063",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-06T05:28:11Z",
+          "detail": "refs/heads/feat/sandtable-ux-p0"
+        },
+        {
+          "id": "29292123681",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-06T05:15:08Z",
+          "detail": "refs/heads/feat/person-kumarajiva-songtsen"
+        },
+        {
+          "id": "29325518372",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-06T05:08:54Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29385105686",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-05T12:00:08Z",
+          "detail": "refs/heads/main"
+        }
+      ]
+    },
+    {
+      "repo": "GoogleCloudPlatform/knowledge-compiler",
+      "url": "https://github.com/GoogleCloudPlatform/knowledge-compiler",
+      "score": 4,
+      "actors": [
+        "Evostructs"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-07T01:47:05Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "22488333169",
+          "actor": "Evostructs",
+          "repo": "GoogleCloudPlatform/knowledge-compiler",
+          "type": "star",
+          "at": "2026-12-07T01:47:05Z"
+        }
+      ]
+    },
+    {
+      "repo": "gitpython-developers/GitPython",
+      "url": "https://github.com/gitpython-developers/GitPython",
+      "score": 4,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-06T21:30:24Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "22473083213",
+          "actor": "thejesh23",
+          "repo": "gitpython-developers/GitPython",
+          "type": "star",
+          "at": "2026-12-06T21:30:24Z"
+        }
+      ]
+    },
+    {
+      "repo": "google-deepmind/formal-papers",
+      "url": "https://github.com/google-deepmind/formal-papers",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-06T00:36:48Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "22409257003",
+          "actor": "alreadydone",
+          "repo": "google-deepmind/formal-papers",
+          "type": "star",
+          "at": "2026-12-06T00:36:48Z"
+        }
+      ]
+    },
+    {
+      "repo": "kim-em/exotic-s4",
+      "url": "https://github.com/kim-em/exotic-s4",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-05T14:17:15Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "22375877721",
+          "actor": "alreadydone",
+          "repo": "kim-em/exotic-s4",
+          "type": "star",
+          "at": "2026-12-05T14:17:15Z"
+        }
+      ]
+    },
+    {
+      "repo": "nisarg89/Lean",
+      "url": "https://github.com/nisarg89/Lean",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-04T04:47:42Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "22225780221",
+          "actor": "alreadydone",
+          "repo": "nisarg89/Lean",
+          "type": "star",
+          "at": "2026-12-04T04:47:42Z"
+        }
+      ]
+    },
+    {
+      "repo": "citrolabs/ego-lite",
+      "url": "https://github.com/citrolabs/ego-lite",
+      "score": 4,
+      "actors": [
+        "Evostructs"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-03T11:39:21Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "22127092087",
+          "actor": "Evostructs",
+          "repo": "citrolabs/ego-lite",
+          "type": "star",
+          "at": "2026-12-03T11:39:21Z"
+        }
+      ]
+    },
+    {
+      "repo": "hodge-computer/statement",
+      "url": "https://github.com/hodge-computer/statement",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-03T10:10:19Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "22118688764",
+          "actor": "alreadydone",
+          "repo": "hodge-computer/statement",
+          "type": "star",
+          "at": "2026-12-03T10:10:19Z"
+        }
+      ]
+    },
+    {
+      "repo": "CuriousLearner/python-docs-hi-in",
+      "url": "https://github.com/CuriousLearner/python-docs-hi-in",
+      "score": 4,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-03T06:57:27Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "22101147342",
+          "actor": "thejesh23",
+          "repo": "CuriousLearner/python-docs-hi-in",
+          "type": "star",
+          "at": "2026-12-03T06:57:27Z"
+        }
+      ]
+    },
+    {
+      "repo": "long-mathematics/grand-riemann-hypothesis",
+      "url": "https://github.com/long-mathematics/grand-riemann-hypothesis",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-02T19:47:46Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "22038342335",
+          "actor": "alreadydone",
+          "repo": "long-mathematics/grand-riemann-hypothesis",
+          "type": "star",
+          "at": "2026-12-02T19:47:46Z"
+        }
+      ]
+    },
+    {
+      "repo": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "score": 4,
+      "actors": [
+        "Evostructs"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-02T09:08:13Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "21981242228",
+          "actor": "Evostructs",
+          "repo": "google-gemini/demolab",
+          "type": "star",
+          "at": "2026-12-02T09:08:13Z"
+        }
+      ]
+    },
+    {
+      "repo": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "score": 4,
+      "actors": [
+        "zzzs"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-02T08:36:52Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "21978229396",
+          "actor": "zzzs",
+          "repo": "elementalsouls/Claude-BugHunter",
+          "type": "star",
+          "at": "2026-12-02T08:36:52Z"
+        }
+      ]
+    },
+    {
+      "repo": "SkidanovAlex/leaneval-deepseek",
+      "url": "https://github.com/SkidanovAlex/leaneval-deepseek",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-02T05:03:28Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "21960469189",
+          "actor": "alreadydone",
+          "repo": "SkidanovAlex/leaneval-deepseek",
+          "type": "star",
+          "at": "2026-12-02T05:03:28Z"
+        }
+      ]
+    },
+    {
+      "repo": "AxiomMath/LeanEval-solutions",
+      "url": "https://github.com/AxiomMath/LeanEval-solutions",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-01T22:30:58Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "21928223528",
+          "actor": "alreadydone",
+          "repo": "AxiomMath/LeanEval-solutions",
+          "type": "star",
+          "at": "2026-12-01T22:30:58Z"
+        }
+      ]
+    },
+    {
+      "repo": "wildfew/five-point-sphere-energy",
+      "url": "https://github.com/wildfew/five-point-sphere-energy",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-01T21:29:25Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "21921993113",
+          "actor": "alreadydone",
+          "repo": "wildfew/five-point-sphere-energy",
+          "type": "star",
+          "at": "2026-12-01T21:29:25Z"
+        }
+      ]
+    },
+    {
+      "repo": "EAGzzyCSL/diy-your-desk-vibe-mic",
+      "url": "https://github.com/EAGzzyCSL/diy-your-desk-vibe-mic",
+      "score": 4,
+      "actors": [
+        "hax"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-01T13:53:01Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "21871382301",
+          "actor": "hax",
+          "repo": "EAGzzyCSL/diy-your-desk-vibe-mic",
+          "type": "star",
+          "at": "2026-12-01T13:53:01Z"
+        }
+      ]
+    },
+    {
+      "repo": "SShiRkiT/dsh-orchestrator",
+      "url": "https://github.com/SShiRkiT/dsh-orchestrator",
+      "score": 4,
+      "actors": [
+        "hax"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-01T13:11:46Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "21867028909",
+          "actor": "hax",
+          "repo": "SShiRkiT/dsh-orchestrator",
+          "type": "star",
+          "at": "2026-12-01T13:11:46Z"
+        }
+      ]
+    },
+    {
+      "repo": "murbard/hoskison_preimage",
+      "url": "https://github.com/murbard/hoskison_preimage",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-01T11:58:12Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "21859761737",
+          "actor": "alreadydone",
+          "repo": "murbard/hoskison_preimage",
+          "type": "star",
+          "at": "2026-12-01T11:58:12Z"
+        }
+      ]
+    },
+    {
+      "repo": "flatsurf/surface-dynamics",
+      "url": "https://github.com/flatsurf/surface-dynamics",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-11-30T21:04:03Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "21783489420",
+          "actor": "alreadydone",
+          "repo": "flatsurf/surface-dynamics",
+          "type": "star",
+          "at": "2026-11-30T21:04:03Z"
+        }
+      ]
+    },
+    {
+      "repo": "LR-UK/ClassifyingMCWD",
+      "url": "https://github.com/LR-UK/ClassifyingMCWD",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-11-30T16:45:52Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "21756012379",
+          "actor": "alreadydone",
+          "repo": "LR-UK/ClassifyingMCWD",
+          "type": "star",
+          "at": "2026-11-30T16:45:52Z"
+        }
+      ]
+    },
+    {
+      "repo": "AxiomMath/erh-preprint",
+      "url": "https://github.com/AxiomMath/erh-preprint",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-11-30T04:42:24Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "21690446699",
+          "actor": "alreadydone",
+          "repo": "AxiomMath/erh-preprint",
+          "type": "star",
+          "at": "2026-11-30T04:42:24Z"
+        }
+      ]
+    },
+    {
+      "repo": "finndoolan-m/rh-lindelof",
+      "url": "https://github.com/finndoolan-m/rh-lindelof",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-11-30T04:42:14Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "21690437660",
+          "actor": "alreadydone",
+          "repo": "finndoolan-m/rh-lindelof",
+          "type": "star",
+          "at": "2026-11-30T04:42:14Z"
+        }
+      ]
+    },
+    {
+      "repo": "ruanyf/library",
+      "url": "https://github.com/ruanyf/library",
+      "score": 4,
+      "actors": [
+        "ruanyf"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-11-30T03:03:59Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "21684548010",
+          "actor": "ruanyf",
+          "repo": "ruanyf/library",
+          "type": "star",
+          "at": "2026-11-30T03:03:59Z"
+        }
+      ]
+    },
+    {
+      "repo": "LuminaBench/solved-conjectures",
+      "url": "https://github.com/LuminaBench/solved-conjectures",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-11-29T20:41:01Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "21664106324",
+          "actor": "alreadydone",
+          "repo": "LuminaBench/solved-conjectures",
+          "type": "star",
+          "at": "2026-11-29T20:41:01Z"
+        }
+      ]
+    }
+  ]
+}
