@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:34:12.303272Z",
+  "generated_at": "2026-12-08T08:13:41.324578Z",
   "user": "wanglu2016",
   "following_count": 10,
   "successful_count": 10,
@@ -11,7 +11,7 @@
     "thejesh23"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-11-28T00:34:12.303272Z",
+  "window_start": "2026-11-28T08:13:41.324578Z",
   "days": 10,
   "candidate_count": 71,
   "candidates": [
@@ -28,7 +28,7 @@
         "star"
       ],
       "last_activity": "2026-12-06T20:01:01Z",
-      "event_count": 42,
+      "event_count": 45,
       "evidence": [
         {
           "id": "22467851299",
@@ -108,7 +108,7 @@
         "release"
       ],
       "last_activity": "2026-12-07T09:29:45Z",
-      "event_count": 76,
+      "event_count": 78,
       "evidence": [
         {
           "id": "29429295403",
