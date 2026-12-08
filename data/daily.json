@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T08:13:41.324578Z",
+  "generated_at": "2026-12-08T22:27:12.589282Z",
   "user": "wanglu2016",
   "following_count": 10,
   "successful_count": 10,
@@ -11,10 +11,190 @@
     "thejesh23"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-07T08:13:41.324578Z",
+  "window_start": "2026-12-07T22:27:12.589282Z",
   "days": 1,
-  "candidate_count": 7,
+  "candidate_count": 20,
   "candidates": [
+    {
+      "repo": "thejesh23/sigdrift",
+      "url": "https://github.com/thejesh23/sigdrift",
+      "score": 6,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "push",
+        "release"
+      ],
+      "last_activity": "2026-12-08T09:52:15Z",
+      "event_count": 4,
+      "evidence": [
+        {
+          "id": "22665127682",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "release",
+          "at": "2026-12-08T09:52:15Z",
+          "detail": "v0.10.0"
+        },
+        {
+          "id": "29545243800",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-08T03:45:28Z",
+          "detail": "refs/heads/docs-and-minors"
+        },
+        {
+          "id": "29548083749",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-08T02:44:17Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29531270348",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-07T23:41:21Z",
+          "detail": "refs/heads/ci-safety"
+        }
+      ]
+    },
+    {
+      "repo": "CBirkbeck/resolutionOfSingularities",
+      "url": "https://github.com/CBirkbeck/resolutionOfSingularities",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-08T14:31:29Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "22693023052",
+          "actor": "alreadydone",
+          "repo": "CBirkbeck/resolutionOfSingularities",
+          "type": "star",
+          "at": "2026-12-08T14:31:29Z"
+        }
+      ]
+    },
+    {
+      "repo": "riccardobrasca/statements_12_07",
+      "url": "https://github.com/riccardobrasca/statements_12_07",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-08T14:23:54Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "22692231555",
+          "actor": "alreadydone",
+          "repo": "riccardobrasca/statements_12_07",
+          "type": "star",
+          "at": "2026-12-08T14:23:54Z"
+        }
+      ]
+    },
+    {
+      "repo": "lean-dojo/SymLean",
+      "url": "https://github.com/lean-dojo/SymLean",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-08T14:16:51Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "22691507738",
+          "actor": "alreadydone",
+          "repo": "lean-dojo/SymLean",
+          "type": "star",
+          "at": "2026-12-08T14:16:51Z"
+        }
+      ]
+    },
+    {
+      "repo": "lean-dojo/PDEAtlas",
+      "url": "https://github.com/lean-dojo/PDEAtlas",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-08T14:16:51Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "22691505331",
+          "actor": "alreadydone",
+          "repo": "lean-dojo/PDEAtlas",
+          "type": "star",
+          "at": "2026-12-08T14:16:51Z"
+        }
+      ]
+    },
+    {
+      "repo": "lean-dojo/BlowupZoo",
+      "url": "https://github.com/lean-dojo/BlowupZoo",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-08T14:16:51Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "22691507085",
+          "actor": "alreadydone",
+          "repo": "lean-dojo/BlowupZoo",
+          "type": "star",
+          "at": "2026-12-08T14:16:51Z"
+        }
+      ]
+    },
+    {
+      "repo": "princeanand099/LinearIndependenceLog2Pi2",
+      "url": "https://github.com/princeanand099/LinearIndependenceLog2Pi2",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-08T12:41:21Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "22681672239",
+          "actor": "alreadydone",
+          "repo": "princeanand099/LinearIndependenceLog2Pi2",
+          "type": "star",
+          "at": "2026-12-08T12:41:21Z"
+        }
+      ]
+    },
     {
       "repo": "CraigVG/roman-letters-network",
       "url": "https://github.com/CraigVG/roman-letters-network",
@@ -38,90 +218,163 @@
       ]
     },
     {
-      "repo": "apgoucher/z2_eq_bm4",
-      "url": "https://github.com/apgoucher/z2_eq_bm4",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-07T19:31:34Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "22587137590",
-          "actor": "alreadydone",
-          "repo": "apgoucher/z2_eq_bm4",
-          "type": "star",
-          "at": "2026-12-07T19:31:34Z"
-        }
-      ]
-    },
-    {
-      "repo": "manolesc/ExoticFourSphere",
-      "url": "https://github.com/manolesc/ExoticFourSphere",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-07T18:45:05Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "22582496339",
-          "actor": "alreadydone",
-          "repo": "manolesc/ExoticFourSphere",
-          "type": "star",
-          "at": "2026-12-07T18:45:05Z"
-        }
-      ]
-    },
-    {
-      "repo": "sphinx-contrib/sphinx-lint",
-      "url": "https://github.com/sphinx-contrib/sphinx-lint",
-      "score": 4,
+      "repo": "apache/echarts",
+      "url": "https://github.com/apache/echarts",
+      "score": 3,
       "actors": [
         "thejesh23"
       ],
       "types": [
-        "star"
+        "fork"
       ],
-      "last_activity": "2026-12-07T14:50:42Z",
+      "last_activity": "2026-12-08T19:03:10Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "22555126298",
+          "id": "22723850657",
           "actor": "thejesh23",
-          "repo": "sphinx-contrib/sphinx-lint",
-          "type": "star",
-          "at": "2026-12-07T14:50:42Z"
+          "repo": "apache/echarts",
+          "type": "fork",
+          "at": "2026-12-08T19:03:10Z",
+          "detail": "thejesh23/echarts"
         }
       ]
     },
     {
-      "repo": "starx237/readable-ai-writing",
-      "url": "https://github.com/starx237/readable-ai-writing",
-      "score": 4,
+      "repo": "tesseract-ocr/tesseract",
+      "url": "https://github.com/tesseract-ocr/tesseract",
+      "score": 3,
       "actors": [
-        "hax"
+        "thejesh23"
       ],
       "types": [
-        "star"
+        "fork"
       ],
-      "last_activity": "2026-12-07T12:37:18Z",
+      "last_activity": "2026-12-08T19:03:03Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "22541664228",
-          "actor": "hax",
-          "repo": "starx237/readable-ai-writing",
-          "type": "star",
-          "at": "2026-12-07T12:37:18Z"
+          "id": "22723835590",
+          "actor": "thejesh23",
+          "repo": "tesseract-ocr/tesseract",
+          "type": "fork",
+          "at": "2026-12-08T19:03:03Z",
+          "detail": "thejesh23/tesseract"
+        }
+      ]
+    },
+    {
+      "repo": "sveltejs/svelte",
+      "url": "https://github.com/sveltejs/svelte",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-08T19:02:52Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "22723815515",
+          "actor": "thejesh23",
+          "repo": "sveltejs/svelte",
+          "type": "fork",
+          "at": "2026-12-08T19:02:52Z",
+          "detail": "thejesh23/svelte"
+        }
+      ]
+    },
+    {
+      "repo": "coder/code-server",
+      "url": "https://github.com/coder/code-server",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-08T19:02:28Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "22723773502",
+          "actor": "thejesh23",
+          "repo": "coder/code-server",
+          "type": "fork",
+          "at": "2026-12-08T19:02:28Z",
+          "detail": "thejesh23/code-server"
+        }
+      ]
+    },
+    {
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-08T17:24:33Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "22712909860",
+          "actor": "thejesh23",
+          "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "type": "fork",
+          "at": "2026-12-08T17:24:33Z",
+          "detail": "thejesh23/ui-ux-pro-max-skill"
+        }
+      ]
+    },
+    {
+      "repo": "avelino/awesome-go",
+      "url": "https://github.com/avelino/awesome-go",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-08T12:15:00Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "22679040494",
+          "actor": "thejesh23",
+          "repo": "avelino/awesome-go",
+          "type": "fork",
+          "at": "2026-12-08T12:15:00Z",
+          "detail": "thejesh23/awesome-go"
+        }
+      ]
+    },
+    {
+      "repo": "ultraworkers/claw-code",
+      "url": "https://github.com/ultraworkers/claw-code",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-08T12:01:39Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "22677737516",
+          "actor": "thejesh23",
+          "repo": "ultraworkers/claw-code",
+          "type": "fork",
+          "at": "2026-12-08T12:01:39Z",
+          "detail": "thejesh23/claw-code"
         }
       ]
     },
@@ -135,48 +388,118 @@
       "types": [
         "push"
       ],
-      "last_activity": "2026-12-07T14:52:12Z",
-      "event_count": 5,
+      "last_activity": "2026-12-08T14:12:05Z",
+      "event_count": 7,
       "evidence": [
         {
-          "id": "29446297199",
+          "id": "29525477726",
           "actor": "dbourdeau",
           "repo": "dbourdeau/cyphersolver",
           "type": "push",
-          "at": "2026-12-07T14:52:12Z",
+          "at": "2026-12-08T14:12:05Z",
           "detail": "refs/heads/main"
         },
         {
-          "id": "29476094184",
+          "id": "29548265403",
           "actor": "dbourdeau",
           "repo": "dbourdeau/cyphersolver",
           "type": "push",
-          "at": "2026-12-07T14:47:45Z",
+          "at": "2026-12-08T04:20:47Z",
           "detail": "refs/heads/main"
         },
         {
-          "id": "29486162245",
+          "id": "29547971325",
           "actor": "dbourdeau",
           "repo": "dbourdeau/cyphersolver",
           "type": "push",
-          "at": "2026-12-07T14:37:30Z",
+          "at": "2026-12-08T04:17:45Z",
           "detail": "refs/heads/main"
         },
         {
-          "id": "29485560108",
+          "id": "29542316367",
           "actor": "dbourdeau",
           "repo": "dbourdeau/cyphersolver",
           "type": "push",
-          "at": "2026-12-07T14:12:12Z",
+          "at": "2026-12-08T03:12:01Z",
           "detail": "refs/heads/main"
         },
         {
-          "id": "29426523818",
+          "id": "29537496858",
           "actor": "dbourdeau",
           "repo": "dbourdeau/cyphersolver",
           "type": "push",
-          "at": "2026-12-07T12:32:43Z",
+          "at": "2026-12-08T00:45:04Z",
           "detail": "refs/heads/main"
+        },
+        {
+          "id": "29550503704",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-07T22:41:48Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29510774840",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-07T22:37:28Z",
+          "detail": "refs/heads/main"
+        }
+      ]
+    },
+    {
+      "repo": "thejesh23/FastGPT",
+      "url": "https://github.com/thejesh23/FastGPT",
+      "score": 1,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2026-12-08T12:41:18Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "29521075490",
+          "actor": "thejesh23",
+          "repo": "thejesh23/FastGPT",
+          "type": "push",
+          "at": "2026-12-08T12:41:18Z",
+          "detail": "refs/heads/fix/stream-think-end-tag"
+        }
+      ]
+    },
+    {
+      "repo": "thejesh23/hyperframes",
+      "url": "https://github.com/thejesh23/hyperframes",
+      "score": 1,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2026-12-08T12:31:28Z",
+      "event_count": 2,
+      "evidence": [
+        {
+          "id": "29519846363",
+          "actor": "thejesh23",
+          "repo": "thejesh23/hyperframes",
+          "type": "push",
+          "at": "2026-12-08T12:31:28Z",
+          "detail": "refs/heads/fix/r2hf-lint-skip-comments"
+        },
+        {
+          "id": "29519684061",
+          "actor": "thejesh23",
+          "repo": "thejesh23/hyperframes",
+          "type": "push",
+          "at": "2026-12-08T12:30:19Z",
+          "detail": "refs/heads/fix/carve-referenced-data-start"
         }
       ]
     },
@@ -190,24 +513,95 @@
       "types": [
         "push"
       ],
-      "last_activity": "2026-12-07T09:29:45Z",
-      "event_count": 2,
+      "last_activity": "2026-12-08T02:14:20Z",
+      "event_count": 8,
       "evidence": [
         {
-          "id": "29429295403",
+          "id": "29533082494",
           "actor": "DeanChensj",
           "repo": "DeanChensj/jiangshan-map",
           "type": "push",
-          "at": "2026-12-07T09:29:45Z",
+          "at": "2026-12-08T02:14:20Z",
+          "detail": "refs/heads/feat/more-menu-copy-link"
+        },
+        {
+          "id": "29536649365",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-08T02:12:10Z",
           "detail": "refs/heads/main"
         },
         {
-          "id": "29449353579",
+          "id": "29545162759",
           "actor": "DeanChensj",
           "repo": "DeanChensj/jiangshan-map",
           "type": "push",
-          "at": "2026-12-07T09:25:31Z",
-          "detail": "refs/heads/fix/ming-1642-songjin"
+          "at": "2026-12-08T02:11:20Z",
+          "detail": "refs/heads/feat/more-menu-copy-link"
+        },
+        {
+          "id": "29529246634",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-08T00:58:34Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29550976230",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-08T00:36:51Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29528774368",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-07T23:16:38Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29514276625",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-07T23:08:23Z",
+          "detail": "refs/heads/feat/more-menu-copy-link"
+        },
+        {
+          "id": "29516051476",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-07T22:54:14Z",
+          "detail": "refs/heads/main"
+        }
+      ]
+    },
+    {
+      "repo": "yxjsxy/jiangshan-map",
+      "url": "https://github.com/yxjsxy/jiangshan-map",
+      "score": 1,
+      "actors": [
+        "DeanChensj"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2026-12-07T23:12:29Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "29542686145",
+          "actor": "DeanChensj",
+          "repo": "yxjsxy/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-07T23:12:29Z",
+          "detail": "refs/heads/codex/su-shi-card-chronology"
         }
       ]
     }
