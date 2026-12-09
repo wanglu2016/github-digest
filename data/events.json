@@ -1,5 +1,51 @@
 [
   {
+    "id": "29589563940",
+    "actor": "DeanChensj",
+    "repo": "DeanChensj/jiangshan-map",
+    "type": "push",
+    "at": "2026-12-09T06:16:24Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "22782070919",
+    "actor": "alreadydone",
+    "repo": "google/gemini-math",
+    "type": "star",
+    "at": "2026-12-09T05:44:58Z"
+  },
+  {
+    "id": "29580987414",
+    "actor": "DeanChensj",
+    "repo": "DeanChensj/jiangshan-map",
+    "type": "push",
+    "at": "2026-12-09T04:55:14Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "22771294391",
+    "actor": "Evostructs",
+    "repo": "qarmin/czkawka",
+    "type": "star",
+    "at": "2026-12-09T03:21:07Z"
+  },
+  {
+    "id": "29587987066",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-08T20:51:22Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "29570946472",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-08T19:39:13Z",
+    "detail": "refs/heads/main"
+  },
+  {
     "id": "22723850657",
     "actor": "thejesh23",
     "repo": "apache/echarts",
@@ -32,12 +78,60 @@
     "detail": "thejesh23/code-server"
   },
   {
+    "id": "29574274626",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-08T18:57:11Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "29562069771",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-08T18:31:02Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "29561391282",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-08T18:25:44Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "29566111061",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-08T17:54:16Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "29556397505",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-08T17:48:02Z",
+    "detail": "refs/heads/main"
+  },
+  {
     "id": "22712909860",
     "actor": "thejesh23",
     "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
     "type": "fork",
     "at": "2026-12-08T17:24:33Z",
     "detail": "thejesh23/ui-ux-pro-max-skill"
+  },
+  {
+    "id": "29553133757",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-08T16:21:21Z",
+    "detail": "refs/heads/main"
   },
   {
     "id": "22693023052",
@@ -130,12 +224,100 @@
     "detail": "thejesh23/claw-code"
   },
   {
+    "id": "29586124655",
+    "actor": "thejesh23",
+    "repo": "thejesh23/material-ui",
+    "type": "push",
+    "at": "2026-12-08T10:26:24Z",
+    "detail": "refs/heads/fix/use-media-query-print-warning-production"
+  },
+  {
     "id": "22665127682",
     "actor": "thejesh23",
     "repo": "thejesh23/sigdrift",
     "type": "release",
     "at": "2026-12-08T09:52:15Z",
     "detail": "v0.10.0"
+  },
+  {
+    "id": "29582162418",
+    "actor": "thejesh23",
+    "repo": "thejesh23/sigdrift",
+    "type": "push",
+    "at": "2026-12-08T09:52:06Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "29587480864",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-08T05:21:18Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "29589777610",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-08T05:14:53Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "29586677265",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-08T05:13:54Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "29575303344",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-08T05:10:33Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "29586230899",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-08T04:50:28Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "29557186699",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-08T04:30:11Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "29585519853",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-08T04:24:45Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "29583599661",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-08T04:23:12Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "29556468391",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-08T04:21:45Z",
+    "detail": "refs/heads/main"
   },
   {
     "id": "29548265403",
@@ -154,12 +336,68 @@
     "detail": "refs/heads/main"
   },
   {
+    "id": "29580625799",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-08T04:13:49Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "29582040279",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-08T04:04:47Z",
+    "detail": "refs/heads/claude/round22-integration"
+  },
+  {
+    "id": "29581933494",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-08T04:03:20Z",
+    "detail": "refs/heads/claude/round22-integration"
+  },
+  {
+    "id": "29581026364",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-08T03:52:10Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "29553549016",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-08T03:48:57Z",
+    "detail": "refs/heads/main"
+  },
+  {
     "id": "29545243800",
     "actor": "thejesh23",
     "repo": "thejesh23/sigdrift",
     "type": "push",
     "at": "2026-12-08T03:45:28Z",
     "detail": "refs/heads/docs-and-minors"
+  },
+  {
+    "id": "29566796407",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-08T03:39:24Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "29574750565",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-08T03:12:29Z",
+    "detail": "refs/heads/main"
   },
   {
     "id": "29542316367",
@@ -175,6 +413,14 @@
     "repo": "thejesh23/sigdrift",
     "type": "push",
     "at": "2026-12-08T02:44:17Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "29572702402",
+    "actor": "DeanChensj",
+    "repo": "DeanChensj/jiangshan-map",
+    "type": "push",
+    "at": "2026-12-08T02:19:06Z",
     "detail": "refs/heads/main"
   },
   {
@@ -202,11 +448,35 @@
     "detail": "refs/heads/feat/more-menu-copy-link"
   },
   {
+    "id": "29569446271",
+    "actor": "DeanChensj",
+    "repo": "DeanChensj/jiangshan-map",
+    "type": "push",
+    "at": "2026-12-08T01:31:35Z",
+    "detail": "refs/heads/main"
+  },
+  {
     "id": "29529246634",
     "actor": "DeanChensj",
     "repo": "DeanChensj/jiangshan-map",
     "type": "push",
     "at": "2026-12-08T00:58:34Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "29565052147",
+    "actor": "DeanChensj",
+    "repo": "DeanChensj/jiangshan-map",
+    "type": "push",
+    "at": "2026-12-08T00:55:08Z",
+    "detail": "refs/heads/fix/qing-early-west-prefectures"
+  },
+  {
+    "id": "29564261280",
+    "actor": "DeanChensj",
+    "repo": "DeanChensj/jiangshan-map",
+    "type": "push",
+    "at": "2026-12-08T00:47:19Z",
     "detail": "refs/heads/main"
   },
   {
@@ -218,11 +488,35 @@
     "detail": "refs/heads/main"
   },
   {
+    "id": "29560548164",
+    "actor": "ruanyf",
+    "repo": "ruanyf/weekly",
+    "type": "push",
+    "at": "2026-12-08T00:43:11Z",
+    "detail": "refs/heads/master"
+  },
+  {
+    "id": "29563630946",
+    "actor": "thejesh23",
+    "repo": "thejesh23/sigdrift",
+    "type": "push",
+    "at": "2026-12-08T00:42:26Z",
+    "detail": "refs/heads/docs-and-minors"
+  },
+  {
     "id": "29550976230",
     "actor": "DeanChensj",
     "repo": "DeanChensj/jiangshan-map",
     "type": "push",
     "at": "2026-12-08T00:36:51Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "29588320001",
+    "actor": "DeanChensj",
+    "repo": "DeanChensj/jiangshan-map",
+    "type": "push",
+    "at": "2026-12-07T23:44:11Z",
     "detail": "refs/heads/main"
   },
   {
@@ -264,6 +558,14 @@
     "type": "push",
     "at": "2026-12-07T22:54:14Z",
     "detail": "refs/heads/main"
+  },
+  {
+    "id": "29582295230",
+    "actor": "DeanChensj",
+    "repo": "DeanChensj/jiangshan-map",
+    "type": "push",
+    "at": "2026-12-07T22:50:55Z",
+    "detail": "refs/heads/feat/seo-geo-p0"
   },
   {
     "id": "29550503704",

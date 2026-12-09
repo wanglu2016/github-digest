@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:27:12.589282Z",
+  "generated_at": "2026-12-09T07:42:05.125119Z",
   "user": "wanglu2016",
   "following_count": 10,
   "successful_count": 10,
@@ -11,9 +11,9 @@
     "thejesh23"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-11-28T22:27:12.589282Z",
+  "window_start": "2026-11-29T07:42:05.125119Z",
   "days": 10,
-  "candidate_count": 84,
+  "candidate_count": 85,
   "candidates": [
     {
       "repo": "thejesh23/sigdrift",
@@ -28,7 +28,7 @@
         "star"
       ],
       "last_activity": "2026-12-08T09:52:15Z",
-      "event_count": 52,
+      "event_count": 54,
       "evidence": [
         {
           "id": "22665127682",
@@ -37,6 +37,14 @@
           "type": "release",
           "at": "2026-12-08T09:52:15Z",
           "detail": "v0.10.0"
+        },
+        {
+          "id": "29582162418",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-08T09:52:06Z",
+          "detail": "refs/heads/main"
         },
         {
           "id": "29545243800",
@@ -53,6 +61,14 @@
           "type": "push",
           "at": "2026-12-08T02:44:17Z",
           "detail": "refs/heads/main"
+        },
+        {
+          "id": "29563630946",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-08T00:42:26Z",
+          "detail": "refs/heads/docs-and-minors"
         },
         {
           "id": "29531270348",
@@ -77,22 +93,6 @@
           "type": "push",
           "at": "2026-12-07T20:53:28Z",
           "detail": "refs/heads/main"
-        },
-        {
-          "id": "22467851299",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
-          "type": "release",
-          "at": "2026-12-06T20:01:01Z",
-          "detail": "v0.9.1"
-        },
-        {
-          "id": "29376710591",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
-          "type": "push",
-          "at": "2026-12-06T20:00:59Z",
-          "detail": "refs/heads/main"
         }
       ]
     },
@@ -107,9 +107,33 @@
         "push",
         "release"
       ],
-      "last_activity": "2026-12-08T02:14:20Z",
-      "event_count": 88,
+      "last_activity": "2026-12-09T06:16:24Z",
+      "event_count": 96,
       "evidence": [
+        {
+          "id": "29589563940",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-09T06:16:24Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29580987414",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-09T04:55:14Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29572702402",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-08T02:19:06Z",
+          "detail": "refs/heads/main"
+        },
         {
           "id": "29533082494",
           "actor": "DeanChensj",
@@ -135,44 +159,64 @@
           "detail": "refs/heads/feat/more-menu-copy-link"
         },
         {
+          "id": "29569446271",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-08T01:31:35Z",
+          "detail": "refs/heads/main"
+        },
+        {
           "id": "29529246634",
           "actor": "DeanChensj",
           "repo": "DeanChensj/jiangshan-map",
           "type": "push",
           "at": "2026-12-08T00:58:34Z",
           "detail": "refs/heads/main"
-        },
+        }
+      ]
+    },
+    {
+      "repo": "google/gemini-math",
+      "url": "https://github.com/google/gemini-math",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-09T05:44:58Z",
+      "event_count": 1,
+      "evidence": [
         {
-          "id": "29550976230",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-08T00:36:51Z",
-          "detail": "refs/heads/main"
-        },
+          "id": "22782070919",
+          "actor": "alreadydone",
+          "repo": "google/gemini-math",
+          "type": "star",
+          "at": "2026-12-09T05:44:58Z"
+        }
+      ]
+    },
+    {
+      "repo": "qarmin/czkawka",
+      "url": "https://github.com/qarmin/czkawka",
+      "score": 4,
+      "actors": [
+        "Evostructs"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-09T03:21:07Z",
+      "event_count": 1,
+      "evidence": [
         {
-          "id": "29528774368",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-07T23:16:38Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "29514276625",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-07T23:08:23Z",
-          "detail": "refs/heads/feat/more-menu-copy-link"
-        },
-        {
-          "id": "29516051476",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-07T22:54:14Z",
-          "detail": "refs/heads/main"
+          "id": "22771294391",
+          "actor": "Evostructs",
+          "repo": "qarmin/czkawka",
+          "type": "star",
+          "at": "2026-12-09T03:21:07Z"
         }
       ]
     },
@@ -635,50 +679,6 @@
           "repo": "google-gemini/demolab",
           "type": "star",
           "at": "2026-12-02T09:08:13Z"
-        }
-      ]
-    },
-    {
-      "repo": "elementalsouls/Claude-BugHunter",
-      "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "score": 4,
-      "actors": [
-        "zzzs"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-02T08:36:52Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "21978229396",
-          "actor": "zzzs",
-          "repo": "elementalsouls/Claude-BugHunter",
-          "type": "star",
-          "at": "2026-12-02T08:36:52Z"
-        }
-      ]
-    },
-    {
-      "repo": "SkidanovAlex/leaneval-deepseek",
-      "url": "https://github.com/SkidanovAlex/leaneval-deepseek",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-02T05:03:28Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "21960469189",
-          "actor": "alreadydone",
-          "repo": "SkidanovAlex/leaneval-deepseek",
-          "type": "star",
-          "at": "2026-12-02T05:03:28Z"
         }
       ]
     }
