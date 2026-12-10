@@ -1,19 +1,18 @@
 {
-  "generated_at": "2026-12-09T07:42:05.125119Z",
+  "generated_at": "2026-12-10T01:33:22.546476Z",
   "user": "wanglu2016",
   "following_count": 10,
   "successful_count": 10,
   "errors": [],
   "possibly_truncated_users": [
-    "hax",
     "dbourdeau",
     "DeanChensj",
     "thejesh23"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-11-29T07:42:05.125119Z",
+  "window_start": "2026-11-30T01:33:22.546476Z",
   "days": 10,
-  "candidate_count": 85,
+  "candidate_count": 82,
   "candidates": [
     {
       "repo": "thejesh23/sigdrift",
@@ -28,7 +27,7 @@
         "star"
       ],
       "last_activity": "2026-12-08T09:52:15Z",
-      "event_count": 54,
+      "event_count": 56,
       "evidence": [
         {
           "id": "22665127682",
@@ -44,6 +43,14 @@
           "repo": "thejesh23/sigdrift",
           "type": "push",
           "at": "2026-12-08T09:52:06Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29614488787",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-08T04:01:12Z",
           "detail": "refs/heads/main"
         },
         {
@@ -71,28 +78,20 @@
           "detail": "refs/heads/docs-and-minors"
         },
         {
+          "id": "29592463396",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-08T00:42:07Z",
+          "detail": "refs/heads/main"
+        },
+        {
           "id": "29531270348",
           "actor": "thejesh23",
           "repo": "thejesh23/sigdrift",
           "type": "push",
           "at": "2026-12-07T23:41:21Z",
           "detail": "refs/heads/ci-safety"
-        },
-        {
-          "id": "29535022195",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
-          "type": "push",
-          "at": "2026-12-07T22:01:24Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "29512420808",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
-          "type": "push",
-          "at": "2026-12-07T20:53:28Z",
-          "detail": "refs/heads/main"
         }
       ]
     },
@@ -108,7 +107,7 @@
         "release"
       ],
       "last_activity": "2026-12-09T06:16:24Z",
-      "event_count": 96,
+      "event_count": 101,
       "evidence": [
         {
           "id": "29589563940",
@@ -127,51 +126,51 @@
           "detail": "refs/heads/main"
         },
         {
+          "id": "29628997711",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-09T03:37:42Z",
+          "detail": "refs/heads/docs/person-inclusion-criteria"
+        },
+        {
+          "id": "29619924907",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-09T03:25:19Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29626086631",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-09T03:05:41Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29618057661",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-09T03:04:54Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29611582423",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-09T01:54:53Z",
+          "detail": "refs/heads/fix/zhanguo-zheng-state"
+        },
+        {
           "id": "29572702402",
           "actor": "DeanChensj",
           "repo": "DeanChensj/jiangshan-map",
           "type": "push",
           "at": "2026-12-08T02:19:06Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "29533082494",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-08T02:14:20Z",
-          "detail": "refs/heads/feat/more-menu-copy-link"
-        },
-        {
-          "id": "29536649365",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-08T02:12:10Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "29545162759",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-08T02:11:20Z",
-          "detail": "refs/heads/feat/more-menu-copy-link"
-        },
-        {
-          "id": "29569446271",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-08T01:31:35Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "29529246634",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-08T00:58:34Z",
           "detail": "refs/heads/main"
         }
       ]
