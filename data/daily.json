@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T01:33:22.546476Z",
+  "generated_at": "2026-12-10T11:18:28.264899Z",
   "user": "wanglu2016",
   "following_count": 10,
   "successful_count": 10,
@@ -10,13 +10,35 @@
     "thejesh23"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-09T01:33:22.546476Z",
+  "window_start": "2026-12-09T11:18:28.264899Z",
   "days": 1,
-  "candidate_count": 3,
+  "candidate_count": 4,
   "candidates": [
     {
-      "repo": "google/gemini-math",
-      "url": "https://github.com/google/gemini-math",
+      "repo": "ag2ai/faststream",
+      "url": "https://github.com/ag2ai/faststream",
+      "score": 4,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-10T10:49:20Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "22950085317",
+          "actor": "thejesh23",
+          "repo": "ag2ai/faststream",
+          "type": "star",
+          "at": "2026-12-10T10:49:20Z"
+        }
+      ]
+    },
+    {
+      "repo": "google-research/symmetric-q-stability-lean",
+      "url": "https://github.com/google-research/symmetric-q-stability-lean",
       "score": 4,
       "actors": [
         "alreadydone"
@@ -24,108 +46,60 @@
       "types": [
         "star"
       ],
-      "last_activity": "2026-12-09T05:44:58Z",
+      "last_activity": "2026-12-10T06:03:23Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "22782070919",
+          "id": "22923817822",
           "actor": "alreadydone",
-          "repo": "google/gemini-math",
+          "repo": "google-research/symmetric-q-stability-lean",
           "type": "star",
-          "at": "2026-12-09T05:44:58Z"
+          "at": "2026-12-10T06:03:23Z"
         }
       ]
     },
     {
-      "repo": "qarmin/czkawka",
-      "url": "https://github.com/qarmin/czkawka",
+      "repo": "harrytong/presburger_lean",
+      "url": "https://github.com/harrytong/presburger_lean",
       "score": 4,
       "actors": [
-        "Evostructs"
+        "alreadydone"
       ],
       "types": [
         "star"
       ],
-      "last_activity": "2026-12-09T03:21:07Z",
+      "last_activity": "2026-12-10T05:31:08Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "22771294391",
-          "actor": "Evostructs",
-          "repo": "qarmin/czkawka",
+          "id": "22921333035",
+          "actor": "alreadydone",
+          "repo": "harrytong/presburger_lean",
           "type": "star",
-          "at": "2026-12-09T03:21:07Z"
+          "at": "2026-12-10T05:31:08Z"
         }
       ]
     },
     {
-      "repo": "DeanChensj/jiangshan-map",
-      "url": "https://github.com/DeanChensj/jiangshan-map",
+      "repo": "dbourdeau/cyphersolver",
+      "url": "https://github.com/dbourdeau/cyphersolver",
       "score": 1,
       "actors": [
-        "DeanChensj"
+        "dbourdeau"
       ],
       "types": [
         "push"
       ],
-      "last_activity": "2026-12-09T06:16:24Z",
-      "event_count": 7,
+      "last_activity": "2026-12-09T13:54:03Z",
+      "event_count": 1,
       "evidence": [
         {
-          "id": "29589563940",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
+          "id": "29691737514",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
           "type": "push",
-          "at": "2026-12-09T06:16:24Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "29580987414",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-09T04:55:14Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "29628997711",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-09T03:37:42Z",
-          "detail": "refs/heads/docs/person-inclusion-criteria"
-        },
-        {
-          "id": "29619924907",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-09T03:25:19Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "29626086631",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-09T03:05:41Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "29618057661",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-09T03:04:54Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "29611582423",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-09T01:54:53Z",
-          "detail": "refs/heads/fix/zhanguo-zheng-state"
+          "at": "2026-12-09T13:54:03Z",
+          "detail": "refs/heads/round28"
         }
       ]
     }

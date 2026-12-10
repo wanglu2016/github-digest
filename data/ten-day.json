@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T01:33:22.546476Z",
+  "generated_at": "2026-12-10T11:18:28.264899Z",
   "user": "wanglu2016",
   "following_count": 10,
   "successful_count": 10,
@@ -10,9 +10,9 @@
     "thejesh23"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-11-30T01:33:22.546476Z",
+  "window_start": "2026-11-30T11:18:28.264899Z",
   "days": 10,
-  "candidate_count": 82,
+  "candidate_count": 80,
   "candidates": [
     {
       "repo": "thejesh23/sigdrift",
@@ -107,7 +107,7 @@
         "release"
       ],
       "last_activity": "2026-12-09T06:16:24Z",
-      "event_count": 101,
+      "event_count": 102,
       "evidence": [
         {
           "id": "29589563940",
@@ -166,12 +166,87 @@
           "detail": "refs/heads/fix/zhanguo-zheng-state"
         },
         {
-          "id": "29572702402",
+          "id": "29669036086",
           "actor": "DeanChensj",
           "repo": "DeanChensj/jiangshan-map",
           "type": "push",
-          "at": "2026-12-08T02:19:06Z",
-          "detail": "refs/heads/main"
+          "at": "2026-12-08T20:57:56Z",
+          "detail": "refs/heads/fix/zhanguo-zheng-state"
+        }
+      ]
+    },
+    {
+      "repo": "ag2ai/faststream",
+      "url": "https://github.com/ag2ai/faststream",
+      "score": 5,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork",
+        "star"
+      ],
+      "last_activity": "2026-12-10T10:49:20Z",
+      "event_count": 2,
+      "evidence": [
+        {
+          "id": "22950085317",
+          "actor": "thejesh23",
+          "repo": "ag2ai/faststream",
+          "type": "star",
+          "at": "2026-12-10T10:49:20Z"
+        },
+        {
+          "id": "22447509531",
+          "actor": "thejesh23",
+          "repo": "ag2ai/faststream",
+          "type": "fork",
+          "at": "2026-12-06T14:09:31Z",
+          "detail": "thejesh23/faststream"
+        }
+      ]
+    },
+    {
+      "repo": "google-research/symmetric-q-stability-lean",
+      "url": "https://github.com/google-research/symmetric-q-stability-lean",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-10T06:03:23Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "22923817822",
+          "actor": "alreadydone",
+          "repo": "google-research/symmetric-q-stability-lean",
+          "type": "star",
+          "at": "2026-12-10T06:03:23Z"
+        }
+      ]
+    },
+    {
+      "repo": "harrytong/presburger_lean",
+      "url": "https://github.com/harrytong/presburger_lean",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-10T05:31:08Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "22921333035",
+          "actor": "alreadydone",
+          "repo": "harrytong/presburger_lean",
+          "type": "star",
+          "at": "2026-12-10T05:31:08Z"
         }
       ]
     },
@@ -612,72 +687,6 @@
           "repo": "hodge-computer/statement",
           "type": "star",
           "at": "2026-12-03T10:10:19Z"
-        }
-      ]
-    },
-    {
-      "repo": "CuriousLearner/python-docs-hi-in",
-      "url": "https://github.com/CuriousLearner/python-docs-hi-in",
-      "score": 4,
-      "actors": [
-        "thejesh23"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-03T06:57:27Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "22101147342",
-          "actor": "thejesh23",
-          "repo": "CuriousLearner/python-docs-hi-in",
-          "type": "star",
-          "at": "2026-12-03T06:57:27Z"
-        }
-      ]
-    },
-    {
-      "repo": "long-mathematics/grand-riemann-hypothesis",
-      "url": "https://github.com/long-mathematics/grand-riemann-hypothesis",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-02T19:47:46Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "22038342335",
-          "actor": "alreadydone",
-          "repo": "long-mathematics/grand-riemann-hypothesis",
-          "type": "star",
-          "at": "2026-12-02T19:47:46Z"
-        }
-      ]
-    },
-    {
-      "repo": "google-gemini/demolab",
-      "url": "https://github.com/google-gemini/demolab",
-      "score": 4,
-      "actors": [
-        "Evostructs"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-02T09:08:13Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "21981242228",
-          "actor": "Evostructs",
-          "repo": "google-gemini/demolab",
-          "type": "star",
-          "at": "2026-12-02T09:08:13Z"
         }
       ]
     }
