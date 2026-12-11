@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:18:28.264899Z",
+  "generated_at": "2026-12-11T04:28:27.719985Z",
   "user": "wanglu2016",
   "following_count": 10,
   "successful_count": 10,
@@ -10,10 +10,58 @@
     "thejesh23"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-09T11:18:28.264899Z",
+  "window_start": "2026-12-10T04:28:27.719985Z",
   "days": 1,
-  "candidate_count": 4,
+  "candidate_count": 12,
   "candidates": [
+    {
+      "repo": "thejesh23/sigdrift",
+      "url": "https://github.com/thejesh23/sigdrift",
+      "score": 6,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "push",
+        "release"
+      ],
+      "last_activity": "2026-12-10T15:55:59Z",
+      "event_count": 4,
+      "evidence": [
+        {
+          "id": "22981585171",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "release",
+          "at": "2026-12-10T15:55:59Z",
+          "detail": "v0.13.0"
+        },
+        {
+          "id": "22968756899",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "release",
+          "at": "2026-12-10T13:56:40Z",
+          "detail": "v0.12.0"
+        },
+        {
+          "id": "22955708130",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "release",
+          "at": "2026-12-10T11:47:08Z",
+          "detail": "v0.11.0"
+        },
+        {
+          "id": "29715555586",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-10T11:31:55Z",
+          "detail": "refs/heads/main"
+        }
+      ]
+    },
     {
       "repo": "ag2ai/faststream",
       "url": "https://github.com/ag2ai/faststream",
@@ -81,6 +129,52 @@
       ]
     },
     {
+      "repo": "yuku-toolchain/parser-test-suite",
+      "url": "https://github.com/yuku-toolchain/parser-test-suite",
+      "score": 3,
+      "actors": [
+        "hax"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-10T22:38:34Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "23026907127",
+          "actor": "hax",
+          "repo": "yuku-toolchain/parser-test-suite",
+          "type": "fork",
+          "at": "2026-12-10T22:38:34Z",
+          "detail": "hax/parser-test-suite"
+        }
+      ]
+    },
+    {
+      "repo": "pypa/distlib",
+      "url": "https://github.com/pypa/distlib",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-10T11:58:21Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "22956799551",
+          "actor": "thejesh23",
+          "repo": "pypa/distlib",
+          "type": "fork",
+          "at": "2026-12-10T11:58:21Z",
+          "detail": "thejesh23/distlib"
+        }
+      ]
+    },
+    {
       "repo": "dbourdeau/cyphersolver",
       "url": "https://github.com/dbourdeau/cyphersolver",
       "score": 1,
@@ -90,16 +184,211 @@
       "types": [
         "push"
       ],
-      "last_activity": "2026-12-09T13:54:03Z",
-      "event_count": 1,
+      "last_activity": "2026-12-11T01:17:57Z",
+      "event_count": 18,
       "evidence": [
         {
-          "id": "29691737514",
+          "id": "29772832512",
           "actor": "dbourdeau",
           "repo": "dbourdeau/cyphersolver",
           "type": "push",
-          "at": "2026-12-09T13:54:03Z",
-          "detail": "refs/heads/round28"
+          "at": "2026-12-11T01:17:57Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29772048556",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-11T01:10:12Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29771335264",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-11T01:02:53Z",
+          "detail": "refs/heads/round37"
+        },
+        {
+          "id": "29771207749",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-11T01:01:37Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29763838259",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-10T23:40:53Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29762083914",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-10T23:29:24Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29761487900",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-10T23:24:16Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29759405106",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-10T23:14:56Z",
+          "detail": "refs/heads/main"
+        }
+      ]
+    },
+    {
+      "repo": "DeanChensj/jiangshan-map",
+      "url": "https://github.com/DeanChensj/jiangshan-map",
+      "score": 1,
+      "actors": [
+        "DeanChensj"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2026-12-11T00:50:55Z",
+      "event_count": 2,
+      "evidence": [
+        {
+          "id": "29770241481",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-11T00:50:55Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29761772832",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-10T16:32:51Z",
+          "detail": "refs/heads/main"
+        }
+      ]
+    },
+    {
+      "repo": "minimumnz/cyphersolver",
+      "url": "https://github.com/minimumnz/cyphersolver",
+      "score": 1,
+      "actors": [
+        "dbourdeau"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2026-12-11T00:38:09Z",
+      "event_count": 2,
+      "evidence": [
+        {
+          "id": "29767930647",
+          "actor": "dbourdeau",
+          "repo": "minimumnz/cyphersolver",
+          "type": "push",
+          "at": "2026-12-11T00:38:09Z",
+          "detail": "refs/heads/contribute/medici733-lastline"
+        },
+        {
+          "id": "29768901296",
+          "actor": "dbourdeau",
+          "repo": "minimumnz/cyphersolver",
+          "type": "push",
+          "at": "2026-12-11T00:35:14Z",
+          "detail": "refs/heads/contribute/ambrosiana-flyleaf"
+        }
+      ]
+    },
+    {
+      "repo": "hax/yuku",
+      "url": "https://github.com/hax/yuku",
+      "score": 1,
+      "actors": [
+        "hax"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2026-12-11T00:09:06Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "29766329797",
+          "actor": "hax",
+          "repo": "hax/yuku",
+          "type": "push",
+          "at": "2026-12-11T00:09:06Z",
+          "detail": "refs/heads/maat/main"
+        }
+      ]
+    },
+    {
+      "repo": "hax/parser-test-suite",
+      "url": "https://github.com/hax/parser-test-suite",
+      "score": 1,
+      "actors": [
+        "hax"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2026-12-10T23:12:48Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "29760356116",
+          "actor": "hax",
+          "repo": "hax/parser-test-suite",
+          "type": "push",
+          "at": "2026-12-10T23:12:48Z",
+          "detail": "refs/heads/fix/ts-object-literal-duplicates"
+        }
+      ]
+    },
+    {
+      "repo": "thejesh23/cpython",
+      "url": "https://github.com/thejesh23/cpython",
+      "score": 1,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2026-12-10T11:33:46Z",
+      "event_count": 2,
+      "evidence": [
+        {
+          "id": "29717645437",
+          "actor": "thejesh23",
+          "repo": "thejesh23/cpython",
+          "type": "push",
+          "at": "2026-12-10T11:33:46Z",
+          "detail": "refs/heads/email-header-accumulator"
+        },
+        {
+          "id": "29717628314",
+          "actor": "thejesh23",
+          "repo": "thejesh23/cpython",
+          "type": "push",
+          "at": "2026-12-10T11:33:37Z",
+          "detail": "refs/heads/optparse-positionals"
         }
       ]
     }
