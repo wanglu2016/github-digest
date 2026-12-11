@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T04:28:27.719985Z",
+  "generated_at": "2026-12-11T12:02:50.059083Z",
   "user": "wanglu2016",
   "following_count": 10,
   "successful_count": 10,
@@ -10,23 +10,22 @@
     "thejesh23"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-10T04:28:27.719985Z",
+  "window_start": "2026-12-10T12:02:50.059083Z",
   "days": 1,
-  "candidate_count": 12,
+  "candidate_count": 9,
   "candidates": [
     {
       "repo": "thejesh23/sigdrift",
       "url": "https://github.com/thejesh23/sigdrift",
-      "score": 6,
+      "score": 5,
       "actors": [
         "thejesh23"
       ],
       "types": [
-        "push",
         "release"
       ],
       "last_activity": "2026-12-10T15:55:59Z",
-      "event_count": 4,
+      "event_count": 2,
       "evidence": [
         {
           "id": "22981585171",
@@ -43,88 +42,28 @@
           "type": "release",
           "at": "2026-12-10T13:56:40Z",
           "detail": "v0.12.0"
-        },
-        {
-          "id": "22955708130",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
-          "type": "release",
-          "at": "2026-12-10T11:47:08Z",
-          "detail": "v0.11.0"
-        },
-        {
-          "id": "29715555586",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
-          "type": "push",
-          "at": "2026-12-10T11:31:55Z",
-          "detail": "refs/heads/main"
         }
       ]
     },
     {
-      "repo": "ag2ai/faststream",
-      "url": "https://github.com/ag2ai/faststream",
+      "repo": "datawhalechina/hello-agents",
+      "url": "https://github.com/datawhalechina/hello-agents",
       "score": 4,
       "actors": [
-        "thejesh23"
+        "Evostructs"
       ],
       "types": [
         "star"
       ],
-      "last_activity": "2026-12-10T10:49:20Z",
+      "last_activity": "2026-12-11T09:04:31Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "22950085317",
-          "actor": "thejesh23",
-          "repo": "ag2ai/faststream",
+          "id": "23080365772",
+          "actor": "Evostructs",
+          "repo": "datawhalechina/hello-agents",
           "type": "star",
-          "at": "2026-12-10T10:49:20Z"
-        }
-      ]
-    },
-    {
-      "repo": "google-research/symmetric-q-stability-lean",
-      "url": "https://github.com/google-research/symmetric-q-stability-lean",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-10T06:03:23Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "22923817822",
-          "actor": "alreadydone",
-          "repo": "google-research/symmetric-q-stability-lean",
-          "type": "star",
-          "at": "2026-12-10T06:03:23Z"
-        }
-      ]
-    },
-    {
-      "repo": "harrytong/presburger_lean",
-      "url": "https://github.com/harrytong/presburger_lean",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-10T05:31:08Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "22921333035",
-          "actor": "alreadydone",
-          "repo": "harrytong/presburger_lean",
-          "type": "star",
-          "at": "2026-12-10T05:31:08Z"
+          "at": "2026-12-11T09:04:31Z"
         }
       ]
     },
@@ -152,25 +91,144 @@
       ]
     },
     {
-      "repo": "pypa/distlib",
-      "url": "https://github.com/pypa/distlib",
-      "score": 3,
+      "repo": "DeanChensj/jiangshan-map",
+      "url": "https://github.com/DeanChensj/jiangshan-map",
+      "score": 1,
       "actors": [
-        "thejesh23"
+        "DeanChensj"
       ],
       "types": [
-        "fork"
+        "push"
       ],
-      "last_activity": "2026-12-10T11:58:21Z",
-      "event_count": 1,
+      "last_activity": "2026-12-11T08:01:09Z",
+      "event_count": 8,
       "evidence": [
         {
-          "id": "22956799551",
-          "actor": "thejesh23",
-          "repo": "pypa/distlib",
-          "type": "fork",
-          "at": "2026-12-10T11:58:21Z",
-          "detail": "thejesh23/distlib"
+          "id": "29794741929",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-11T08:01:09Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29787877514",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-11T06:57:01Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29795352985",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-11T05:31:12Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29787116728",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-11T01:36:16Z",
+          "detail": "refs/heads/fix/polity-card-accuracy"
+        },
+        {
+          "id": "29785947408",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-11T01:23:05Z",
+          "detail": "refs/heads/feat/polities-wudai-yuan-aliases"
+        },
+        {
+          "id": "29770241481",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-11T00:50:55Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29780259379",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-11T00:25:12Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29761772832",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-10T16:32:51Z",
+          "detail": "refs/heads/main"
+        }
+      ]
+    },
+    {
+      "repo": "minimumnz/cyphersolver",
+      "url": "https://github.com/minimumnz/cyphersolver",
+      "score": 1,
+      "actors": [
+        "dbourdeau"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2026-12-11T07:16:25Z",
+      "event_count": 6,
+      "evidence": [
+        {
+          "id": "29785959786",
+          "actor": "dbourdeau",
+          "repo": "minimumnz/cyphersolver",
+          "type": "push",
+          "at": "2026-12-11T07:16:25Z",
+          "detail": "refs/heads/contribute/castillo-freight-context"
+        },
+        {
+          "id": "29802975523",
+          "actor": "dbourdeau",
+          "repo": "minimumnz/cyphersolver",
+          "type": "push",
+          "at": "2026-12-11T06:37:39Z",
+          "detail": "refs/heads/contribute/castillo-cabrera-cargo"
+        },
+        {
+          "id": "29782418630",
+          "actor": "dbourdeau",
+          "repo": "minimumnz/cyphersolver",
+          "type": "push",
+          "at": "2026-12-11T00:47:23Z",
+          "detail": "refs/heads/contribute/ambrosiana-flyleaf"
+        },
+        {
+          "id": "29767930647",
+          "actor": "dbourdeau",
+          "repo": "minimumnz/cyphersolver",
+          "type": "push",
+          "at": "2026-12-11T00:38:09Z",
+          "detail": "refs/heads/contribute/medici733-lastline"
+        },
+        {
+          "id": "29768901296",
+          "actor": "dbourdeau",
+          "repo": "minimumnz/cyphersolver",
+          "type": "push",
+          "at": "2026-12-11T00:35:14Z",
+          "detail": "refs/heads/contribute/ambrosiana-flyleaf"
+        },
+        {
+          "id": "29780794517",
+          "actor": "dbourdeau",
+          "repo": "minimumnz/cyphersolver",
+          "type": "push",
+          "at": "2026-12-11T00:30:36Z",
+          "detail": "refs/heads/contribute/leopold-1680"
         }
       ]
     },
@@ -184,9 +242,49 @@
       "types": [
         "push"
       ],
-      "last_activity": "2026-12-11T01:17:57Z",
-      "event_count": 18,
+      "last_activity": "2026-12-11T06:36:17Z",
+      "event_count": 27,
       "evidence": [
+        {
+          "id": "29801378912",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-11T06:36:17Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29799199758",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-11T06:22:02Z",
+          "detail": "refs/heads/review-20261210"
+        },
+        {
+          "id": "29789753618",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-11T02:02:59Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29789253286",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-11T01:58:05Z",
+          "detail": "refs/heads/zen37"
+        },
+        {
+          "id": "29773727532",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-11T01:26:50Z",
+          "detail": "refs/heads/main"
+        },
         {
           "id": "29772832512",
           "actor": "dbourdeau",
@@ -210,83 +308,12 @@
           "type": "push",
           "at": "2026-12-11T01:02:53Z",
           "detail": "refs/heads/round37"
-        },
-        {
-          "id": "29771207749",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-11T01:01:37Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "29763838259",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-10T23:40:53Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "29762083914",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-10T23:29:24Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "29761487900",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-10T23:24:16Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "29759405106",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-10T23:14:56Z",
-          "detail": "refs/heads/main"
         }
       ]
     },
     {
-      "repo": "DeanChensj/jiangshan-map",
-      "url": "https://github.com/DeanChensj/jiangshan-map",
-      "score": 1,
-      "actors": [
-        "DeanChensj"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-11T00:50:55Z",
-      "event_count": 2,
-      "evidence": [
-        {
-          "id": "29770241481",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-11T00:50:55Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "29761772832",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-10T16:32:51Z",
-          "detail": "refs/heads/main"
-        }
-      ]
-    },
-    {
-      "repo": "minimumnz/cyphersolver",
-      "url": "https://github.com/minimumnz/cyphersolver",
+      "repo": "mmcbratney/cyphersolver",
+      "url": "https://github.com/mmcbratney/cyphersolver",
       "score": 1,
       "actors": [
         "dbourdeau"
@@ -294,24 +321,16 @@
       "types": [
         "push"
       ],
-      "last_activity": "2026-12-11T00:38:09Z",
-      "event_count": 2,
+      "last_activity": "2026-12-11T00:38:59Z",
+      "event_count": 1,
       "evidence": [
         {
-          "id": "29767930647",
+          "id": "29781658788",
           "actor": "dbourdeau",
-          "repo": "minimumnz/cyphersolver",
+          "repo": "mmcbratney/cyphersolver",
           "type": "push",
-          "at": "2026-12-11T00:38:09Z",
-          "detail": "refs/heads/contribute/medici733-lastline"
-        },
-        {
-          "id": "29768901296",
-          "actor": "dbourdeau",
-          "repo": "minimumnz/cyphersolver",
-          "type": "push",
-          "at": "2026-12-11T00:35:14Z",
-          "detail": "refs/heads/contribute/ambrosiana-flyleaf"
+          "at": "2026-12-11T00:38:59Z",
+          "detail": "refs/heads/bonde1676-a001-cleartext"
         }
       ]
     },
@@ -358,37 +377,6 @@
           "type": "push",
           "at": "2026-12-10T23:12:48Z",
           "detail": "refs/heads/fix/ts-object-literal-duplicates"
-        }
-      ]
-    },
-    {
-      "repo": "thejesh23/cpython",
-      "url": "https://github.com/thejesh23/cpython",
-      "score": 1,
-      "actors": [
-        "thejesh23"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-10T11:33:46Z",
-      "event_count": 2,
-      "evidence": [
-        {
-          "id": "29717645437",
-          "actor": "thejesh23",
-          "repo": "thejesh23/cpython",
-          "type": "push",
-          "at": "2026-12-10T11:33:46Z",
-          "detail": "refs/heads/email-header-accumulator"
-        },
-        {
-          "id": "29717628314",
-          "actor": "thejesh23",
-          "repo": "thejesh23/cpython",
-          "type": "push",
-          "at": "2026-12-10T11:33:37Z",
-          "detail": "refs/heads/optparse-positionals"
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T04:28:27.719985Z",
+  "generated_at": "2026-12-11T12:02:50.059083Z",
   "user": "wanglu2016",
   "following_count": 10,
   "successful_count": 10,
@@ -10,7 +10,7 @@
     "thejesh23"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-01T04:28:27.719985Z",
+  "window_start": "2026-12-01T12:02:50.059083Z",
   "days": 10,
   "candidate_count": 82,
   "candidates": [
@@ -106,9 +106,49 @@
         "push",
         "release"
       ],
-      "last_activity": "2026-12-11T00:50:55Z",
-      "event_count": 108,
+      "last_activity": "2026-12-11T08:01:09Z",
+      "event_count": 114,
       "evidence": [
+        {
+          "id": "29794741929",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-11T08:01:09Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29787877514",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-11T06:57:01Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29795352985",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-11T05:31:12Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29787116728",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-11T01:36:16Z",
+          "detail": "refs/heads/fix/polity-card-accuracy"
+        },
+        {
+          "id": "29785947408",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-11T01:23:05Z",
+          "detail": "refs/heads/feat/polities-wudai-yuan-aliases"
+        },
         {
           "id": "29770241481",
           "actor": "DeanChensj",
@@ -118,60 +158,20 @@
           "detail": "refs/heads/main"
         },
         {
+          "id": "29780259379",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-11T00:25:12Z",
+          "detail": "refs/heads/main"
+        },
+        {
           "id": "29761772832",
           "actor": "DeanChensj",
           "repo": "DeanChensj/jiangshan-map",
           "type": "push",
           "at": "2026-12-10T16:32:51Z",
           "detail": "refs/heads/main"
-        },
-        {
-          "id": "29717497730",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-09T21:49:37Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "29589563940",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-09T06:16:24Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "29731436938",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-09T05:32:31Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "29580987414",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-09T04:55:14Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "29736442406",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-09T03:54:04Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "29628997711",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-09T03:37:42Z",
-          "detail": "refs/heads/docs/person-inclusion-criteria"
         }
       ]
     },
@@ -203,6 +203,28 @@
           "type": "fork",
           "at": "2026-12-06T14:09:31Z",
           "detail": "thejesh23/faststream"
+        }
+      ]
+    },
+    {
+      "repo": "datawhalechina/hello-agents",
+      "url": "https://github.com/datawhalechina/hello-agents",
+      "score": 4,
+      "actors": [
+        "Evostructs"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-11T09:04:31Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "23080365772",
+          "actor": "Evostructs",
+          "repo": "datawhalechina/hello-agents",
+          "type": "star",
+          "at": "2026-12-11T09:04:31Z"
         }
       ]
     },
@@ -665,28 +687,6 @@
           "repo": "citrolabs/ego-lite",
           "type": "star",
           "at": "2026-12-03T11:39:21Z"
-        }
-      ]
-    },
-    {
-      "repo": "hodge-computer/statement",
-      "url": "https://github.com/hodge-computer/statement",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-03T10:10:19Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "22118688764",
-          "actor": "alreadydone",
-          "repo": "hodge-computer/statement",
-          "type": "star",
-          "at": "2026-12-03T10:10:19Z"
         }
       ]
     }
