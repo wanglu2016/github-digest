@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T04:17:52.559202Z",
+  "generated_at": "2026-12-12T12:20:30.152800Z",
   "user": "wanglu2016",
   "following_count": 10,
   "successful_count": 10,
@@ -9,9 +9,9 @@
     "thejesh23"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-02T04:17:52.559202Z",
+  "window_start": "2026-12-02T12:20:30.152800Z",
   "days": 10,
-  "candidate_count": 79,
+  "candidate_count": 81,
   "candidates": [
     {
       "repo": "thejesh23/sigdrift",
@@ -106,7 +106,7 @@
         "release"
       ],
       "last_activity": "2026-12-11T08:01:09Z",
-      "event_count": 101,
+      "event_count": 93,
       "evidence": [
         {
           "id": "29794741929",
@@ -149,6 +149,14 @@
           "detail": "refs/heads/main"
         },
         {
+          "id": "29826793787",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-11T01:39:16Z",
+          "detail": "refs/heads/main"
+        },
+        {
           "id": "29787116728",
           "actor": "DeanChensj",
           "repo": "DeanChensj/jiangshan-map",
@@ -163,14 +171,6 @@
           "type": "push",
           "at": "2026-12-11T01:23:05Z",
           "detail": "refs/heads/feat/polities-wudai-yuan-aliases"
-        },
-        {
-          "id": "29770241481",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-11T00:50:55Z",
-          "detail": "refs/heads/main"
         }
       ]
     },
@@ -202,6 +202,28 @@
           "type": "fork",
           "at": "2026-12-06T14:09:31Z",
           "detail": "thejesh23/faststream"
+        }
+      ]
+    },
+    {
+      "repo": "feixukeji/bqs-two-limit-cycles",
+      "url": "https://github.com/feixukeji/bqs-two-limit-cycles",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-12T10:57:53Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "23206527642",
+          "actor": "alreadydone",
+          "repo": "feixukeji/bqs-two-limit-cycles",
+          "type": "star",
+          "at": "2026-12-12T10:57:53Z"
         }
       ]
     },
@@ -664,28 +686,6 @@
           "repo": "nisarg89/Lean",
           "type": "star",
           "at": "2026-12-04T04:47:42Z"
-        }
-      ]
-    },
-    {
-      "repo": "citrolabs/ego-lite",
-      "url": "https://github.com/citrolabs/ego-lite",
-      "score": 4,
-      "actors": [
-        "Evostructs"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-03T11:39:21Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "22127092087",
-          "actor": "Evostructs",
-          "repo": "citrolabs/ego-lite",
-          "type": "star",
-          "at": "2026-12-03T11:39:21Z"
         }
       ]
     }
