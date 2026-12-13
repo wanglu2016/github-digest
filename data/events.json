@@ -24,6 +24,334 @@
     "detail": "v0.1.0"
   },
   {
+    "id": "30009341876",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T19:14:06Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "30001988170",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T17:59:56Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "29993685908",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T17:52:12Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "29997222493",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T17:48:31Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "30009207957",
+    "actor": "dbourdeau",
+    "repo": "minimumnz/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T17:35:53Z",
+    "detail": "refs/heads/contribute/seure43"
+  },
+  {
+    "id": "29995710039",
+    "actor": "dbourdeau",
+    "repo": "CraigVG/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T17:33:30Z",
+    "detail": "refs/heads/macdonald1890-caron"
+  },
+  {
+    "id": "29991978963",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T17:31:42Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "29995513001",
+    "actor": "dbourdeau",
+    "repo": "CraigVG/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T17:31:05Z",
+    "detail": "refs/heads/macdonald1891-vanhorne"
+  },
+  {
+    "id": "29995499828",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T17:30:56Z",
+    "detail": "refs/heads/codex/historical-cipher-sweep-2026-12-12"
+  },
+  {
+    "id": "29991746084",
+    "actor": "dbourdeau",
+    "repo": "CraigVG/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T17:28:21Z",
+    "detail": "refs/heads/macdonald1891-scarth"
+  },
+  {
+    "id": "30006462950",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T17:06:57Z",
+    "detail": "refs/heads/review-20261211c"
+  },
+  {
+    "id": "29989629540",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T17:03:06Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "30012617238",
+    "actor": "dbourdeau",
+    "repo": "bdudout/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T16:56:19Z",
+    "detail": "refs/heads/dudout/bonde1675code246-held-out"
+  },
+  {
+    "id": "30011912639",
+    "actor": "dbourdeau",
+    "repo": "impossiblebearclaw/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T16:48:47Z",
+    "detail": "refs/heads/piasecki1771-stage22-scripts-impossiblebearclaw"
+  },
+  {
+    "id": "30011544825",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T16:45:01Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "29990400214",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T16:42:00Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "29987455604",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T16:37:07Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "29989621219",
+    "actor": "dbourdeau",
+    "repo": "minimumnz/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T16:34:09Z",
+    "detail": "refs/heads/contribute/ambro-letterforms"
+  },
+  {
+    "id": "29989158515",
+    "actor": "dbourdeau",
+    "repo": "CraigVG/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T16:30:14Z",
+    "detail": "refs/heads/alifuad1921"
+  },
+  {
+    "id": "29988957799",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T16:28:29Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "29988656678",
+    "actor": "dbourdeau",
+    "repo": "CraigVG/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T16:25:30Z",
+    "detail": "refs/heads/chicherin1919no1499"
+  },
+  {
+    "id": "29985789537",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T16:16:15Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "29985544965",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T16:13:54Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "30008354162",
+    "actor": "dbourdeau",
+    "repo": "CraigVG/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T16:13:17Z",
+    "detail": "refs/heads/paets1673-1674"
+  },
+  {
+    "id": "30000886278",
+    "actor": "dbourdeau",
+    "repo": "CraigVG/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T16:05:42Z",
+    "detail": "refs/heads/craigvg-badgasteinpostcard1908"
+  },
+  {
+    "id": "29986489640",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T16:01:34Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "29989801277",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T15:59:11Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "29986032703",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T15:56:49Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "29984011794",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T15:52:04Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "29999314276",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T15:49:43Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "30011932785",
+    "actor": "dbourdeau",
+    "repo": "ajbeling/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T15:44:21Z",
+    "detail": "refs/heads/kain1915-new"
+  },
+  {
+    "id": "29988230766",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T15:42:35Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "29988168186",
+    "actor": "dbourdeau",
+    "repo": "ajbeling/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T15:41:59Z",
+    "detail": "refs/heads/sartine1775-1762-v3"
+  },
+  {
+    "id": "30011497381",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T15:40:13Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "29984282608",
+    "actor": "dbourdeau",
+    "repo": "ajbeling/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T15:39:37Z",
+    "detail": "refs/heads/trezzo1464-cremona-key"
+  },
+  {
+    "id": "29998334764",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T15:37:52Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "30004645222",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T15:35:29Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "30004587568",
+    "actor": "dbourdeau",
+    "repo": "ajbeling/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T15:34:53Z",
+    "detail": "refs/heads/alderotti1431-new"
+  },
+  {
+    "id": "29987286170",
+    "actor": "dbourdeau",
+    "repo": "ajbeling/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T15:32:30Z",
+    "detail": "refs/heads/kirchmann1717-keytable"
+  },
+  {
+    "id": "29981930310",
+    "actor": "dbourdeau",
+    "repo": "ajbeling/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T15:30:03Z",
+    "detail": "refs/heads/hesse1620-new"
+  },
+  {
+    "id": "29983050227",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T15:27:18Z",
+    "detail": "refs/heads/main"
+  },
+  {
     "id": "23214365038",
     "actor": "alreadydone",
     "repo": "AxiomMath/CollatzPositiveDensity",
@@ -36,6 +364,22 @@
     "repo": "AxiomMath/EnumerativeCombinatorics",
     "type": "star",
     "at": "2026-12-12T12:59:09Z"
+  },
+  {
+    "id": "29982995643",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T12:43:27Z",
+    "detail": "refs/heads/review-20261211c"
+  },
+  {
+    "id": "29987472675",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T12:35:24Z",
+    "detail": "refs/heads/main"
   },
   {
     "id": "23206527642",
@@ -59,6 +403,14 @@
     "type": "push",
     "at": "2026-12-12T06:45:18Z",
     "detail": "refs/heads/review-20261211c"
+  },
+  {
+    "id": "30004792079",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T06:39:29Z",
+    "detail": "refs/heads/main"
   },
   {
     "id": "29935291133",
@@ -98,6 +450,14 @@
     "repo": "dbourdeau/cyphersolver",
     "type": "push",
     "at": "2026-12-12T01:20:40Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "29980240500",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-12T01:06:13Z",
     "detail": "refs/heads/main"
   },
   {
@@ -909,6 +1269,14 @@
     "detail": "refs/heads/main"
   },
   {
+    "id": "30000813605",
+    "actor": "hax",
+    "repo": "hax/parser-benchmark-files",
+    "type": "push",
+    "at": "2026-12-11T12:18:06Z",
+    "detail": "refs/heads/expanded-samples"
+  },
+  {
     "id": "23080365772",
     "actor": "Evostructs",
     "repo": "datawhalechina/hello-agents",
@@ -964,6 +1332,14 @@
     "detail": "refs/heads/contribute/castillo-freight-context"
   },
   {
+    "id": "30009382722",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-11T07:09:47Z",
+    "detail": "refs/heads/review-20261210"
+  },
+  {
     "id": "29818541724",
     "actor": "dbourdeau",
     "repo": "dbourdeau/cyphersolver",
@@ -986,6 +1362,14 @@
     "type": "push",
     "at": "2026-12-11T06:55:12Z",
     "detail": "refs/heads/main"
+  },
+  {
+    "id": "30007365235",
+    "actor": "DeanChensj",
+    "repo": "DeanChensj/jiangshan-map",
+    "type": "push",
+    "at": "2026-12-11T06:53:47Z",
+    "detail": "refs/heads/fix/audit-p0-p1-bugs"
   },
   {
     "id": "29855638259",

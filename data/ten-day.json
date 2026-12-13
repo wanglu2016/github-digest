@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T02:58:58.540704Z",
+  "generated_at": "2026-12-13T10:00:11.133774Z",
   "user": "wanglu2016",
   "following_count": 10,
   "successful_count": 10,
@@ -9,9 +9,9 @@
     "thejesh23"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-03T02:58:58.540704Z",
+  "window_start": "2026-12-03T10:00:11.133774Z",
   "days": 10,
-  "candidate_count": 82,
+  "candidate_count": 83,
   "candidates": [
     {
       "repo": "thejesh23/sigdrift",
@@ -106,7 +106,7 @@
         "release"
       ],
       "last_activity": "2026-12-13T01:21:10Z",
-      "event_count": 91,
+      "event_count": 88,
       "evidence": [
         {
           "id": "23254974711",
@@ -157,19 +157,19 @@
           "detail": "refs/heads/main"
         },
         {
+          "id": "30007365235",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-11T06:53:47Z",
+          "detail": "refs/heads/fix/audit-p0-p1-bugs"
+        },
+        {
           "id": "29852194460",
           "actor": "DeanChensj",
           "repo": "DeanChensj/jiangshan-map",
           "type": "push",
           "at": "2026-12-11T06:14:59Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "29850626708",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-11T05:57:55Z",
           "detail": "refs/heads/main"
         }
       ]
