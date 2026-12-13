@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T12:20:30.152800Z",
+  "generated_at": "2026-12-13T02:58:58.540704Z",
   "user": "wanglu2016",
   "following_count": 10,
   "successful_count": 10,
@@ -9,9 +9,9 @@
     "thejesh23"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-02T12:20:30.152800Z",
+  "window_start": "2026-12-03T02:58:58.540704Z",
   "days": 10,
-  "candidate_count": 81,
+  "candidate_count": 82,
   "candidates": [
     {
       "repo": "thejesh23/sigdrift",
@@ -25,9 +25,17 @@
         "release",
         "star"
       ],
-      "last_activity": "2026-12-11T17:52:52Z",
-      "event_count": 70,
+      "last_activity": "2026-12-13T02:48:46Z",
+      "event_count": 71,
       "evidence": [
+        {
+          "id": "23259109120",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "release",
+          "at": "2026-12-13T02:48:46Z",
+          "detail": "v1.0.1"
+        },
         {
           "id": "29866597109",
           "actor": "thejesh23",
@@ -83,14 +91,6 @@
           "type": "push",
           "at": "2026-12-10T15:55:44Z",
           "detail": "refs/heads/main"
-        },
-        {
-          "id": "29839835768",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
-          "type": "push",
-          "at": "2026-12-10T14:50:21Z",
-          "detail": "refs/heads/main"
         }
       ]
     },
@@ -105,9 +105,41 @@
         "push",
         "release"
       ],
-      "last_activity": "2026-12-11T08:01:09Z",
-      "event_count": 93,
+      "last_activity": "2026-12-13T01:21:10Z",
+      "event_count": 91,
       "evidence": [
+        {
+          "id": "23254974711",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "release",
+          "at": "2026-12-13T01:21:10Z",
+          "detail": "v1.7.0"
+        },
+        {
+          "id": "29957033402",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-12T09:51:33Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29935291133",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-12T06:12:36Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "29942791961",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-12T02:04:56Z",
+          "detail": "refs/heads/main"
+        },
         {
           "id": "29794741929",
           "actor": "DeanChensj",
@@ -139,38 +171,46 @@
           "type": "push",
           "at": "2026-12-11T05:57:55Z",
           "detail": "refs/heads/main"
+        }
+      ]
+    },
+    {
+      "repo": "thejesh23/ai-policy-check",
+      "url": "https://github.com/thejesh23/ai-policy-check",
+      "score": 6,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "push",
+        "release"
+      ],
+      "last_activity": "2026-12-13T00:37:28Z",
+      "event_count": 3,
+      "evidence": [
+        {
+          "id": "23252782223",
+          "actor": "thejesh23",
+          "repo": "thejesh23/ai-policy-check",
+          "type": "release",
+          "at": "2026-12-13T00:37:28Z",
+          "detail": "v0.1.0"
         },
         {
-          "id": "29795352985",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
+          "id": "29882650121",
+          "actor": "thejesh23",
+          "repo": "thejesh23/ai-policy-check",
           "type": "push",
-          "at": "2026-12-11T05:31:12Z",
+          "at": "2026-12-11T17:39:23Z",
           "detail": "refs/heads/main"
         },
         {
-          "id": "29826793787",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
+          "id": "29932435395",
+          "actor": "thejesh23",
+          "repo": "thejesh23/ai-policy-check",
           "type": "push",
-          "at": "2026-12-11T01:39:16Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "29787116728",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-11T01:36:16Z",
-          "detail": "refs/heads/fix/polity-card-accuracy"
-        },
-        {
-          "id": "29785947408",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-11T01:23:05Z",
-          "detail": "refs/heads/feat/polities-wudai-yuan-aliases"
+          "at": "2026-12-11T17:38:04Z",
+          "detail": "refs/heads/fix-windows-encoding"
         }
       ]
     },
@@ -202,6 +242,50 @@
           "type": "fork",
           "at": "2026-12-06T14:09:31Z",
           "detail": "thejesh23/faststream"
+        }
+      ]
+    },
+    {
+      "repo": "AxiomMath/CollatzPositiveDensity",
+      "url": "https://github.com/AxiomMath/CollatzPositiveDensity",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-12T13:27:24Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "23214365038",
+          "actor": "alreadydone",
+          "repo": "AxiomMath/CollatzPositiveDensity",
+          "type": "star",
+          "at": "2026-12-12T13:27:24Z"
+        }
+      ]
+    },
+    {
+      "repo": "AxiomMath/EnumerativeCombinatorics",
+      "url": "https://github.com/AxiomMath/EnumerativeCombinatorics",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-12T12:59:09Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "23212829047",
+          "actor": "alreadydone",
+          "repo": "AxiomMath/EnumerativeCombinatorics",
+          "type": "star",
+          "at": "2026-12-12T12:59:09Z"
         }
       ]
     },
@@ -620,72 +704,6 @@
           "repo": "gitpython-developers/GitPython",
           "type": "star",
           "at": "2026-12-06T21:30:24Z"
-        }
-      ]
-    },
-    {
-      "repo": "google-deepmind/formal-papers",
-      "url": "https://github.com/google-deepmind/formal-papers",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-06T00:36:48Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "22409257003",
-          "actor": "alreadydone",
-          "repo": "google-deepmind/formal-papers",
-          "type": "star",
-          "at": "2026-12-06T00:36:48Z"
-        }
-      ]
-    },
-    {
-      "repo": "kim-em/exotic-s4",
-      "url": "https://github.com/kim-em/exotic-s4",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-05T14:17:15Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "22375877721",
-          "actor": "alreadydone",
-          "repo": "kim-em/exotic-s4",
-          "type": "star",
-          "at": "2026-12-05T14:17:15Z"
-        }
-      ]
-    },
-    {
-      "repo": "nisarg89/Lean",
-      "url": "https://github.com/nisarg89/Lean",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-04T04:47:42Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "22225780221",
-          "actor": "alreadydone",
-          "repo": "nisarg89/Lean",
-          "type": "star",
-          "at": "2026-12-04T04:47:42Z"
         }
       ]
     }
