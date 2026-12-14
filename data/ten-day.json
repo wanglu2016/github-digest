@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T10:00:11.133774Z",
+  "generated_at": "2026-12-14T02:31:40.918486Z",
   "user": "wanglu2016",
   "following_count": 10,
   "successful_count": 10,
@@ -9,9 +9,9 @@
     "thejesh23"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-03T10:00:11.133774Z",
+  "window_start": "2026-12-04T02:31:40.918486Z",
   "days": 10,
-  "candidate_count": 83,
+  "candidate_count": 84,
   "candidates": [
     {
       "repo": "thejesh23/sigdrift",
@@ -25,9 +25,33 @@
         "release",
         "star"
       ],
-      "last_activity": "2026-12-13T02:48:46Z",
-      "event_count": 71,
+      "last_activity": "2026-12-14T01:20:35Z",
+      "event_count": 78,
       "evidence": [
+        {
+          "id": "23334174443",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "release",
+          "at": "2026-12-14T01:20:35Z",
+          "detail": "v1.0.4"
+        },
+        {
+          "id": "23291961555",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "release",
+          "at": "2026-12-13T13:52:38Z",
+          "detail": "v1.0.3"
+        },
+        {
+          "id": "23284379259",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "release",
+          "at": "2026-12-13T11:37:22Z",
+          "detail": "v1.0.2"
+        },
         {
           "id": "23259109120",
           "actor": "thejesh23",
@@ -37,59 +61,35 @@
           "detail": "v1.0.1"
         },
         {
+          "id": "30069402827",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-13T02:47:03Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "30064286261",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-13T01:37:49Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "30057856642",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-13T01:35:39Z",
+          "detail": "refs/heads/main"
+        },
+        {
           "id": "29866597109",
           "actor": "thejesh23",
           "repo": "thejesh23/sigdrift",
           "type": "push",
           "at": "2026-12-11T17:52:52Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "23127629879",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
-          "type": "release",
-          "at": "2026-12-11T16:55:27Z",
-          "detail": "v1.0.0"
-        },
-        {
-          "id": "29853982534",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
-          "type": "push",
-          "at": "2026-12-11T16:07:48Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "29830948828",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
-          "type": "push",
-          "at": "2026-12-11T13:32:07Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "29831070756",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
-          "type": "push",
-          "at": "2026-12-11T13:30:52Z",
-          "detail": "refs/heads/review-fixes-2"
-        },
-        {
-          "id": "22981585171",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
-          "type": "release",
-          "at": "2026-12-10T15:55:59Z",
-          "detail": "v0.13.0"
-        },
-        {
-          "id": "29850082568",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
-          "type": "push",
-          "at": "2026-12-10T15:55:44Z",
           "detail": "refs/heads/main"
         }
       ]
@@ -105,9 +105,41 @@
         "push",
         "release"
       ],
-      "last_activity": "2026-12-13T01:21:10Z",
+      "last_activity": "2026-12-13T18:07:12Z",
       "event_count": 88,
       "evidence": [
+        {
+          "id": "30053281599",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-13T18:07:12Z",
+          "detail": "refs/heads/data/qing-tier1-regional-transformations"
+        },
+        {
+          "id": "30073395007",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-13T08:45:10Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "30084521826",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-13T03:40:07Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "30068200468",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-13T02:29:07Z",
+          "detail": "refs/heads/main"
+        },
         {
           "id": "23254974711",
           "actor": "DeanChensj",
@@ -117,59 +149,27 @@
           "detail": "v1.7.0"
         },
         {
-          "id": "29957033402",
+          "id": "30066670820",
           "actor": "DeanChensj",
           "repo": "DeanChensj/jiangshan-map",
           "type": "push",
-          "at": "2026-12-12T09:51:33Z",
+          "at": "2026-12-13T00:06:31Z",
+          "detail": "refs/heads/docs/readme-clean-region-source"
+        },
+        {
+          "id": "30064922802",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-12T23:44:51Z",
           "detail": "refs/heads/main"
         },
         {
-          "id": "29935291133",
+          "id": "30025350884",
           "actor": "DeanChensj",
           "repo": "DeanChensj/jiangshan-map",
           "type": "push",
-          "at": "2026-12-12T06:12:36Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "29942791961",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-12T02:04:56Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "29794741929",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-11T08:01:09Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "29787877514",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-11T06:57:01Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30007365235",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-11T06:53:47Z",
-          "detail": "refs/heads/fix/audit-p0-p1-bugs"
-        },
-        {
-          "id": "29852194460",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-11T06:14:59Z",
+          "at": "2026-12-12T22:55:15Z",
           "detail": "refs/heads/main"
         }
       ]
@@ -186,7 +186,7 @@
         "release"
       ],
       "last_activity": "2026-12-13T00:37:28Z",
-      "event_count": 3,
+      "event_count": 4,
       "evidence": [
         {
           "id": "23252782223",
@@ -195,6 +195,14 @@
           "type": "release",
           "at": "2026-12-13T00:37:28Z",
           "detail": "v0.1.0"
+        },
+        {
+          "id": "30053438578",
+          "actor": "thejesh23",
+          "repo": "thejesh23/ai-policy-check",
+          "type": "push",
+          "at": "2026-12-13T00:37:26Z",
+          "detail": "refs/heads/main"
         },
         {
           "id": "29882650121",
@@ -242,6 +250,28 @@
           "type": "fork",
           "at": "2026-12-06T14:09:31Z",
           "detail": "thejesh23/faststream"
+        }
+      ]
+    },
+    {
+      "repo": "elliotglazer/astra-6-3-math",
+      "url": "https://github.com/elliotglazer/astra-6-3-math",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-13T15:56:10Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "23299494978",
+          "actor": "alreadydone",
+          "repo": "elliotglazer/astra-6-3-math",
+          "type": "star",
+          "at": "2026-12-13T15:56:10Z"
         }
       ]
     },
@@ -682,28 +712,6 @@
           "repo": "GoogleCloudPlatform/knowledge-compiler",
           "type": "star",
           "at": "2026-12-07T01:47:05Z"
-        }
-      ]
-    },
-    {
-      "repo": "gitpython-developers/GitPython",
-      "url": "https://github.com/gitpython-developers/GitPython",
-      "score": 4,
-      "actors": [
-        "thejesh23"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-06T21:30:24Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "22473083213",
-          "actor": "thejesh23",
-          "repo": "gitpython-developers/GitPython",
-          "type": "star",
-          "at": "2026-12-06T21:30:24Z"
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T10:00:11.133774Z",
+  "generated_at": "2026-12-14T02:31:40.918486Z",
   "user": "wanglu2016",
   "following_count": 10,
   "successful_count": 10,
@@ -9,23 +9,48 @@
     "thejesh23"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-12T10:00:11.133774Z",
+  "window_start": "2026-12-13T02:31:40.918486Z",
   "days": 1,
-  "candidate_count": 12,
+  "candidate_count": 11,
   "candidates": [
     {
       "repo": "thejesh23/sigdrift",
       "url": "https://github.com/thejesh23/sigdrift",
-      "score": 5,
+      "score": 6,
       "actors": [
         "thejesh23"
       ],
       "types": [
+        "push",
         "release"
       ],
-      "last_activity": "2026-12-13T02:48:46Z",
-      "event_count": 1,
+      "last_activity": "2026-12-14T01:20:35Z",
+      "event_count": 5,
       "evidence": [
+        {
+          "id": "23334174443",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "release",
+          "at": "2026-12-14T01:20:35Z",
+          "detail": "v1.0.4"
+        },
+        {
+          "id": "23291961555",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "release",
+          "at": "2026-12-13T13:52:38Z",
+          "detail": "v1.0.3"
+        },
+        {
+          "id": "23284379259",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "release",
+          "at": "2026-12-13T11:37:22Z",
+          "detail": "v1.0.2"
+        },
         {
           "id": "23259109120",
           "actor": "thejesh23",
@@ -33,58 +58,20 @@
           "type": "release",
           "at": "2026-12-13T02:48:46Z",
           "detail": "v1.0.1"
-        }
-      ]
-    },
-    {
-      "repo": "DeanChensj/jiangshan-map",
-      "url": "https://github.com/DeanChensj/jiangshan-map",
-      "score": 5,
-      "actors": [
-        "DeanChensj"
-      ],
-      "types": [
-        "release"
-      ],
-      "last_activity": "2026-12-13T01:21:10Z",
-      "event_count": 1,
-      "evidence": [
+        },
         {
-          "id": "23254974711",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "release",
-          "at": "2026-12-13T01:21:10Z",
-          "detail": "v1.7.0"
-        }
-      ]
-    },
-    {
-      "repo": "thejesh23/ai-policy-check",
-      "url": "https://github.com/thejesh23/ai-policy-check",
-      "score": 5,
-      "actors": [
-        "thejesh23"
-      ],
-      "types": [
-        "release"
-      ],
-      "last_activity": "2026-12-13T00:37:28Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "23252782223",
+          "id": "30069402827",
           "actor": "thejesh23",
-          "repo": "thejesh23/ai-policy-check",
-          "type": "release",
-          "at": "2026-12-13T00:37:28Z",
-          "detail": "v0.1.0"
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-13T02:47:03Z",
+          "detail": "refs/heads/main"
         }
       ]
     },
     {
-      "repo": "AxiomMath/CollatzPositiveDensity",
-      "url": "https://github.com/AxiomMath/CollatzPositiveDensity",
+      "repo": "elliotglazer/astra-6-3-math",
+      "url": "https://github.com/elliotglazer/astra-6-3-math",
       "score": 4,
       "actors": [
         "alreadydone"
@@ -92,59 +79,15 @@
       "types": [
         "star"
       ],
-      "last_activity": "2026-12-12T13:27:24Z",
+      "last_activity": "2026-12-13T15:56:10Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "23214365038",
+          "id": "23299494978",
           "actor": "alreadydone",
-          "repo": "AxiomMath/CollatzPositiveDensity",
+          "repo": "elliotglazer/astra-6-3-math",
           "type": "star",
-          "at": "2026-12-12T13:27:24Z"
-        }
-      ]
-    },
-    {
-      "repo": "AxiomMath/EnumerativeCombinatorics",
-      "url": "https://github.com/AxiomMath/EnumerativeCombinatorics",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-12T12:59:09Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "23212829047",
-          "actor": "alreadydone",
-          "repo": "AxiomMath/EnumerativeCombinatorics",
-          "type": "star",
-          "at": "2026-12-12T12:59:09Z"
-        }
-      ]
-    },
-    {
-      "repo": "feixukeji/bqs-two-limit-cycles",
-      "url": "https://github.com/feixukeji/bqs-two-limit-cycles",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-12T10:57:53Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "23206527642",
-          "actor": "alreadydone",
-          "repo": "feixukeji/bqs-two-limit-cycles",
-          "type": "star",
-          "at": "2026-12-12T10:57:53Z"
+          "at": "2026-12-13T15:56:10Z"
         }
       ]
     },
@@ -158,78 +101,78 @@
       "types": [
         "push"
       ],
-      "last_activity": "2026-12-12T19:14:06Z",
-      "event_count": 26,
+      "last_activity": "2026-12-14T00:50:42Z",
+      "event_count": 22,
       "evidence": [
         {
-          "id": "30009341876",
+          "id": "30090197559",
           "actor": "dbourdeau",
           "repo": "dbourdeau/cyphersolver",
           "type": "push",
-          "at": "2026-12-12T19:14:06Z",
+          "at": "2026-12-14T00:50:42Z",
           "detail": "refs/heads/main"
         },
         {
-          "id": "30001988170",
+          "id": "30089930672",
           "actor": "dbourdeau",
           "repo": "dbourdeau/cyphersolver",
           "type": "push",
-          "at": "2026-12-12T17:59:56Z",
+          "at": "2026-12-14T00:48:12Z",
           "detail": "refs/heads/main"
         },
         {
-          "id": "29993685908",
+          "id": "30090160743",
           "actor": "dbourdeau",
           "repo": "dbourdeau/cyphersolver",
           "type": "push",
-          "at": "2026-12-12T17:52:12Z",
+          "at": "2026-12-14T00:45:16Z",
           "detail": "refs/heads/main"
         },
         {
-          "id": "29997222493",
+          "id": "30089361251",
           "actor": "dbourdeau",
           "repo": "dbourdeau/cyphersolver",
           "type": "push",
-          "at": "2026-12-12T17:48:31Z",
+          "at": "2026-12-14T00:42:19Z",
           "detail": "refs/heads/main"
         },
         {
-          "id": "29991978963",
+          "id": "30088861380",
           "actor": "dbourdeau",
           "repo": "dbourdeau/cyphersolver",
           "type": "push",
-          "at": "2026-12-12T17:31:42Z",
+          "at": "2026-12-14T00:37:18Z",
           "detail": "refs/heads/main"
         },
         {
-          "id": "29995499828",
+          "id": "30088386320",
           "actor": "dbourdeau",
           "repo": "dbourdeau/cyphersolver",
           "type": "push",
-          "at": "2026-12-12T17:30:56Z",
-          "detail": "refs/heads/codex/historical-cipher-sweep-2026-12-12"
+          "at": "2026-12-14T00:32:14Z",
+          "detail": "refs/heads/main"
         },
         {
-          "id": "30006462950",
+          "id": "30084692595",
           "actor": "dbourdeau",
           "repo": "dbourdeau/cyphersolver",
           "type": "push",
-          "at": "2026-12-12T17:06:57Z",
-          "detail": "refs/heads/review-20261211c"
+          "at": "2026-12-13T23:44:58Z",
+          "detail": "refs/heads/main"
         },
         {
-          "id": "29989629540",
+          "id": "30083526763",
           "actor": "dbourdeau",
           "repo": "dbourdeau/cyphersolver",
           "type": "push",
-          "at": "2026-12-12T17:03:06Z",
+          "at": "2026-12-13T23:30:33Z",
           "detail": "refs/heads/main"
         }
       ]
     },
     {
-      "repo": "minimumnz/cyphersolver",
-      "url": "https://github.com/minimumnz/cyphersolver",
+      "repo": "aaymeloglu/cyphersolver",
+      "url": "https://github.com/aaymeloglu/cyphersolver",
       "score": 1,
       "actors": [
         "dbourdeau"
@@ -237,141 +180,32 @@
       "types": [
         "push"
       ],
-      "last_activity": "2026-12-12T17:35:53Z",
-      "event_count": 2,
+      "last_activity": "2026-12-14T00:44:40Z",
+      "event_count": 3,
       "evidence": [
         {
-          "id": "30009207957",
+          "id": "30089563807",
           "actor": "dbourdeau",
-          "repo": "minimumnz/cyphersolver",
+          "repo": "aaymeloglu/cyphersolver",
           "type": "push",
-          "at": "2026-12-12T17:35:53Z",
-          "detail": "refs/heads/contribute/seure43"
+          "at": "2026-12-14T00:44:40Z",
+          "detail": "refs/heads/verify-figaro1877vta"
         },
         {
-          "id": "29989621219",
+          "id": "30079981896",
           "actor": "dbourdeau",
-          "repo": "minimumnz/cyphersolver",
+          "repo": "aaymeloglu/cyphersolver",
           "type": "push",
-          "at": "2026-12-12T16:34:09Z",
-          "detail": "refs/heads/contribute/ambro-letterforms"
-        }
-      ]
-    },
-    {
-      "repo": "CraigVG/cyphersolver",
-      "url": "https://github.com/CraigVG/cyphersolver",
-      "score": 1,
-      "actors": [
-        "dbourdeau"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-12T17:33:30Z",
-      "event_count": 7,
-      "evidence": [
-        {
-          "id": "29995710039",
-          "actor": "dbourdeau",
-          "repo": "CraigVG/cyphersolver",
-          "type": "push",
-          "at": "2026-12-12T17:33:30Z",
-          "detail": "refs/heads/macdonald1890-caron"
+          "at": "2026-12-13T02:39:08Z",
+          "detail": "refs/heads/figaro1882b"
         },
         {
-          "id": "29995513001",
+          "id": "30055967727",
           "actor": "dbourdeau",
-          "repo": "CraigVG/cyphersolver",
+          "repo": "aaymeloglu/cyphersolver",
           "type": "push",
-          "at": "2026-12-12T17:31:05Z",
-          "detail": "refs/heads/macdonald1891-vanhorne"
-        },
-        {
-          "id": "29991746084",
-          "actor": "dbourdeau",
-          "repo": "CraigVG/cyphersolver",
-          "type": "push",
-          "at": "2026-12-12T17:28:21Z",
-          "detail": "refs/heads/macdonald1891-scarth"
-        },
-        {
-          "id": "29989158515",
-          "actor": "dbourdeau",
-          "repo": "CraigVG/cyphersolver",
-          "type": "push",
-          "at": "2026-12-12T16:30:14Z",
-          "detail": "refs/heads/alifuad1921"
-        },
-        {
-          "id": "29988656678",
-          "actor": "dbourdeau",
-          "repo": "CraigVG/cyphersolver",
-          "type": "push",
-          "at": "2026-12-12T16:25:30Z",
-          "detail": "refs/heads/chicherin1919no1499"
-        },
-        {
-          "id": "30008354162",
-          "actor": "dbourdeau",
-          "repo": "CraigVG/cyphersolver",
-          "type": "push",
-          "at": "2026-12-12T16:13:17Z",
-          "detail": "refs/heads/paets1673-1674"
-        },
-        {
-          "id": "30000886278",
-          "actor": "dbourdeau",
-          "repo": "CraigVG/cyphersolver",
-          "type": "push",
-          "at": "2026-12-12T16:05:42Z",
-          "detail": "refs/heads/craigvg-badgasteinpostcard1908"
-        }
-      ]
-    },
-    {
-      "repo": "bdudout/cyphersolver",
-      "url": "https://github.com/bdudout/cyphersolver",
-      "score": 1,
-      "actors": [
-        "dbourdeau"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-12T16:56:19Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "30012617238",
-          "actor": "dbourdeau",
-          "repo": "bdudout/cyphersolver",
-          "type": "push",
-          "at": "2026-12-12T16:56:19Z",
-          "detail": "refs/heads/dudout/bonde1675code246-held-out"
-        }
-      ]
-    },
-    {
-      "repo": "impossiblebearclaw/cyphersolver",
-      "url": "https://github.com/impossiblebearclaw/cyphersolver",
-      "score": 1,
-      "actors": [
-        "dbourdeau"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-12T16:48:47Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "30011912639",
-          "actor": "dbourdeau",
-          "repo": "impossiblebearclaw/cyphersolver",
-          "type": "push",
-          "at": "2026-12-12T16:48:47Z",
-          "detail": "refs/heads/piasecki1771-stage22-scripts-impossiblebearclaw"
+          "at": "2026-12-13T02:36:14Z",
+          "detail": "refs/heads/figaro1896irma"
         }
       ]
     },
@@ -385,56 +219,242 @@
       "types": [
         "push"
       ],
-      "last_activity": "2026-12-12T15:44:21Z",
-      "event_count": 6,
+      "last_activity": "2026-12-14T00:14:42Z",
+      "event_count": 5,
       "evidence": [
         {
-          "id": "30011932785",
+          "id": "30086708612",
           "actor": "dbourdeau",
           "repo": "ajbeling/cyphersolver",
           "type": "push",
-          "at": "2026-12-12T15:44:21Z",
-          "detail": "refs/heads/kain1915-new"
+          "at": "2026-12-14T00:14:42Z",
+          "detail": "refs/heads/biala-1771-piasecki-grille"
         },
         {
-          "id": "29988168186",
+          "id": "30085073548",
           "actor": "dbourdeau",
           "repo": "ajbeling/cyphersolver",
           "type": "push",
-          "at": "2026-12-12T15:41:59Z",
-          "detail": "refs/heads/sartine1775-1762-v3"
+          "at": "2026-12-13T23:57:55Z",
+          "detail": "refs/heads/salambo-6985-circular"
         },
         {
-          "id": "29984282608",
+          "id": "30084881169",
           "actor": "dbourdeau",
           "repo": "ajbeling/cyphersolver",
           "type": "push",
-          "at": "2026-12-12T15:39:37Z",
-          "detail": "refs/heads/trezzo1464-cremona-key"
+          "at": "2026-12-13T23:55:25Z",
+          "detail": "refs/heads/salambo-8870-pinsker"
         },
         {
-          "id": "30004587568",
+          "id": "30084409867",
           "actor": "dbourdeau",
           "repo": "ajbeling/cyphersolver",
           "type": "push",
-          "at": "2026-12-12T15:34:53Z",
-          "detail": "refs/heads/alderotti1431-new"
+          "at": "2026-12-13T23:41:34Z",
+          "detail": "refs/heads/salambo-6953-exchanges"
         },
         {
-          "id": "29987286170",
+          "id": "30079659229",
           "actor": "dbourdeau",
           "repo": "ajbeling/cyphersolver",
           "type": "push",
-          "at": "2026-12-12T15:32:30Z",
-          "detail": "refs/heads/kirchmann1717-keytable"
+          "at": "2026-12-13T23:00:02Z",
+          "detail": "refs/heads/warsaw-raion-946"
+        }
+      ]
+    },
+    {
+      "repo": "GeorgeLasry/cyphersolver",
+      "url": "https://github.com/GeorgeLasry/cyphersolver",
+      "score": 1,
+      "actors": [
+        "dbourdeau"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2026-12-13T20:26:09Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "30064301630",
+          "actor": "dbourdeau",
+          "repo": "GeorgeLasry/cyphersolver",
+          "type": "push",
+          "at": "2026-12-13T20:26:09Z",
+          "detail": "refs/heads/stockholm1918-ww1ciphers"
+        }
+      ]
+    },
+    {
+      "repo": "DeanChensj/jiangshan-map",
+      "url": "https://github.com/DeanChensj/jiangshan-map",
+      "score": 1,
+      "actors": [
+        "DeanChensj"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2026-12-13T18:07:12Z",
+      "event_count": 3,
+      "evidence": [
+        {
+          "id": "30053281599",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-13T18:07:12Z",
+          "detail": "refs/heads/data/qing-tier1-regional-transformations"
         },
         {
-          "id": "29981930310",
-          "actor": "dbourdeau",
-          "repo": "ajbeling/cyphersolver",
+          "id": "30073395007",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
           "type": "push",
-          "at": "2026-12-12T15:30:03Z",
-          "detail": "refs/heads/hesse1620-new"
+          "at": "2026-12-13T08:45:10Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "30084521826",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-13T03:40:07Z",
+          "detail": "refs/heads/main"
+        }
+      ]
+    },
+    {
+      "repo": "thejesh23/FastGPT",
+      "url": "https://github.com/thejesh23/FastGPT",
+      "score": 1,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2026-12-13T11:47:31Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "30082600937",
+          "actor": "thejesh23",
+          "repo": "thejesh23/FastGPT",
+          "type": "push",
+          "at": "2026-12-13T11:47:31Z",
+          "detail": "refs/heads/fix/stream-think-end-tag"
+        }
+      ]
+    },
+    {
+      "repo": "thejesh23/better-auth",
+      "url": "https://github.com/thejesh23/better-auth",
+      "score": 1,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2026-12-13T11:36:05Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "30081446198",
+          "actor": "thejesh23",
+          "repo": "thejesh23/better-auth",
+          "type": "push",
+          "at": "2026-12-13T11:36:05Z",
+          "detail": "refs/heads/fix/openapi-json-enum-model-schemas"
+        }
+      ]
+    },
+    {
+      "repo": "CraigVG/cyphersolver",
+      "url": "https://github.com/CraigVG/cyphersolver",
+      "score": 1,
+      "actors": [
+        "dbourdeau"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2026-12-13T03:12:18Z",
+      "event_count": 5,
+      "evidence": [
+        {
+          "id": "30046868610",
+          "actor": "dbourdeau",
+          "repo": "CraigVG/cyphersolver",
+          "type": "push",
+          "at": "2026-12-13T03:12:18Z",
+          "detail": "refs/heads/rossia1920-more"
+        },
+        {
+          "id": "30048449236",
+          "actor": "dbourdeau",
+          "repo": "CraigVG/cyphersolver",
+          "type": "push",
+          "at": "2026-12-13T03:03:59Z",
+          "detail": "refs/heads/macdonald1890"
+        },
+        {
+          "id": "30057362079",
+          "actor": "dbourdeau",
+          "repo": "CraigVG/cyphersolver",
+          "type": "push",
+          "at": "2026-12-13T02:56:22Z",
+          "detail": "refs/heads/caw-6241-chicherin1919"
+        },
+        {
+          "id": "30069921945",
+          "actor": "dbourdeau",
+          "repo": "CraigVG/cyphersolver",
+          "type": "push",
+          "at": "2026-12-13T02:53:30Z",
+          "detail": "refs/heads/claveenrique1927-nogales-30"
+        },
+        {
+          "id": "30080173927",
+          "actor": "dbourdeau",
+          "repo": "CraigVG/cyphersolver",
+          "type": "push",
+          "at": "2026-12-13T02:41:55Z",
+          "detail": "refs/heads/pavia1548"
+        }
+      ]
+    },
+    {
+      "repo": "minimumnz/cyphersolver",
+      "url": "https://github.com/minimumnz/cyphersolver",
+      "score": 1,
+      "actors": [
+        "dbourdeau"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2026-12-13T03:09:44Z",
+      "event_count": 2,
+      "evidence": [
+        {
+          "id": "30058367736",
+          "actor": "dbourdeau",
+          "repo": "minimumnz/cyphersolver",
+          "type": "push",
+          "at": "2026-12-13T03:09:44Z",
+          "detail": "refs/heads/contribute/chasteauneuf2842"
+        },
+        {
+          "id": "30044588283",
+          "actor": "dbourdeau",
+          "repo": "minimumnz/cyphersolver",
+          "type": "push",
+          "at": "2026-12-13T02:44:47Z",
+          "detail": "refs/heads/contribute/piccolomini-dal"
         }
       ]
     }
