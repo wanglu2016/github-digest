@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T02:31:40.918486Z",
+  "generated_at": "2026-12-14T10:45:57.368651Z",
   "user": "wanglu2016",
   "following_count": 10,
   "successful_count": 10,
@@ -9,9 +9,9 @@
     "thejesh23"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-04T02:31:40.918486Z",
+  "window_start": "2026-12-04T10:45:57.368651Z",
   "days": 10,
-  "candidate_count": 84,
+  "candidate_count": 91,
   "candidates": [
     {
       "repo": "thejesh23/sigdrift",
@@ -26,7 +26,7 @@
         "star"
       ],
       "last_activity": "2026-12-14T01:20:35Z",
-      "event_count": 78,
+      "event_count": 81,
       "evidence": [
         {
           "id": "23334174443",
@@ -37,6 +37,14 @@
           "detail": "v1.0.4"
         },
         {
+          "id": "30092967210",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-14T01:18:58Z",
+          "detail": "refs/heads/main"
+        },
+        {
           "id": "23291961555",
           "actor": "thejesh23",
           "repo": "thejesh23/sigdrift",
@@ -45,12 +53,28 @@
           "detail": "v1.0.3"
         },
         {
+          "id": "30119237593",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-13T13:52:07Z",
+          "detail": "refs/heads/main"
+        },
+        {
           "id": "23284379259",
           "actor": "thejesh23",
           "repo": "thejesh23/sigdrift",
           "type": "release",
           "at": "2026-12-13T11:37:22Z",
           "detail": "v1.0.2"
+        },
+        {
+          "id": "30113350701",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-13T04:43:53Z",
+          "detail": "refs/heads/main"
         },
         {
           "id": "23259109120",
@@ -67,30 +91,6 @@
           "type": "push",
           "at": "2026-12-13T02:47:03Z",
           "detail": "refs/heads/main"
-        },
-        {
-          "id": "30064286261",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
-          "type": "push",
-          "at": "2026-12-13T01:37:49Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30057856642",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
-          "type": "push",
-          "at": "2026-12-13T01:35:39Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "29866597109",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
-          "type": "push",
-          "at": "2026-12-11T17:52:52Z",
-          "detail": "refs/heads/main"
         }
       ]
     },
@@ -105,9 +105,25 @@
         "push",
         "release"
       ],
-      "last_activity": "2026-12-13T18:07:12Z",
-      "event_count": 88,
+      "last_activity": "2026-12-14T02:32:47Z",
+      "event_count": 94,
       "evidence": [
+        {
+          "id": "30100475865",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-14T02:32:47Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "30126038593",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-13T18:34:53Z",
+          "detail": "refs/heads/data/qing-tier1-regional-transformations"
+        },
         {
           "id": "30053281599",
           "actor": "DeanChensj",
@@ -117,59 +133,43 @@
           "detail": "refs/heads/data/qing-tier1-regional-transformations"
         },
         {
+          "id": "30116535937",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-13T17:33:53Z",
+          "detail": "refs/heads/data/late-qing-uprisings-neutral-wording"
+        },
+        {
+          "id": "30119582091",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-13T17:30:40Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "30118406827",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-13T17:10:16Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "30101811127",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-13T09:36:53Z",
+          "detail": "refs/heads/main"
+        },
+        {
           "id": "30073395007",
           "actor": "DeanChensj",
           "repo": "DeanChensj/jiangshan-map",
           "type": "push",
           "at": "2026-12-13T08:45:10Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30084521826",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-13T03:40:07Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30068200468",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-13T02:29:07Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "23254974711",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "release",
-          "at": "2026-12-13T01:21:10Z",
-          "detail": "v1.7.0"
-        },
-        {
-          "id": "30066670820",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-13T00:06:31Z",
-          "detail": "refs/heads/docs/readme-clean-region-source"
-        },
-        {
-          "id": "30064922802",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-12T23:44:51Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30025350884",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-12T22:55:15Z",
           "detail": "refs/heads/main"
         }
       ]
@@ -250,6 +250,94 @@
           "type": "fork",
           "at": "2026-12-06T14:09:31Z",
           "detail": "thejesh23/faststream"
+        }
+      ]
+    },
+    {
+      "repo": "erenup/ogg-ces-rational-torsion",
+      "url": "https://github.com/erenup/ogg-ces-rational-torsion",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-14T09:09:21Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "23370167634",
+          "actor": "alreadydone",
+          "repo": "erenup/ogg-ces-rational-torsion",
+          "type": "star",
+          "at": "2026-12-14T09:09:21Z"
+        }
+      ]
+    },
+    {
+      "repo": "scottnarmstrong/FPP-fluctuations",
+      "url": "https://github.com/scottnarmstrong/FPP-fluctuations",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-14T08:13:43Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "23364780446",
+          "actor": "alreadydone",
+          "repo": "scottnarmstrong/FPP-fluctuations",
+          "type": "star",
+          "at": "2026-12-14T08:13:43Z"
+        }
+      ]
+    },
+    {
+      "repo": "cjanjigi/KPZ",
+      "url": "https://github.com/cjanjigi/KPZ",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-14T08:10:01Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "23364428239",
+          "actor": "alreadydone",
+          "repo": "cjanjigi/KPZ",
+          "type": "star",
+          "at": "2026-12-14T08:10:01Z"
+        }
+      ]
+    },
+    {
+      "repo": "pylint-dev/pylint",
+      "url": "https://github.com/pylint-dev/pylint",
+      "score": 4,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-14T04:13:15Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "23345668196",
+          "actor": "thejesh23",
+          "repo": "pylint-dev/pylint",
+          "type": "star",
+          "at": "2026-12-14T04:13:15Z"
         }
       ]
     },
@@ -624,94 +712,6 @@
           "repo": "apgoucher/z2_eq_bm4",
           "type": "star",
           "at": "2026-12-07T19:31:34Z"
-        }
-      ]
-    },
-    {
-      "repo": "manolesc/ExoticFourSphere",
-      "url": "https://github.com/manolesc/ExoticFourSphere",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-07T18:45:05Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "22582496339",
-          "actor": "alreadydone",
-          "repo": "manolesc/ExoticFourSphere",
-          "type": "star",
-          "at": "2026-12-07T18:45:05Z"
-        }
-      ]
-    },
-    {
-      "repo": "sphinx-contrib/sphinx-lint",
-      "url": "https://github.com/sphinx-contrib/sphinx-lint",
-      "score": 4,
-      "actors": [
-        "thejesh23"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-07T14:50:42Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "22555126298",
-          "actor": "thejesh23",
-          "repo": "sphinx-contrib/sphinx-lint",
-          "type": "star",
-          "at": "2026-12-07T14:50:42Z"
-        }
-      ]
-    },
-    {
-      "repo": "starx237/readable-ai-writing",
-      "url": "https://github.com/starx237/readable-ai-writing",
-      "score": 4,
-      "actors": [
-        "hax"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-07T12:37:18Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "22541664228",
-          "actor": "hax",
-          "repo": "starx237/readable-ai-writing",
-          "type": "star",
-          "at": "2026-12-07T12:37:18Z"
-        }
-      ]
-    },
-    {
-      "repo": "GoogleCloudPlatform/knowledge-compiler",
-      "url": "https://github.com/GoogleCloudPlatform/knowledge-compiler",
-      "score": 4,
-      "actors": [
-        "Evostructs"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-07T01:47:05Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "22488333169",
-          "actor": "Evostructs",
-          "repo": "GoogleCloudPlatform/knowledge-compiler",
-          "type": "star",
-          "at": "2026-12-07T01:47:05Z"
         }
       ]
     }
