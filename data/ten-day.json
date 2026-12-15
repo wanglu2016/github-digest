@@ -1,15 +1,16 @@
 {
-  "generated_at": "2026-12-15T08:43:37.900159Z",
+  "generated_at": "2026-12-15T16:50:04.758557Z",
   "user": "wanglu2016",
-  "following_count": 10,
-  "successful_count": 10,
+  "following_count": 11,
+  "successful_count": 11,
   "errors": [],
   "possibly_truncated_users": [
     "hax",
-    "dbourdeau"
+    "dbourdeau",
+    "DeanChensj"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-05T08:43:37.900159Z",
+  "window_start": "2026-12-05T16:50:04.758557Z",
   "days": 10,
   "candidate_count": 103,
   "candidates": [
@@ -105,9 +106,17 @@
         "push",
         "release"
       ],
-      "last_activity": "2026-12-14T17:26:53Z",
-      "event_count": 101,
+      "last_activity": "2026-12-14T18:10:12Z",
+      "event_count": 104,
       "evidence": [
+        {
+          "id": "30224863045",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-14T18:10:12Z",
+          "detail": "refs/heads/fix/polity-title-enumeration-comma"
+        },
         {
           "id": "30218777866",
           "actor": "DeanChensj",
@@ -117,11 +126,35 @@
           "detail": "refs/heads/feat/late-qing-roc-events"
         },
         {
+          "id": "30232164984",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-14T07:36:29Z",
+          "detail": "refs/heads/main"
+        },
+        {
           "id": "30211798220",
           "actor": "DeanChensj",
           "repo": "DeanChensj/jiangshan-map",
           "type": "push",
           "at": "2026-12-14T06:54:59Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "30227392286",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-14T06:07:59Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "30227154979",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-14T06:05:47Z",
           "detail": "refs/heads/main"
         },
         {
@@ -133,44 +166,12 @@
           "detail": "refs/heads/main"
         },
         {
-          "id": "30190849973",
+          "id": "30231841238",
           "actor": "DeanChensj",
           "repo": "DeanChensj/jiangshan-map",
           "type": "push",
-          "at": "2026-12-14T00:49:09Z",
+          "at": "2026-12-14T02:19:13Z",
           "detail": "refs/heads/main"
-        },
-        {
-          "id": "30167619467",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-13T20:45:33Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30139143857",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-13T20:41:57Z",
-          "detail": "refs/heads/refactor/simplify-annotate-and-mobile-compare"
-        },
-        {
-          "id": "30138837021",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-13T20:39:00Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30173938805",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-13T20:28:55Z",
-          "detail": "refs/heads/feat/quiz-guess-place"
         }
       ]
     },
@@ -650,6 +651,28 @@
       ]
     },
     {
+      "repo": "bilalgursen/liquid-glass",
+      "url": "https://github.com/bilalgursen/liquid-glass",
+      "score": 4,
+      "actors": [
+        "bolechen"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-11T03:28:51Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "23052075730",
+          "actor": "bolechen",
+          "repo": "bilalgursen/liquid-glass",
+          "type": "star",
+          "at": "2026-12-11T03:28:51Z"
+        }
+      ]
+    },
+    {
       "repo": "google-research/symmetric-q-stability-lean",
       "url": "https://github.com/google-research/symmetric-q-stability-lean",
       "score": 4,
@@ -690,28 +713,6 @@
           "repo": "harrytong/presburger_lean",
           "type": "star",
           "at": "2026-12-10T05:31:08Z"
-        }
-      ]
-    },
-    {
-      "repo": "google/gemini-math",
-      "url": "https://github.com/google/gemini-math",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-09T05:44:58Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "22782070919",
-          "actor": "alreadydone",
-          "repo": "google/gemini-math",
-          "type": "star",
-          "at": "2026-12-09T05:44:58Z"
         }
       ]
     }
