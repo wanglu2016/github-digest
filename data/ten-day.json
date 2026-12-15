@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-14T10:45:57.368651Z",
+  "generated_at": "2026-12-15T08:43:37.900159Z",
   "user": "wanglu2016",
   "following_count": 10,
   "successful_count": 10,
   "errors": [],
   "possibly_truncated_users": [
-    "dbourdeau",
-    "thejesh23"
+    "hax",
+    "dbourdeau"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-04T10:45:57.368651Z",
+  "window_start": "2026-12-05T08:43:37.900159Z",
   "days": 10,
-  "candidate_count": 91,
+  "candidate_count": 103,
   "candidates": [
     {
       "repo": "thejesh23/sigdrift",
@@ -26,7 +26,7 @@
         "star"
       ],
       "last_activity": "2026-12-14T01:20:35Z",
-      "event_count": 81,
+      "event_count": 84,
       "evidence": [
         {
           "id": "23334174443",
@@ -42,6 +42,22 @@
           "repo": "thejesh23/sigdrift",
           "type": "push",
           "at": "2026-12-14T01:18:58Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "30128010640",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-13T18:58:10Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "30176063834",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-13T16:33:03Z",
           "detail": "refs/heads/main"
         },
         {
@@ -61,36 +77,20 @@
           "detail": "refs/heads/main"
         },
         {
+          "id": "30149562740",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-13T13:23:26Z",
+          "detail": "refs/heads/main"
+        },
+        {
           "id": "23284379259",
           "actor": "thejesh23",
           "repo": "thejesh23/sigdrift",
           "type": "release",
           "at": "2026-12-13T11:37:22Z",
           "detail": "v1.0.2"
-        },
-        {
-          "id": "30113350701",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
-          "type": "push",
-          "at": "2026-12-13T04:43:53Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "23259109120",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
-          "type": "release",
-          "at": "2026-12-13T02:48:46Z",
-          "detail": "v1.0.1"
-        },
-        {
-          "id": "30069402827",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
-          "type": "push",
-          "at": "2026-12-13T02:47:03Z",
-          "detail": "refs/heads/main"
         }
       ]
     },
@@ -105,9 +105,25 @@
         "push",
         "release"
       ],
-      "last_activity": "2026-12-14T02:32:47Z",
-      "event_count": 94,
+      "last_activity": "2026-12-14T17:26:53Z",
+      "event_count": 101,
       "evidence": [
+        {
+          "id": "30218777866",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-14T17:26:53Z",
+          "detail": "refs/heads/feat/late-qing-roc-events"
+        },
+        {
+          "id": "30211798220",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-14T06:54:59Z",
+          "detail": "refs/heads/main"
+        },
         {
           "id": "30100475865",
           "actor": "DeanChensj",
@@ -117,60 +133,44 @@
           "detail": "refs/heads/main"
         },
         {
-          "id": "30126038593",
+          "id": "30190849973",
           "actor": "DeanChensj",
           "repo": "DeanChensj/jiangshan-map",
           "type": "push",
-          "at": "2026-12-13T18:34:53Z",
-          "detail": "refs/heads/data/qing-tier1-regional-transformations"
-        },
-        {
-          "id": "30053281599",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-13T18:07:12Z",
-          "detail": "refs/heads/data/qing-tier1-regional-transformations"
-        },
-        {
-          "id": "30116535937",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-13T17:33:53Z",
-          "detail": "refs/heads/data/late-qing-uprisings-neutral-wording"
-        },
-        {
-          "id": "30119582091",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-13T17:30:40Z",
+          "at": "2026-12-14T00:49:09Z",
           "detail": "refs/heads/main"
         },
         {
-          "id": "30118406827",
+          "id": "30167619467",
           "actor": "DeanChensj",
           "repo": "DeanChensj/jiangshan-map",
           "type": "push",
-          "at": "2026-12-13T17:10:16Z",
+          "at": "2026-12-13T20:45:33Z",
           "detail": "refs/heads/main"
         },
         {
-          "id": "30101811127",
+          "id": "30139143857",
           "actor": "DeanChensj",
           "repo": "DeanChensj/jiangshan-map",
           "type": "push",
-          "at": "2026-12-13T09:36:53Z",
+          "at": "2026-12-13T20:41:57Z",
+          "detail": "refs/heads/refactor/simplify-annotate-and-mobile-compare"
+        },
+        {
+          "id": "30138837021",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-13T20:39:00Z",
           "detail": "refs/heads/main"
         },
         {
-          "id": "30073395007",
+          "id": "30173938805",
           "actor": "DeanChensj",
           "repo": "DeanChensj/jiangshan-map",
           "type": "push",
-          "at": "2026-12-13T08:45:10Z",
-          "detail": "refs/heads/main"
+          "at": "2026-12-13T20:28:55Z",
+          "detail": "refs/heads/feat/quiz-guess-place"
         }
       ]
     },
@@ -250,6 +250,204 @@
           "type": "fork",
           "at": "2026-12-06T14:09:31Z",
           "detail": "thejesh23/faststream"
+        }
+      ]
+    },
+    {
+      "repo": "cameronfreer/vc-simpler",
+      "url": "https://github.com/cameronfreer/vc-simpler",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-15T04:12:12Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "23490699259",
+          "actor": "alreadydone",
+          "repo": "cameronfreer/vc-simpler",
+          "type": "star",
+          "at": "2026-12-15T04:12:12Z"
+        }
+      ]
+    },
+    {
+      "repo": "wrjeremy38-collab/TREE-3-is-odd",
+      "url": "https://github.com/wrjeremy38-collab/TREE-3-is-odd",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-15T04:11:18Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "23490623788",
+          "actor": "alreadydone",
+          "repo": "wrjeremy38-collab/TREE-3-is-odd",
+          "type": "star",
+          "at": "2026-12-15T04:11:18Z"
+        }
+      ]
+    },
+    {
+      "repo": "timbrigham/lean-mind-map",
+      "url": "https://github.com/timbrigham/lean-mind-map",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-15T04:10:30Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "23490553140",
+          "actor": "alreadydone",
+          "repo": "timbrigham/lean-mind-map",
+          "type": "star",
+          "at": "2026-12-15T04:10:30Z"
+        }
+      ]
+    },
+    {
+      "repo": "MatthewHT/Vaughts-conjecture",
+      "url": "https://github.com/MatthewHT/Vaughts-conjecture",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-15T04:09:45Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "23490488841",
+          "actor": "alreadydone",
+          "repo": "MatthewHT/Vaughts-conjecture",
+          "type": "star",
+          "at": "2026-12-15T04:09:45Z"
+        }
+      ]
+    },
+    {
+      "repo": "cameronfreer/vaught-conjecture-counterexample",
+      "url": "https://github.com/cameronfreer/vaught-conjecture-counterexample",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-15T04:09:35Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "23490478720",
+          "actor": "alreadydone",
+          "repo": "cameronfreer/vaught-conjecture-counterexample",
+          "type": "star",
+          "at": "2026-12-15T04:09:35Z"
+        }
+      ]
+    },
+    {
+      "repo": "jrobert1430-cyber/alpoge-dec14-reading-guide",
+      "url": "https://github.com/jrobert1430-cyber/alpoge-dec14-reading-guide",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-15T02:40:43Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "23482979395",
+          "actor": "alreadydone",
+          "repo": "jrobert1430-cyber/alpoge-dec14-reading-guide",
+          "type": "star",
+          "at": "2026-12-15T02:40:43Z"
+        }
+      ]
+    },
+    {
+      "repo": "Deicyde/alpoge-dec14",
+      "url": "https://github.com/Deicyde/alpoge-dec14",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-15T02:38:34Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "23482788065",
+          "actor": "alreadydone",
+          "repo": "Deicyde/alpoge-dec14",
+          "type": "star",
+          "at": "2026-12-15T02:38:34Z"
+        }
+      ]
+    },
+    {
+      "repo": "agupta/effective-approximate-groups",
+      "url": "https://github.com/agupta/effective-approximate-groups",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-14T16:28:33Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "23417398796",
+          "actor": "alreadydone",
+          "repo": "agupta/effective-approximate-groups",
+          "type": "star",
+          "at": "2026-12-14T16:28:33Z"
+        }
+      ]
+    },
+    {
+      "repo": "shuxuezhuyi/lean-low-dimensional-topology",
+      "url": "https://github.com/shuxuezhuyi/lean-low-dimensional-topology",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-14T16:14:58Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "23415565336",
+          "actor": "alreadydone",
+          "repo": "shuxuezhuyi/lean-low-dimensional-topology",
+          "type": "star",
+          "at": "2026-12-14T16:14:58Z"
         }
       ]
     },
@@ -514,204 +712,6 @@
           "repo": "google/gemini-math",
           "type": "star",
           "at": "2026-12-09T05:44:58Z"
-        }
-      ]
-    },
-    {
-      "repo": "qarmin/czkawka",
-      "url": "https://github.com/qarmin/czkawka",
-      "score": 4,
-      "actors": [
-        "Evostructs"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-09T03:21:07Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "22771294391",
-          "actor": "Evostructs",
-          "repo": "qarmin/czkawka",
-          "type": "star",
-          "at": "2026-12-09T03:21:07Z"
-        }
-      ]
-    },
-    {
-      "repo": "CBirkbeck/resolutionOfSingularities",
-      "url": "https://github.com/CBirkbeck/resolutionOfSingularities",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-08T14:31:29Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "22693023052",
-          "actor": "alreadydone",
-          "repo": "CBirkbeck/resolutionOfSingularities",
-          "type": "star",
-          "at": "2026-12-08T14:31:29Z"
-        }
-      ]
-    },
-    {
-      "repo": "riccardobrasca/statements_12_07",
-      "url": "https://github.com/riccardobrasca/statements_12_07",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-08T14:23:54Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "22692231555",
-          "actor": "alreadydone",
-          "repo": "riccardobrasca/statements_12_07",
-          "type": "star",
-          "at": "2026-12-08T14:23:54Z"
-        }
-      ]
-    },
-    {
-      "repo": "lean-dojo/SymLean",
-      "url": "https://github.com/lean-dojo/SymLean",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-08T14:16:51Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "22691507738",
-          "actor": "alreadydone",
-          "repo": "lean-dojo/SymLean",
-          "type": "star",
-          "at": "2026-12-08T14:16:51Z"
-        }
-      ]
-    },
-    {
-      "repo": "lean-dojo/PDEAtlas",
-      "url": "https://github.com/lean-dojo/PDEAtlas",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-08T14:16:51Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "22691505331",
-          "actor": "alreadydone",
-          "repo": "lean-dojo/PDEAtlas",
-          "type": "star",
-          "at": "2026-12-08T14:16:51Z"
-        }
-      ]
-    },
-    {
-      "repo": "lean-dojo/BlowupZoo",
-      "url": "https://github.com/lean-dojo/BlowupZoo",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-08T14:16:51Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "22691507085",
-          "actor": "alreadydone",
-          "repo": "lean-dojo/BlowupZoo",
-          "type": "star",
-          "at": "2026-12-08T14:16:51Z"
-        }
-      ]
-    },
-    {
-      "repo": "princeanand099/LinearIndependenceLog2Pi2",
-      "url": "https://github.com/princeanand099/LinearIndependenceLog2Pi2",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-08T12:41:21Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "22681672239",
-          "actor": "alreadydone",
-          "repo": "princeanand099/LinearIndependenceLog2Pi2",
-          "type": "star",
-          "at": "2026-12-08T12:41:21Z"
-        }
-      ]
-    },
-    {
-      "repo": "CraigVG/roman-letters-network",
-      "url": "https://github.com/CraigVG/roman-letters-network",
-      "score": 4,
-      "actors": [
-        "dbourdeau"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-07T22:39:49Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "22607069065",
-          "actor": "dbourdeau",
-          "repo": "CraigVG/roman-letters-network",
-          "type": "star",
-          "at": "2026-12-07T22:39:49Z"
-        }
-      ]
-    },
-    {
-      "repo": "apgoucher/z2_eq_bm4",
-      "url": "https://github.com/apgoucher/z2_eq_bm4",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-07T19:31:34Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "22587137590",
-          "actor": "alreadydone",
-          "repo": "apgoucher/z2_eq_bm4",
-          "type": "star",
-          "at": "2026-12-07T19:31:34Z"
         }
       ]
     }
