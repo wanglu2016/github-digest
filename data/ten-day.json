@@ -1,16 +1,14 @@
 {
-  "generated_at": "2026-12-15T16:50:04.758557Z",
+  "generated_at": "2026-12-16T05:04:27.057899Z",
   "user": "wanglu2016",
   "following_count": 11,
   "successful_count": 11,
   "errors": [],
   "possibly_truncated_users": [
-    "hax",
-    "dbourdeau",
-    "DeanChensj"
+    "dbourdeau"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-05T16:50:04.758557Z",
+  "window_start": "2026-12-06T05:04:27.057899Z",
   "days": 10,
   "candidate_count": 103,
   "candidates": [
@@ -106,9 +104,25 @@
         "push",
         "release"
       ],
-      "last_activity": "2026-12-14T18:10:12Z",
-      "event_count": 104,
+      "last_activity": "2026-12-14T20:00:56Z",
+      "event_count": 106,
       "evidence": [
+        {
+          "id": "30292168564",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-14T20:00:56Z",
+          "detail": "refs/heads/feat/era-ruler-unified"
+        },
+        {
+          "id": "30287846398",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-14T18:38:04Z",
+          "detail": "refs/heads/main"
+        },
         {
           "id": "30224863045",
           "actor": "DeanChensj",
@@ -118,12 +132,28 @@
           "detail": "refs/heads/fix/polity-title-enumeration-comma"
         },
         {
+          "id": "30273464629",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-14T17:32:37Z",
+          "detail": "refs/heads/main"
+        },
+        {
           "id": "30218777866",
           "actor": "DeanChensj",
           "repo": "DeanChensj/jiangshan-map",
           "type": "push",
           "at": "2026-12-14T17:26:53Z",
           "detail": "refs/heads/feat/late-qing-roc-events"
+        },
+        {
+          "id": "30291284387",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-14T17:12:51Z",
+          "detail": "refs/heads/main"
         },
         {
           "id": "30232164984",
@@ -139,38 +169,6 @@
           "repo": "DeanChensj/jiangshan-map",
           "type": "push",
           "at": "2026-12-14T06:54:59Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30227392286",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-14T06:07:59Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30227154979",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-14T06:05:47Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30100475865",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-14T02:32:47Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30231841238",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-14T02:19:13Z",
           "detail": "refs/heads/main"
         }
       ]
@@ -251,6 +249,50 @@
           "type": "fork",
           "at": "2026-12-06T14:09:31Z",
           "detail": "thejesh23/faststream"
+        }
+      ]
+    },
+    {
+      "repo": "1337isnot1337/alpoge-lean-deobfuscated",
+      "url": "https://github.com/1337isnot1337/alpoge-lean-deobfuscated",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-16T05:01:26Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "23641311864",
+          "actor": "alreadydone",
+          "repo": "1337isnot1337/alpoge-lean-deobfuscated",
+          "type": "star",
+          "at": "2026-12-16T05:01:26Z"
+        }
+      ]
+    },
+    {
+      "repo": "LewisOrton/tailremote",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "score": 4,
+      "actors": [
+        "Evostructs"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-15T17:20:40Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "23572914968",
+          "actor": "Evostructs",
+          "repo": "LewisOrton/tailremote",
+          "type": "star",
+          "at": "2026-12-15T17:20:40Z"
         }
       ]
     },
@@ -669,50 +711,6 @@
           "repo": "bilalgursen/liquid-glass",
           "type": "star",
           "at": "2026-12-11T03:28:51Z"
-        }
-      ]
-    },
-    {
-      "repo": "google-research/symmetric-q-stability-lean",
-      "url": "https://github.com/google-research/symmetric-q-stability-lean",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-10T06:03:23Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "22923817822",
-          "actor": "alreadydone",
-          "repo": "google-research/symmetric-q-stability-lean",
-          "type": "star",
-          "at": "2026-12-10T06:03:23Z"
-        }
-      ]
-    },
-    {
-      "repo": "harrytong/presburger_lean",
-      "url": "https://github.com/harrytong/presburger_lean",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-10T05:31:08Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "22921333035",
-          "actor": "alreadydone",
-          "repo": "harrytong/presburger_lean",
-          "type": "star",
-          "at": "2026-12-10T05:31:08Z"
         }
       ]
     }
