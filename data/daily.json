@@ -1,16 +1,17 @@
 {
-  "generated_at": "2026-12-16T05:04:27.057899Z",
+  "generated_at": "2026-12-16T10:12:52.856867Z",
   "user": "wanglu2016",
   "following_count": 11,
   "successful_count": 11,
   "errors": [],
   "possibly_truncated_users": [
-    "dbourdeau"
+    "dbourdeau",
+    "DeanChensj"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-15T05:04:27.057899Z",
+  "window_start": "2026-12-15T10:12:52.856867Z",
   "days": 1,
-  "candidate_count": 8,
+  "candidate_count": 6,
   "candidates": [
     {
       "repo": "1337isnot1337/alpoge-lean-deobfuscated",
@@ -57,29 +58,6 @@
       ]
     },
     {
-      "repo": "cpplint/cpplint",
-      "url": "https://github.com/cpplint/cpplint",
-      "score": 3,
-      "actors": [
-        "thejesh23"
-      ],
-      "types": [
-        "fork"
-      ],
-      "last_activity": "2026-12-15T08:20:16Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "23512330506",
-          "actor": "thejesh23",
-          "repo": "cpplint/cpplint",
-          "type": "fork",
-          "at": "2026-12-15T08:20:16Z",
-          "detail": "thejesh23/cpplint"
-        }
-      ]
-    },
-    {
       "repo": "dbourdeau/cyphersolver",
       "url": "https://github.com/dbourdeau/cyphersolver",
       "score": 1,
@@ -90,7 +68,7 @@
         "push"
       ],
       "last_activity": "2026-12-16T02:15:35Z",
-      "event_count": 5,
+      "event_count": 6,
       "evidence": [
         {
           "id": "30300004083",
@@ -122,6 +100,14 @@
           "repo": "dbourdeau/cyphersolver",
           "type": "push",
           "at": "2026-12-16T00:38:13Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "30282793252",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-15T23:47:44Z",
           "detail": "refs/heads/main"
         },
         {
@@ -181,48 +167,25 @@
       ]
     },
     {
-      "repo": "bolechen/serverless-cost-guardrails",
-      "url": "https://github.com/bolechen/serverless-cost-guardrails",
+      "repo": "hax/parser-test-suite",
+      "url": "https://github.com/hax/parser-test-suite",
       "score": 1,
       "actors": [
-        "bolechen"
+        "hax"
       ],
       "types": [
         "push"
       ],
-      "last_activity": "2026-12-15T07:47:42Z",
+      "last_activity": "2026-12-15T14:05:28Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "30274702189",
-          "actor": "bolechen",
-          "repo": "bolechen/serverless-cost-guardrails",
+          "id": "30325972017",
+          "actor": "hax",
+          "repo": "hax/parser-test-suite",
           "type": "push",
-          "at": "2026-12-15T07:47:42Z",
-          "detail": "refs/heads/main"
-        }
-      ]
-    },
-    {
-      "repo": "yxjsxy/jiangshan-map",
-      "url": "https://github.com/yxjsxy/jiangshan-map",
-      "score": 1,
-      "actors": [
-        "DeanChensj"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-15T05:13:50Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "30258950308",
-          "actor": "DeanChensj",
-          "repo": "yxjsxy/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-15T05:13:50Z",
-          "detail": "refs/heads/patch-2"
+          "at": "2026-12-15T14:05:28Z",
+          "detail": "refs/heads/fix/ts-rules-classify"
         }
       ]
     }

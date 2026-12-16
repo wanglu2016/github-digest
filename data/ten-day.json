@@ -1,31 +1,111 @@
 {
-  "generated_at": "2026-12-16T05:04:27.057899Z",
+  "generated_at": "2026-12-16T10:12:52.856867Z",
   "user": "wanglu2016",
   "following_count": 11,
   "successful_count": 11,
   "errors": [],
   "possibly_truncated_users": [
-    "dbourdeau"
+    "dbourdeau",
+    "DeanChensj"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-06T05:04:27.057899Z",
+  "window_start": "2026-12-06T10:12:52.856867Z",
   "days": 10,
-  "candidate_count": 103,
+  "candidate_count": 99,
   "candidates": [
+    {
+      "repo": "DeanChensj/jiangshan-map",
+      "url": "https://github.com/DeanChensj/jiangshan-map",
+      "score": 6,
+      "actors": [
+        "DeanChensj"
+      ],
+      "types": [
+        "push",
+        "release"
+      ],
+      "last_activity": "2026-12-14T20:00:56Z",
+      "event_count": 105,
+      "evidence": [
+        {
+          "id": "30292168564",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-14T20:00:56Z",
+          "detail": "refs/heads/feat/era-ruler-unified"
+        },
+        {
+          "id": "30325758785",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-14T18:56:30Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "30287846398",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-14T18:38:04Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "30322260912",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-14T18:29:06Z",
+          "detail": "refs/heads/fix/dongjin-bingzhou-qianyan"
+        },
+        {
+          "id": "30322086715",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-14T18:17:37Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "30224863045",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-14T18:10:12Z",
+          "detail": "refs/heads/fix/polity-title-enumeration-comma"
+        },
+        {
+          "id": "30273464629",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-14T17:32:37Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "30218777866",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-14T17:26:53Z",
+          "detail": "refs/heads/feat/late-qing-roc-events"
+        }
+      ]
+    },
     {
       "repo": "thejesh23/sigdrift",
       "url": "https://github.com/thejesh23/sigdrift",
-      "score": 7,
+      "score": 6,
       "actors": [
         "thejesh23"
       ],
       "types": [
         "push",
-        "release",
-        "star"
+        "release"
       ],
       "last_activity": "2026-12-14T01:20:35Z",
-      "event_count": 84,
+      "event_count": 65,
       "evidence": [
         {
           "id": "23334174443",
@@ -90,86 +170,6 @@
           "type": "release",
           "at": "2026-12-13T11:37:22Z",
           "detail": "v1.0.2"
-        }
-      ]
-    },
-    {
-      "repo": "DeanChensj/jiangshan-map",
-      "url": "https://github.com/DeanChensj/jiangshan-map",
-      "score": 6,
-      "actors": [
-        "DeanChensj"
-      ],
-      "types": [
-        "push",
-        "release"
-      ],
-      "last_activity": "2026-12-14T20:00:56Z",
-      "event_count": 106,
-      "evidence": [
-        {
-          "id": "30292168564",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-14T20:00:56Z",
-          "detail": "refs/heads/feat/era-ruler-unified"
-        },
-        {
-          "id": "30287846398",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-14T18:38:04Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30224863045",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-14T18:10:12Z",
-          "detail": "refs/heads/fix/polity-title-enumeration-comma"
-        },
-        {
-          "id": "30273464629",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-14T17:32:37Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30218777866",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-14T17:26:53Z",
-          "detail": "refs/heads/feat/late-qing-roc-events"
-        },
-        {
-          "id": "30291284387",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-14T17:12:51Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30232164984",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-14T07:36:29Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30211798220",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-14T06:54:59Z",
-          "detail": "refs/heads/main"
         }
       ]
     },
