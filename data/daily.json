@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T10:12:52.856867Z",
+  "generated_at": "2026-12-16T20:19:25.815322Z",
   "user": "wanglu2016",
   "following_count": 11,
   "successful_count": 11,
@@ -9,10 +9,76 @@
     "DeanChensj"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-15T10:12:52.856867Z",
+  "window_start": "2026-12-15T20:19:25.815322Z",
   "days": 1,
-  "candidate_count": 6,
+  "candidate_count": 11,
   "candidates": [
+    {
+      "repo": "AndrewVSutherland/alpoge-anon-claude",
+      "url": "https://github.com/AndrewVSutherland/alpoge-anon-claude",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-16T18:48:21Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "23725962991",
+          "actor": "alreadydone",
+          "repo": "AndrewVSutherland/alpoge-anon-claude",
+          "type": "star",
+          "at": "2026-12-16T18:48:21Z"
+        }
+      ]
+    },
+    {
+      "repo": "manvirjaswal/sphere-packing-dimension-4-lean",
+      "url": "https://github.com/manvirjaswal/sphere-packing-dimension-4-lean",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-16T13:25:25Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "23688242426",
+          "actor": "alreadydone",
+          "repo": "manvirjaswal/sphere-packing-dimension-4-lean",
+          "type": "star",
+          "at": "2026-12-16T13:25:25Z"
+        }
+      ]
+    },
+    {
+      "repo": "onekb/OpenUU",
+      "url": "https://github.com/onekb/OpenUU",
+      "score": 4,
+      "actors": [
+        "hardway"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-16T13:05:11Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "23686075513",
+          "actor": "hardway",
+          "repo": "onekb/OpenUU",
+          "type": "star",
+          "at": "2026-12-16T13:05:11Z"
+        }
+      ]
+    },
     {
       "repo": "1337isnot1337/alpoge-lean-deobfuscated",
       "url": "https://github.com/1337isnot1337/alpoge-lean-deobfuscated",
@@ -36,24 +102,41 @@
       ]
     },
     {
-      "repo": "LewisOrton/tailremote",
-      "url": "https://github.com/LewisOrton/tailremote",
-      "score": 4,
+      "repo": "DeanChensj/jiangshan-map",
+      "url": "https://github.com/DeanChensj/jiangshan-map",
+      "score": 1,
       "actors": [
-        "Evostructs"
+        "DeanChensj"
       ],
       "types": [
-        "star"
+        "push"
       ],
-      "last_activity": "2026-12-15T17:20:40Z",
-      "event_count": 1,
+      "last_activity": "2026-12-16T18:50:57Z",
+      "event_count": 3,
       "evidence": [
         {
-          "id": "23572914968",
-          "actor": "Evostructs",
-          "repo": "LewisOrton/tailremote",
-          "type": "star",
-          "at": "2026-12-15T17:20:40Z"
+          "id": "30364448128",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-16T18:50:57Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "30359232498",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-16T09:44:17Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "30351872949",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-16T08:48:26Z",
+          "detail": "refs/heads/feat/quiz-daily-round"
         }
       ]
     },
@@ -67,9 +150,41 @@
       "types": [
         "push"
       ],
-      "last_activity": "2026-12-16T02:15:35Z",
-      "event_count": 6,
+      "last_activity": "2026-12-16T18:05:42Z",
+      "event_count": 10,
       "evidence": [
+        {
+          "id": "30358204798",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-16T18:05:42Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "30364452017",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-16T15:21:04Z",
+          "detail": "refs/heads/claude/writeup-backlog-41ea0c"
+        },
+        {
+          "id": "30333537132",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-16T06:39:47Z",
+          "detail": "refs/heads/claude/writeup-backlog-41ea0c"
+        },
+        {
+          "id": "30332601586",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-16T06:33:07Z",
+          "detail": "refs/heads/main"
+        },
         {
           "id": "30300004083",
           "actor": "dbourdeau",
@@ -101,22 +216,83 @@
           "type": "push",
           "at": "2026-12-16T00:38:13Z",
           "detail": "refs/heads/main"
+        }
+      ]
+    },
+    {
+      "repo": "Precatio/cyphersolver",
+      "url": "https://github.com/Precatio/cyphersolver",
+      "score": 1,
+      "actors": [
+        "dbourdeau"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2026-12-16T15:18:40Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "30364068589",
+          "actor": "dbourdeau",
+          "repo": "Precatio/cyphersolver",
+          "type": "push",
+          "at": "2026-12-16T15:18:40Z",
+          "detail": "refs/heads/lewenhaupt1707-r0000913"
+        }
+      ]
+    },
+    {
+      "repo": "hax/yuku",
+      "url": "https://github.com/hax/yuku",
+      "score": 1,
+      "actors": [
+        "hax"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2026-12-16T15:09:44Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "30362736684",
+          "actor": "hax",
+          "repo": "hax/yuku",
+          "type": "push",
+          "at": "2026-12-16T15:09:44Z",
+          "detail": "refs/heads/integ/wave-next"
+        }
+      ]
+    },
+    {
+      "repo": "hax/parser-test-suite",
+      "url": "https://github.com/hax/parser-test-suite",
+      "score": 1,
+      "actors": [
+        "hax"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2026-12-16T14:48:04Z",
+      "event_count": 2,
+      "evidence": [
+        {
+          "id": "30359443956",
+          "actor": "hax",
+          "repo": "hax/parser-test-suite",
+          "type": "push",
+          "at": "2026-12-16T14:48:04Z",
+          "detail": "refs/heads/fix/ts-rules-classify"
         },
         {
-          "id": "30282793252",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
+          "id": "30343888709",
+          "actor": "hax",
+          "repo": "hax/parser-test-suite",
           "type": "push",
-          "at": "2026-12-15T23:47:44Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30274199633",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-15T21:47:08Z",
-          "detail": "refs/heads/main"
+          "at": "2026-12-16T13:09:50Z",
+          "detail": "refs/heads/fix/ts-rules-classify"
         }
       ]
     },
@@ -163,29 +339,6 @@
           "type": "push",
           "at": "2026-12-15T22:02:14Z",
           "detail": "refs/heads/dorffler1689-p603"
-        }
-      ]
-    },
-    {
-      "repo": "hax/parser-test-suite",
-      "url": "https://github.com/hax/parser-test-suite",
-      "score": 1,
-      "actors": [
-        "hax"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-15T14:05:28Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "30325972017",
-          "actor": "hax",
-          "repo": "hax/parser-test-suite",
-          "type": "push",
-          "at": "2026-12-15T14:05:28Z",
-          "detail": "refs/heads/fix/ts-rules-classify"
         }
       ]
     }
