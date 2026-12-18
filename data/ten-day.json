@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T02:21:17.531408Z",
+  "generated_at": "2026-12-18T16:48:35.059487Z",
   "user": "wanglu2016",
   "following_count": 11,
   "successful_count": 11,
@@ -9,9 +9,9 @@
     "DeanChensj"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-08T02:21:17.531408Z",
+  "window_start": "2026-12-08T16:48:35.059487Z",
   "days": 10,
-  "candidate_count": 93,
+  "candidate_count": 84,
   "candidates": [
     {
       "repo": "DeanChensj/jiangshan-map",
@@ -24,9 +24,33 @@
         "push",
         "release"
       ],
-      "last_activity": "2026-12-17T08:59:45Z",
-      "event_count": 92,
+      "last_activity": "2026-12-18T02:01:01Z",
+      "event_count": 95,
       "evidence": [
+        {
+          "id": "30542420016",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-18T02:01:01Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "30510865661",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-17T19:17:13Z",
+          "detail": "refs/heads/fix/longzhong-nanyang-note"
+        },
+        {
+          "id": "30510625773",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-17T17:46:24Z",
+          "detail": "refs/heads/main"
+        },
         {
           "id": "30453992780",
           "actor": "DeanChensj",
@@ -66,30 +90,6 @@
           "type": "push",
           "at": "2026-12-17T01:11:44Z",
           "detail": "refs/heads/main"
-        },
-        {
-          "id": "30406029134",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-17T01:09:32Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30400905973",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-17T01:04:00Z",
-          "detail": "refs/heads/ci/pr-tier-a-guard"
-        },
-        {
-          "id": "30400330982",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-17T00:59:07Z",
-          "detail": "refs/heads/main"
         }
       ]
     },
@@ -105,7 +105,7 @@
         "release"
       ],
       "last_activity": "2026-12-14T01:20:35Z",
-      "event_count": 33,
+      "event_count": 28,
       "evidence": [
         {
           "id": "23334174443",
