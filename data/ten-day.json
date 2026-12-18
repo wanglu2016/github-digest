@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:14:16.575633Z",
+  "generated_at": "2026-12-18T02:21:17.531408Z",
   "user": "wanglu2016",
   "following_count": 11,
   "successful_count": 11,
@@ -9,7 +9,7 @@
     "DeanChensj"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-07T17:14:16.575633Z",
+  "window_start": "2026-12-08T02:21:17.531408Z",
   "days": 10,
   "candidate_count": 93,
   "candidates": [
@@ -24,9 +24,17 @@
         "push",
         "release"
       ],
-      "last_activity": "2026-12-17T04:31:10Z",
-      "event_count": 103,
+      "last_activity": "2026-12-17T08:59:45Z",
+      "event_count": 92,
       "evidence": [
+        {
+          "id": "30453992780",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-17T08:59:45Z",
+          "detail": "refs/heads/main"
+        },
         {
           "id": "30403211107",
           "actor": "DeanChensj",
@@ -52,6 +60,14 @@
           "detail": "refs/heads/perf/lazy-load-polity-pane"
         },
         {
+          "id": "30486966994",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-17T01:11:44Z",
+          "detail": "refs/heads/main"
+        },
+        {
           "id": "30406029134",
           "actor": "DeanChensj",
           "repo": "DeanChensj/jiangshan-map",
@@ -74,22 +90,6 @@
           "type": "push",
           "at": "2026-12-17T00:59:07Z",
           "detail": "refs/heads/main"
-        },
-        {
-          "id": "30429680907",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-16T23:33:41Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30364448128",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-16T18:50:57Z",
-          "detail": "refs/heads/main"
         }
       ]
     },
@@ -105,7 +105,7 @@
         "release"
       ],
       "last_activity": "2026-12-14T01:20:35Z",
-      "event_count": 38,
+      "event_count": 33,
       "evidence": [
         {
           "id": "23334174443",
@@ -218,6 +218,50 @@
           "type": "push",
           "at": "2026-12-11T17:38:04Z",
           "detail": "refs/heads/fix-windows-encoding"
+        }
+      ]
+    },
+    {
+      "repo": "Vlado-V/ordinary-chowla",
+      "url": "https://github.com/Vlado-V/ordinary-chowla",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-17T19:58:59Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "23881871485",
+          "actor": "alreadydone",
+          "repo": "Vlado-V/ordinary-chowla",
+          "type": "star",
+          "at": "2026-12-17T19:58:59Z"
+        }
+      ]
+    },
+    {
+      "repo": "david44hello/paper_smale-mean-value-constant-equals-4",
+      "url": "https://github.com/david44hello/paper_smale-mean-value-constant-equals-4",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-17T19:47:02Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "23880567860",
+          "actor": "alreadydone",
+          "repo": "david44hello/paper_smale-mean-value-constant-equals-4",
+          "type": "star",
+          "at": "2026-12-17T19:47:02Z"
         }
       ]
     },
@@ -658,50 +702,6 @@
           "repo": "pylint-dev/pylint",
           "type": "star",
           "at": "2026-12-14T04:13:15Z"
-        }
-      ]
-    },
-    {
-      "repo": "elliotglazer/astra-6-3-math",
-      "url": "https://github.com/elliotglazer/astra-6-3-math",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-13T15:56:10Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "23299494978",
-          "actor": "alreadydone",
-          "repo": "elliotglazer/astra-6-3-math",
-          "type": "star",
-          "at": "2026-12-13T15:56:10Z"
-        }
-      ]
-    },
-    {
-      "repo": "AxiomMath/CollatzPositiveDensity",
-      "url": "https://github.com/AxiomMath/CollatzPositiveDensity",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-12T13:27:24Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "23214365038",
-          "actor": "alreadydone",
-          "repo": "AxiomMath/CollatzPositiveDensity",
-          "type": "star",
-          "at": "2026-12-12T13:27:24Z"
         }
       ]
     }
