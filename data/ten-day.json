@@ -1,17 +1,16 @@
 {
-  "generated_at": "2026-12-18T16:48:35.059487Z",
+  "generated_at": "2026-12-19T02:13:46.163794Z",
   "user": "wanglu2016",
   "following_count": 11,
   "successful_count": 11,
   "errors": [],
   "possibly_truncated_users": [
-    "dbourdeau",
-    "DeanChensj"
+    "dbourdeau"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-08T16:48:35.059487Z",
+  "window_start": "2026-12-09T02:13:46.163794Z",
   "days": 10,
-  "candidate_count": 84,
+  "candidate_count": 91,
   "candidates": [
     {
       "repo": "DeanChensj/jiangshan-map",
@@ -24,9 +23,17 @@
         "push",
         "release"
       ],
-      "last_activity": "2026-12-18T02:01:01Z",
-      "event_count": 95,
+      "last_activity": "2026-12-18T07:37:38Z",
+      "event_count": 94,
       "evidence": [
+        {
+          "id": "30586373070",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-18T07:37:38Z",
+          "detail": "refs/heads/main"
+        },
         {
           "id": "30542420016",
           "actor": "DeanChensj",
@@ -82,14 +89,6 @@
           "type": "push",
           "at": "2026-12-17T02:59:54Z",
           "detail": "refs/heads/perf/lazy-load-polity-pane"
-        },
-        {
-          "id": "30486966994",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-17T01:11:44Z",
-          "detail": "refs/heads/main"
         }
       ]
     },
@@ -218,6 +217,292 @@
           "type": "push",
           "at": "2026-12-11T17:38:04Z",
           "detail": "refs/heads/fix-windows-encoding"
+        }
+      ]
+    },
+    {
+      "repo": "fireflySentinel-experiments/wp-open-math-problem-llm-experiment",
+      "url": "https://github.com/fireflySentinel-experiments/wp-open-math-problem-llm-experiment",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-18T21:03:35Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24020149365",
+          "actor": "alreadydone",
+          "repo": "fireflySentinel-experiments/wp-open-math-problem-llm-experiment",
+          "type": "star",
+          "at": "2026-12-18T21:03:35Z"
+        }
+      ]
+    },
+    {
+      "repo": "FireflySentinel/bost-conjecture",
+      "url": "https://github.com/FireflySentinel/bost-conjecture",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-18T21:00:07Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24019828747",
+          "actor": "alreadydone",
+          "repo": "FireflySentinel/bost-conjecture",
+          "type": "star",
+          "at": "2026-12-18T21:00:07Z"
+        }
+      ]
+    },
+    {
+      "repo": "roelofvandijk/kontorovich",
+      "url": "https://github.com/roelofvandijk/kontorovich",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-18T20:29:09Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24016959052",
+          "actor": "alreadydone",
+          "repo": "roelofvandijk/kontorovich",
+          "type": "star",
+          "at": "2026-12-18T20:29:09Z"
+        }
+      ]
+    },
+    {
+      "repo": "zksecurity/leap",
+      "url": "https://github.com/zksecurity/leap",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-18T20:18:27Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24015949002",
+          "actor": "alreadydone",
+          "repo": "zksecurity/leap",
+          "type": "star",
+          "at": "2026-12-18T20:18:27Z"
+        }
+      ]
+    },
+    {
+      "repo": "Rogerhu12/openai-math-extensions",
+      "url": "https://github.com/Rogerhu12/openai-math-extensions",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-18T19:28:21Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24011376624",
+          "actor": "alreadydone",
+          "repo": "Rogerhu12/openai-math-extensions",
+          "type": "star",
+          "at": "2026-12-18T19:28:21Z"
+        }
+      ]
+    },
+    {
+      "repo": "tch-netizen/kuramoto-critical-connectivity",
+      "url": "https://github.com/tch-netizen/kuramoto-critical-connectivity",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-18T19:15:59Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24010170705",
+          "actor": "alreadydone",
+          "repo": "tch-netizen/kuramoto-critical-connectivity",
+          "type": "star",
+          "at": "2026-12-18T19:15:59Z"
+        }
+      ]
+    },
+    {
+      "repo": "platers/mondrian-problem",
+      "url": "https://github.com/platers/mondrian-problem",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-18T18:44:19Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24007059207",
+          "actor": "alreadydone",
+          "repo": "platers/mondrian-problem",
+          "type": "star",
+          "at": "2026-12-18T18:44:19Z"
+        }
+      ]
+    },
+    {
+      "repo": "hxypqr/sarnak-number-fields",
+      "url": "https://github.com/hxypqr/sarnak-number-fields",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-18T18:41:19Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24006760103",
+          "actor": "alreadydone",
+          "repo": "hxypqr/sarnak-number-fields",
+          "type": "star",
+          "at": "2026-12-18T18:41:19Z"
+        }
+      ]
+    },
+    {
+      "repo": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-18T18:25:31Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24005167953",
+          "actor": "alreadydone",
+          "repo": "anthropics/rattle",
+          "type": "star",
+          "at": "2026-12-18T18:25:31Z"
+        }
+      ]
+    },
+    {
+      "repo": "jshunia/autoresearch",
+      "url": "https://github.com/jshunia/autoresearch",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-18T18:22:02Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24004828168",
+          "actor": "alreadydone",
+          "repo": "jshunia/autoresearch",
+          "type": "star",
+          "at": "2026-12-18T18:22:02Z"
+        }
+      ]
+    },
+    {
+      "repo": "xuda-ye-math/Graph-Isomorphism",
+      "url": "https://github.com/xuda-ye-math/Graph-Isomorphism",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-18T18:08:59Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24003499896",
+          "actor": "alreadydone",
+          "repo": "xuda-ye-math/Graph-Isomorphism",
+          "type": "star",
+          "at": "2026-12-18T18:08:59Z"
+        }
+      ]
+    },
+    {
+      "repo": "matrogers/beilinson-rationals",
+      "url": "https://github.com/matrogers/beilinson-rationals",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-18T17:51:28Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24001706414",
+          "actor": "alreadydone",
+          "repo": "matrogers/beilinson-rationals",
+          "type": "star",
+          "at": "2026-12-18T17:51:28Z"
+        }
+      ]
+    },
+    {
+      "repo": "elliotglazer/peano-proofs",
+      "url": "https://github.com/elliotglazer/peano-proofs",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-18T17:43:39Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24000904725",
+          "actor": "alreadydone",
+          "repo": "elliotglazer/peano-proofs",
+          "type": "star",
+          "at": "2026-12-18T17:43:39Z"
         }
       ]
     },
@@ -416,292 +701,6 @@
           "repo": "LewisOrton/tailremote",
           "type": "star",
           "at": "2026-12-15T17:20:40Z"
-        }
-      ]
-    },
-    {
-      "repo": "cameronfreer/vc-simpler",
-      "url": "https://github.com/cameronfreer/vc-simpler",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-15T04:12:12Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "23490699259",
-          "actor": "alreadydone",
-          "repo": "cameronfreer/vc-simpler",
-          "type": "star",
-          "at": "2026-12-15T04:12:12Z"
-        }
-      ]
-    },
-    {
-      "repo": "wrjeremy38-collab/TREE-3-is-odd",
-      "url": "https://github.com/wrjeremy38-collab/TREE-3-is-odd",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-15T04:11:18Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "23490623788",
-          "actor": "alreadydone",
-          "repo": "wrjeremy38-collab/TREE-3-is-odd",
-          "type": "star",
-          "at": "2026-12-15T04:11:18Z"
-        }
-      ]
-    },
-    {
-      "repo": "timbrigham/lean-mind-map",
-      "url": "https://github.com/timbrigham/lean-mind-map",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-15T04:10:30Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "23490553140",
-          "actor": "alreadydone",
-          "repo": "timbrigham/lean-mind-map",
-          "type": "star",
-          "at": "2026-12-15T04:10:30Z"
-        }
-      ]
-    },
-    {
-      "repo": "MatthewHT/Vaughts-conjecture",
-      "url": "https://github.com/MatthewHT/Vaughts-conjecture",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-15T04:09:45Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "23490488841",
-          "actor": "alreadydone",
-          "repo": "MatthewHT/Vaughts-conjecture",
-          "type": "star",
-          "at": "2026-12-15T04:09:45Z"
-        }
-      ]
-    },
-    {
-      "repo": "cameronfreer/vaught-conjecture-counterexample",
-      "url": "https://github.com/cameronfreer/vaught-conjecture-counterexample",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-15T04:09:35Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "23490478720",
-          "actor": "alreadydone",
-          "repo": "cameronfreer/vaught-conjecture-counterexample",
-          "type": "star",
-          "at": "2026-12-15T04:09:35Z"
-        }
-      ]
-    },
-    {
-      "repo": "jrobert1430-cyber/alpoge-dec14-reading-guide",
-      "url": "https://github.com/jrobert1430-cyber/alpoge-dec14-reading-guide",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-15T02:40:43Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "23482979395",
-          "actor": "alreadydone",
-          "repo": "jrobert1430-cyber/alpoge-dec14-reading-guide",
-          "type": "star",
-          "at": "2026-12-15T02:40:43Z"
-        }
-      ]
-    },
-    {
-      "repo": "Deicyde/alpoge-dec14",
-      "url": "https://github.com/Deicyde/alpoge-dec14",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-15T02:38:34Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "23482788065",
-          "actor": "alreadydone",
-          "repo": "Deicyde/alpoge-dec14",
-          "type": "star",
-          "at": "2026-12-15T02:38:34Z"
-        }
-      ]
-    },
-    {
-      "repo": "agupta/effective-approximate-groups",
-      "url": "https://github.com/agupta/effective-approximate-groups",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-14T16:28:33Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "23417398796",
-          "actor": "alreadydone",
-          "repo": "agupta/effective-approximate-groups",
-          "type": "star",
-          "at": "2026-12-14T16:28:33Z"
-        }
-      ]
-    },
-    {
-      "repo": "shuxuezhuyi/lean-low-dimensional-topology",
-      "url": "https://github.com/shuxuezhuyi/lean-low-dimensional-topology",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-14T16:14:58Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "23415565336",
-          "actor": "alreadydone",
-          "repo": "shuxuezhuyi/lean-low-dimensional-topology",
-          "type": "star",
-          "at": "2026-12-14T16:14:58Z"
-        }
-      ]
-    },
-    {
-      "repo": "erenup/ogg-ces-rational-torsion",
-      "url": "https://github.com/erenup/ogg-ces-rational-torsion",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-14T09:09:21Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "23370167634",
-          "actor": "alreadydone",
-          "repo": "erenup/ogg-ces-rational-torsion",
-          "type": "star",
-          "at": "2026-12-14T09:09:21Z"
-        }
-      ]
-    },
-    {
-      "repo": "scottnarmstrong/FPP-fluctuations",
-      "url": "https://github.com/scottnarmstrong/FPP-fluctuations",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-14T08:13:43Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "23364780446",
-          "actor": "alreadydone",
-          "repo": "scottnarmstrong/FPP-fluctuations",
-          "type": "star",
-          "at": "2026-12-14T08:13:43Z"
-        }
-      ]
-    },
-    {
-      "repo": "cjanjigi/KPZ",
-      "url": "https://github.com/cjanjigi/KPZ",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-14T08:10:01Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "23364428239",
-          "actor": "alreadydone",
-          "repo": "cjanjigi/KPZ",
-          "type": "star",
-          "at": "2026-12-14T08:10:01Z"
-        }
-      ]
-    },
-    {
-      "repo": "pylint-dev/pylint",
-      "url": "https://github.com/pylint-dev/pylint",
-      "score": 4,
-      "actors": [
-        "thejesh23"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-14T04:13:15Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "23345668196",
-          "actor": "thejesh23",
-          "repo": "pylint-dev/pylint",
-          "type": "star",
-          "at": "2026-12-14T04:13:15Z"
         }
       ]
     }
