@@ -1,17 +1,513 @@
 {
-  "generated_at": "2026-12-19T02:13:46.163794Z",
+  "generated_at": "2026-12-19T15:56:04.620721Z",
   "user": "wanglu2016",
   "following_count": 11,
   "successful_count": 11,
   "errors": [],
   "possibly_truncated_users": [
-    "dbourdeau"
+    "dbourdeau",
+    "DeanChensj"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-18T02:13:46.163794Z",
+  "window_start": "2026-12-18T15:56:04.620721Z",
   "days": 1,
-  "candidate_count": 17,
+  "candidate_count": 38,
   "candidates": [
+    {
+      "repo": "alonamit1729/fusible-numbers",
+      "url": "https://github.com/alonamit1729/fusible-numbers",
+      "score": 5,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "fork",
+        "star"
+      ],
+      "last_activity": "2026-12-19T09:01:00Z",
+      "event_count": 2,
+      "evidence": [
+        {
+          "id": "24063058134",
+          "actor": "alreadydone",
+          "repo": "alonamit1729/fusible-numbers",
+          "type": "fork",
+          "at": "2026-12-19T09:01:00Z",
+          "detail": "alreadydone/fusible-numbers"
+        },
+        {
+          "id": "24063031294",
+          "actor": "alreadydone",
+          "repo": "alonamit1729/fusible-numbers",
+          "type": "star",
+          "at": "2026-12-19T09:00:29Z"
+        }
+      ]
+    },
+    {
+      "repo": "thejesh23/sigdrift",
+      "url": "https://github.com/thejesh23/sigdrift",
+      "score": 5,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "release"
+      ],
+      "last_activity": "2026-12-19T05:53:24Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24053792435",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "release",
+          "at": "2026-12-19T05:53:24Z",
+          "detail": "v1.0.5"
+        }
+      ]
+    },
+    {
+      "repo": "DeanChensj/review-hub",
+      "url": "https://github.com/DeanChensj/review-hub",
+      "score": 5,
+      "actors": [
+        "DeanChensj"
+      ],
+      "types": [
+        "release"
+      ],
+      "last_activity": "2026-12-19T04:13:41Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24048835336",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/review-hub",
+          "type": "release",
+          "at": "2026-12-19T04:13:41Z",
+          "detail": "v0.1.1"
+        }
+      ]
+    },
+    {
+      "repo": "TrishenGunaratnam/Integrable-qfts",
+      "url": "https://github.com/TrishenGunaratnam/Integrable-qfts",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-19T14:54:09Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24081436397",
+          "actor": "alreadydone",
+          "repo": "TrishenGunaratnam/Integrable-qfts",
+          "type": "star",
+          "at": "2026-12-19T14:54:09Z"
+        }
+      ]
+    },
+    {
+      "repo": "Zihan-Liu-CNU/oler-strong-kepler",
+      "url": "https://github.com/Zihan-Liu-CNU/oler-strong-kepler",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-19T14:41:34Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24080711335",
+          "actor": "alreadydone",
+          "repo": "Zihan-Liu-CNU/oler-strong-kepler",
+          "type": "star",
+          "at": "2026-12-19T14:41:34Z"
+        }
+      ]
+    },
+    {
+      "repo": "lispc/kepler-lean4",
+      "url": "https://github.com/lispc/kepler-lean4",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-19T13:05:47Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24075407248",
+          "actor": "alreadydone",
+          "repo": "lispc/kepler-lean4",
+          "type": "star",
+          "at": "2026-12-19T13:05:47Z"
+        }
+      ]
+    },
+    {
+      "repo": "Guilhermefds/second-moment",
+      "url": "https://github.com/Guilhermefds/second-moment",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-19T11:29:24Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24070368709",
+          "actor": "alreadydone",
+          "repo": "Guilhermefds/second-moment",
+          "type": "star",
+          "at": "2026-12-19T11:29:24Z"
+        }
+      ]
+    },
+    {
+      "repo": "dannyadkins/vibemath",
+      "url": "https://github.com/dannyadkins/vibemath",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-19T11:21:56Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24069994561",
+          "actor": "alreadydone",
+          "repo": "dannyadkins/vibemath",
+          "type": "star",
+          "at": "2026-12-19T11:21:56Z"
+        }
+      ]
+    },
+    {
+      "repo": "lanxinge/YesMetaZFC",
+      "url": "https://github.com/lanxinge/YesMetaZFC",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-19T11:20:56Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24069943555",
+          "actor": "alreadydone",
+          "repo": "lanxinge/YesMetaZFC",
+          "type": "star",
+          "at": "2026-12-19T11:20:56Z"
+        }
+      ]
+    },
+    {
+      "repo": "apgoucher/q5_bounds",
+      "url": "https://github.com/apgoucher/q5_bounds",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-19T11:18:23Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24069816720",
+          "actor": "alreadydone",
+          "repo": "apgoucher/q5_bounds",
+          "type": "star",
+          "at": "2026-12-19T11:18:23Z"
+        }
+      ]
+    },
+    {
+      "repo": "Rogerhu12/laver-reflection",
+      "url": "https://github.com/Rogerhu12/laver-reflection",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-19T11:16:42Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24069731742",
+          "actor": "alreadydone",
+          "repo": "Rogerhu12/laver-reflection",
+          "type": "star",
+          "at": "2026-12-19T11:16:42Z"
+        }
+      ]
+    },
+    {
+      "repo": "hol-light-family/Fermat",
+      "url": "https://github.com/hol-light-family/Fermat",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-19T11:13:31Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24069574435",
+          "actor": "alreadydone",
+          "repo": "hol-light-family/Fermat",
+          "type": "star",
+          "at": "2026-12-19T11:13:31Z"
+        }
+      ]
+    },
+    {
+      "repo": "mccorvie/arithmetic-deformations-masullo",
+      "url": "https://github.com/mccorvie/arithmetic-deformations-masullo",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-19T10:41:40Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24067991213",
+          "actor": "alreadydone",
+          "repo": "mccorvie/arithmetic-deformations-masullo",
+          "type": "star",
+          "at": "2026-12-19T10:41:40Z"
+        }
+      ]
+    },
+    {
+      "repo": "elliotglazer/smooth-dimensions",
+      "url": "https://github.com/elliotglazer/smooth-dimensions",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-19T10:21:42Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24067018983",
+          "actor": "alreadydone",
+          "repo": "elliotglazer/smooth-dimensions",
+          "type": "star",
+          "at": "2026-12-19T10:21:42Z"
+        }
+      ]
+    },
+    {
+      "repo": "FNacc/High-ranks",
+      "url": "https://github.com/FNacc/High-ranks",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-19T09:19:44Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24063986696",
+          "actor": "alreadydone",
+          "repo": "FNacc/High-ranks",
+          "type": "star",
+          "at": "2026-12-19T09:19:44Z"
+        }
+      ]
+    },
+    {
+      "repo": "archie-mckenzie/subexponential-sudoku",
+      "url": "https://github.com/archie-mckenzie/subexponential-sudoku",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-19T09:17:22Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24063872425",
+          "actor": "alreadydone",
+          "repo": "archie-mckenzie/subexponential-sudoku",
+          "type": "star",
+          "at": "2026-12-19T09:17:22Z"
+        }
+      ]
+    },
+    {
+      "repo": "mathadoor-labs/corGK-lean4-cones",
+      "url": "https://github.com/mathadoor-labs/corGK-lean4-cones",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-19T08:42:01Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24062161403",
+          "actor": "alreadydone",
+          "repo": "mathadoor-labs/corGK-lean4-cones",
+          "type": "star",
+          "at": "2026-12-19T08:42:01Z"
+        }
+      ]
+    },
+    {
+      "repo": "liubaiying101/Masullo-s-trace-comparison-and-the-extended-Riemann-hypothesis-for-finite-order-Hecke-characters",
+      "url": "https://github.com/liubaiying101/Masullo-s-trace-comparison-and-the-extended-Riemann-hypothesis-for-finite-order-Hecke-characters",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-19T08:37:49Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24061964055",
+          "actor": "alreadydone",
+          "repo": "liubaiying101/Masullo-s-trace-comparison-and-the-extended-Riemann-hypothesis-for-finite-order-Hecke-characters",
+          "type": "star",
+          "at": "2026-12-19T08:37:49Z"
+        }
+      ]
+    },
+    {
+      "repo": "nous67/LocalizedZagierPolylogarithms",
+      "url": "https://github.com/nous67/LocalizedZagierPolylogarithms",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-19T07:58:26Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24060069289",
+          "actor": "alreadydone",
+          "repo": "nous67/LocalizedZagierPolylogarithms",
+          "type": "star",
+          "at": "2026-12-19T07:58:26Z"
+        }
+      ]
+    },
+    {
+      "repo": "Zakobian/chowla-chowla-lean",
+      "url": "https://github.com/Zakobian/chowla-chowla-lean",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-19T07:55:21Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24059928827",
+          "actor": "alreadydone",
+          "repo": "Zakobian/chowla-chowla-lean",
+          "type": "star",
+          "at": "2026-12-19T07:55:21Z"
+        }
+      ]
+    },
+    {
+      "repo": "anadim/information-theory",
+      "url": "https://github.com/anadim/information-theory",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-19T07:51:13Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24059730188",
+          "actor": "alreadydone",
+          "repo": "anadim/information-theory",
+          "type": "star",
+          "at": "2026-12-19T07:51:13Z"
+        }
+      ]
+    },
+    {
+      "repo": "lsernau/abc-lean",
+      "url": "https://github.com/lsernau/abc-lean",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-19T04:52:14Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24050750003",
+          "actor": "alreadydone",
+          "repo": "lsernau/abc-lean",
+          "type": "star",
+          "at": "2026-12-19T04:52:14Z"
+        }
+      ]
+    },
     {
       "repo": "fireflySentinel-experiments/wp-open-math-problem-llm-experiment",
       "url": "https://github.com/fireflySentinel-experiments/wp-open-math-problem-llm-experiment",
@@ -75,406 +571,6 @@
           "repo": "roelofvandijk/kontorovich",
           "type": "star",
           "at": "2026-12-18T20:29:09Z"
-        }
-      ]
-    },
-    {
-      "repo": "zksecurity/leap",
-      "url": "https://github.com/zksecurity/leap",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-18T20:18:27Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24015949002",
-          "actor": "alreadydone",
-          "repo": "zksecurity/leap",
-          "type": "star",
-          "at": "2026-12-18T20:18:27Z"
-        }
-      ]
-    },
-    {
-      "repo": "Rogerhu12/openai-math-extensions",
-      "url": "https://github.com/Rogerhu12/openai-math-extensions",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-18T19:28:21Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24011376624",
-          "actor": "alreadydone",
-          "repo": "Rogerhu12/openai-math-extensions",
-          "type": "star",
-          "at": "2026-12-18T19:28:21Z"
-        }
-      ]
-    },
-    {
-      "repo": "tch-netizen/kuramoto-critical-connectivity",
-      "url": "https://github.com/tch-netizen/kuramoto-critical-connectivity",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-18T19:15:59Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24010170705",
-          "actor": "alreadydone",
-          "repo": "tch-netizen/kuramoto-critical-connectivity",
-          "type": "star",
-          "at": "2026-12-18T19:15:59Z"
-        }
-      ]
-    },
-    {
-      "repo": "platers/mondrian-problem",
-      "url": "https://github.com/platers/mondrian-problem",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-18T18:44:19Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24007059207",
-          "actor": "alreadydone",
-          "repo": "platers/mondrian-problem",
-          "type": "star",
-          "at": "2026-12-18T18:44:19Z"
-        }
-      ]
-    },
-    {
-      "repo": "hxypqr/sarnak-number-fields",
-      "url": "https://github.com/hxypqr/sarnak-number-fields",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-18T18:41:19Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24006760103",
-          "actor": "alreadydone",
-          "repo": "hxypqr/sarnak-number-fields",
-          "type": "star",
-          "at": "2026-12-18T18:41:19Z"
-        }
-      ]
-    },
-    {
-      "repo": "anthropics/rattle",
-      "url": "https://github.com/anthropics/rattle",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-18T18:25:31Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24005167953",
-          "actor": "alreadydone",
-          "repo": "anthropics/rattle",
-          "type": "star",
-          "at": "2026-12-18T18:25:31Z"
-        }
-      ]
-    },
-    {
-      "repo": "jshunia/autoresearch",
-      "url": "https://github.com/jshunia/autoresearch",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-18T18:22:02Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24004828168",
-          "actor": "alreadydone",
-          "repo": "jshunia/autoresearch",
-          "type": "star",
-          "at": "2026-12-18T18:22:02Z"
-        }
-      ]
-    },
-    {
-      "repo": "xuda-ye-math/Graph-Isomorphism",
-      "url": "https://github.com/xuda-ye-math/Graph-Isomorphism",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-18T18:08:59Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24003499896",
-          "actor": "alreadydone",
-          "repo": "xuda-ye-math/Graph-Isomorphism",
-          "type": "star",
-          "at": "2026-12-18T18:08:59Z"
-        }
-      ]
-    },
-    {
-      "repo": "matrogers/beilinson-rationals",
-      "url": "https://github.com/matrogers/beilinson-rationals",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-18T17:51:28Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24001706414",
-          "actor": "alreadydone",
-          "repo": "matrogers/beilinson-rationals",
-          "type": "star",
-          "at": "2026-12-18T17:51:28Z"
-        }
-      ]
-    },
-    {
-      "repo": "elliotglazer/peano-proofs",
-      "url": "https://github.com/elliotglazer/peano-proofs",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-18T17:43:39Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24000904725",
-          "actor": "alreadydone",
-          "repo": "elliotglazer/peano-proofs",
-          "type": "star",
-          "at": "2026-12-18T17:43:39Z"
-        }
-      ]
-    },
-    {
-      "repo": "dbourdeau/cyphersolver",
-      "url": "https://github.com/dbourdeau/cyphersolver",
-      "score": 1,
-      "actors": [
-        "dbourdeau"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-18T15:31:36Z",
-      "event_count": 8,
-      "evidence": [
-        {
-          "id": "30579971490",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-18T15:31:36Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30579084667",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-18T15:24:59Z",
-          "detail": "refs/heads/review-20261218c"
-        },
-        {
-          "id": "30587185221",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-18T05:28:50Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30589751307",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-18T04:54:25Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30582244959",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-18T04:32:34Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30581124934",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-18T04:23:32Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30566687459",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-18T04:15:56Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30545644729",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-18T03:10:01Z",
-          "detail": "refs/heads/main"
-        }
-      ]
-    },
-    {
-      "repo": "bdudout/cyphersolver",
-      "url": "https://github.com/bdudout/cyphersolver",
-      "score": 1,
-      "actors": [
-        "dbourdeau"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-18T14:43:07Z",
-      "event_count": 2,
-      "evidence": [
-        {
-          "id": "30573196844",
-          "actor": "dbourdeau",
-          "repo": "bdudout/cyphersolver",
-          "type": "push",
-          "at": "2026-12-18T14:43:07Z",
-          "detail": "refs/heads/dudout/kerlerec1759-n127"
-        },
-        {
-          "id": "30569428796",
-          "actor": "dbourdeau",
-          "repo": "bdudout/cyphersolver",
-          "type": "push",
-          "at": "2026-12-18T14:16:40Z",
-          "detail": "refs/heads/dudout/deboli1786-k3-addendum"
-        }
-      ]
-    },
-    {
-      "repo": "willwilliams111/cyphersolver",
-      "url": "https://github.com/willwilliams111/cyphersolver",
-      "score": 1,
-      "actors": [
-        "dbourdeau"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-18T14:42:11Z",
-      "event_count": 4,
-      "evidence": [
-        {
-          "id": "30573061529",
-          "actor": "dbourdeau",
-          "repo": "willwilliams111/cyphersolver",
-          "type": "push",
-          "at": "2026-12-18T14:42:11Z",
-          "detail": "refs/heads/mazzini1861-petrarca"
-        },
-        {
-          "id": "30587391959",
-          "actor": "dbourdeau",
-          "repo": "willwilliams111/cyphersolver",
-          "type": "push",
-          "at": "2026-12-18T04:28:10Z",
-          "detail": "refs/heads/mazzini1859-lugano-vdliii"
-        },
-        {
-          "id": "30579753604",
-          "actor": "dbourdeau",
-          "repo": "willwilliams111/cyphersolver",
-          "type": "push",
-          "at": "2026-12-18T04:05:18Z",
-          "detail": "refs/heads/mazzini1870-giannelli-natale"
-        },
-        {
-          "id": "30565562078",
-          "actor": "dbourdeau",
-          "repo": "willwilliams111/cyphersolver",
-          "type": "push",
-          "at": "2026-12-18T04:02:28Z",
-          "detail": "refs/heads/jahring1792-run120-121-reading"
-        }
-      ]
-    },
-    {
-      "repo": "DeanChensj/jiangshan-map",
-      "url": "https://github.com/DeanChensj/jiangshan-map",
-      "score": 1,
-      "actors": [
-        "DeanChensj"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-18T07:37:38Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "30586373070",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-18T07:37:38Z",
-          "detail": "refs/heads/main"
         }
       ]
     }
