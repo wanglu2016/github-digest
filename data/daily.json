@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:56:04.620721Z",
+  "generated_at": "2026-12-20T01:56:54.766144Z",
   "user": "wanglu2016",
   "following_count": 11,
   "successful_count": 11,
@@ -9,10 +9,42 @@
     "DeanChensj"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-18T15:56:04.620721Z",
+  "window_start": "2026-12-19T01:56:54.766144Z",
   "days": 1,
-  "candidate_count": 38,
+  "candidate_count": 30,
   "candidates": [
+    {
+      "repo": "DeanChensj/review-hub",
+      "url": "https://github.com/DeanChensj/review-hub",
+      "score": 6,
+      "actors": [
+        "DeanChensj"
+      ],
+      "types": [
+        "push",
+        "release"
+      ],
+      "last_activity": "2026-12-19T08:59:57Z",
+      "event_count": 2,
+      "evidence": [
+        {
+          "id": "30683021610",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/review-hub",
+          "type": "push",
+          "at": "2026-12-19T08:59:57Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "24048835336",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/review-hub",
+          "type": "release",
+          "at": "2026-12-19T04:13:41Z",
+          "detail": "v0.1.1"
+        }
+      ]
+    },
     {
       "repo": "alonamit1729/fusible-numbers",
       "url": "https://github.com/alonamit1729/fusible-numbers",
@@ -68,25 +100,112 @@
       ]
     },
     {
-      "repo": "DeanChensj/review-hub",
-      "url": "https://github.com/DeanChensj/review-hub",
-      "score": 5,
+      "repo": "omarbakkacha-del/A-Counterexample-to-Yau-s-conjecture-on-bounded-pseudonconvex-homogeneous-domains",
+      "url": "https://github.com/omarbakkacha-del/A-Counterexample-to-Yau-s-conjecture-on-bounded-pseudonconvex-homogeneous-domains",
+      "score": 4,
       "actors": [
-        "DeanChensj"
+        "alreadydone"
       ],
       "types": [
-        "release"
+        "star"
       ],
-      "last_activity": "2026-12-19T04:13:41Z",
+      "last_activity": "2026-12-19T18:53:43Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "24048835336",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/review-hub",
-          "type": "release",
-          "at": "2026-12-19T04:13:41Z",
-          "detail": "v0.1.1"
+          "id": "24095534677",
+          "actor": "alreadydone",
+          "repo": "omarbakkacha-del/A-Counterexample-to-Yau-s-conjecture-on-bounded-pseudonconvex-homogeneous-domains",
+          "type": "star",
+          "at": "2026-12-19T18:53:43Z"
+        }
+      ]
+    },
+    {
+      "repo": "guanyangwang/rattle-kernels",
+      "url": "https://github.com/guanyangwang/rattle-kernels",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-19T18:03:35Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24092611224",
+          "actor": "alreadydone",
+          "repo": "guanyangwang/rattle-kernels",
+          "type": "star",
+          "at": "2026-12-19T18:03:35Z"
+        }
+      ]
+    },
+    {
+      "repo": "emberian/swarmholler",
+      "url": "https://github.com/emberian/swarmholler",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-19T17:47:10Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24091657467",
+          "actor": "alreadydone",
+          "repo": "emberian/swarmholler",
+          "type": "star",
+          "at": "2026-12-19T17:47:10Z"
+        }
+      ]
+    },
+    {
+      "repo": "anig1scur/tocify",
+      "url": "https://github.com/anig1scur/tocify",
+      "score": 4,
+      "actors": [
+        "Evostructs"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-19T17:22:39Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24090193410",
+          "actor": "Evostructs",
+          "repo": "anig1scur/tocify",
+          "type": "star",
+          "at": "2026-12-19T17:22:39Z"
+        }
+      ]
+    },
+    {
+      "repo": "KokunoYumeto/mathematics-workbenches",
+      "url": "https://github.com/KokunoYumeto/mathematics-workbenches",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-19T16:05:59Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24085659506",
+          "actor": "alreadydone",
+          "repo": "KokunoYumeto/mathematics-workbenches",
+          "type": "star",
+          "at": "2026-12-19T16:05:59Z"
         }
       ]
     },
@@ -461,116 +580,6 @@
           "repo": "Zakobian/chowla-chowla-lean",
           "type": "star",
           "at": "2026-12-19T07:55:21Z"
-        }
-      ]
-    },
-    {
-      "repo": "anadim/information-theory",
-      "url": "https://github.com/anadim/information-theory",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T07:51:13Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24059730188",
-          "actor": "alreadydone",
-          "repo": "anadim/information-theory",
-          "type": "star",
-          "at": "2026-12-19T07:51:13Z"
-        }
-      ]
-    },
-    {
-      "repo": "lsernau/abc-lean",
-      "url": "https://github.com/lsernau/abc-lean",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T04:52:14Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24050750003",
-          "actor": "alreadydone",
-          "repo": "lsernau/abc-lean",
-          "type": "star",
-          "at": "2026-12-19T04:52:14Z"
-        }
-      ]
-    },
-    {
-      "repo": "fireflySentinel-experiments/wp-open-math-problem-llm-experiment",
-      "url": "https://github.com/fireflySentinel-experiments/wp-open-math-problem-llm-experiment",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-18T21:03:35Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24020149365",
-          "actor": "alreadydone",
-          "repo": "fireflySentinel-experiments/wp-open-math-problem-llm-experiment",
-          "type": "star",
-          "at": "2026-12-18T21:03:35Z"
-        }
-      ]
-    },
-    {
-      "repo": "FireflySentinel/bost-conjecture",
-      "url": "https://github.com/FireflySentinel/bost-conjecture",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-18T21:00:07Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24019828747",
-          "actor": "alreadydone",
-          "repo": "FireflySentinel/bost-conjecture",
-          "type": "star",
-          "at": "2026-12-18T21:00:07Z"
-        }
-      ]
-    },
-    {
-      "repo": "roelofvandijk/kontorovich",
-      "url": "https://github.com/roelofvandijk/kontorovich",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-18T20:29:09Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24016959052",
-          "actor": "alreadydone",
-          "repo": "roelofvandijk/kontorovich",
-          "type": "star",
-          "at": "2026-12-18T20:29:09Z"
         }
       ]
     }

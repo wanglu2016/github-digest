@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:56:04.620721Z",
+  "generated_at": "2026-12-20T01:56:54.766144Z",
   "user": "wanglu2016",
   "following_count": 11,
   "successful_count": 11,
@@ -9,10 +9,42 @@
     "DeanChensj"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-09T15:56:04.620721Z",
+  "window_start": "2026-12-10T01:56:54.766144Z",
   "days": 10,
-  "candidate_count": 112,
+  "candidate_count": 119,
   "candidates": [
+    {
+      "repo": "DeanChensj/review-hub",
+      "url": "https://github.com/DeanChensj/review-hub",
+      "score": 6,
+      "actors": [
+        "DeanChensj"
+      ],
+      "types": [
+        "push",
+        "release"
+      ],
+      "last_activity": "2026-12-19T08:59:57Z",
+      "event_count": 2,
+      "evidence": [
+        {
+          "id": "30683021610",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/review-hub",
+          "type": "push",
+          "at": "2026-12-19T08:59:57Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "24048835336",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/review-hub",
+          "type": "release",
+          "at": "2026-12-19T04:13:41Z",
+          "detail": "v0.1.1"
+        }
+      ]
+    },
     {
       "repo": "thejesh23/sigdrift",
       "url": "https://github.com/thejesh23/sigdrift",
@@ -104,9 +136,33 @@
         "push",
         "release"
       ],
-      "last_activity": "2026-12-18T16:51:58Z",
-      "event_count": 85,
+      "last_activity": "2026-12-18T18:08:32Z",
+      "event_count": 87,
       "evidence": [
+        {
+          "id": "30679079143",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-18T18:08:32Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "30657770037",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-18T17:48:10Z",
+          "detail": "refs/heads/chore/sync-readme-zh-hant"
+        },
+        {
+          "id": "30676210493",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-18T17:43:36Z",
+          "detail": "refs/heads/fix/zh-hant-default-cai-you-zhan"
+        },
         {
           "id": "30650461095",
           "actor": "DeanChensj",
@@ -145,30 +201,6 @@
           "repo": "DeanChensj/jiangshan-map",
           "type": "push",
           "at": "2026-12-17T17:46:24Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30453992780",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-17T08:59:45Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30403211107",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-17T04:31:10Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30451332779",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-17T03:03:33Z",
           "detail": "refs/heads/main"
         }
       ]
@@ -253,25 +285,112 @@
       ]
     },
     {
-      "repo": "DeanChensj/review-hub",
-      "url": "https://github.com/DeanChensj/review-hub",
-      "score": 5,
+      "repo": "omarbakkacha-del/A-Counterexample-to-Yau-s-conjecture-on-bounded-pseudonconvex-homogeneous-domains",
+      "url": "https://github.com/omarbakkacha-del/A-Counterexample-to-Yau-s-conjecture-on-bounded-pseudonconvex-homogeneous-domains",
+      "score": 4,
       "actors": [
-        "DeanChensj"
+        "alreadydone"
       ],
       "types": [
-        "release"
+        "star"
       ],
-      "last_activity": "2026-12-19T04:13:41Z",
+      "last_activity": "2026-12-19T18:53:43Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "24048835336",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/review-hub",
-          "type": "release",
-          "at": "2026-12-19T04:13:41Z",
-          "detail": "v0.1.1"
+          "id": "24095534677",
+          "actor": "alreadydone",
+          "repo": "omarbakkacha-del/A-Counterexample-to-Yau-s-conjecture-on-bounded-pseudonconvex-homogeneous-domains",
+          "type": "star",
+          "at": "2026-12-19T18:53:43Z"
+        }
+      ]
+    },
+    {
+      "repo": "guanyangwang/rattle-kernels",
+      "url": "https://github.com/guanyangwang/rattle-kernels",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-19T18:03:35Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24092611224",
+          "actor": "alreadydone",
+          "repo": "guanyangwang/rattle-kernels",
+          "type": "star",
+          "at": "2026-12-19T18:03:35Z"
+        }
+      ]
+    },
+    {
+      "repo": "emberian/swarmholler",
+      "url": "https://github.com/emberian/swarmholler",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-19T17:47:10Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24091657467",
+          "actor": "alreadydone",
+          "repo": "emberian/swarmholler",
+          "type": "star",
+          "at": "2026-12-19T17:47:10Z"
+        }
+      ]
+    },
+    {
+      "repo": "anig1scur/tocify",
+      "url": "https://github.com/anig1scur/tocify",
+      "score": 4,
+      "actors": [
+        "Evostructs"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-19T17:22:39Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24090193410",
+          "actor": "Evostructs",
+          "repo": "anig1scur/tocify",
+          "type": "star",
+          "at": "2026-12-19T17:22:39Z"
+        }
+      ]
+    },
+    {
+      "repo": "KokunoYumeto/mathematics-workbenches",
+      "url": "https://github.com/KokunoYumeto/mathematics-workbenches",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-19T16:05:59Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24085659506",
+          "actor": "alreadydone",
+          "repo": "KokunoYumeto/mathematics-workbenches",
+          "type": "star",
+          "at": "2026-12-19T16:05:59Z"
         }
       ]
     },
@@ -602,116 +721,6 @@
           "repo": "liubaiying101/Masullo-s-trace-comparison-and-the-extended-Riemann-hypothesis-for-finite-order-Hecke-characters",
           "type": "star",
           "at": "2026-12-19T08:37:49Z"
-        }
-      ]
-    },
-    {
-      "repo": "nous67/LocalizedZagierPolylogarithms",
-      "url": "https://github.com/nous67/LocalizedZagierPolylogarithms",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T07:58:26Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24060069289",
-          "actor": "alreadydone",
-          "repo": "nous67/LocalizedZagierPolylogarithms",
-          "type": "star",
-          "at": "2026-12-19T07:58:26Z"
-        }
-      ]
-    },
-    {
-      "repo": "Zakobian/chowla-chowla-lean",
-      "url": "https://github.com/Zakobian/chowla-chowla-lean",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T07:55:21Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24059928827",
-          "actor": "alreadydone",
-          "repo": "Zakobian/chowla-chowla-lean",
-          "type": "star",
-          "at": "2026-12-19T07:55:21Z"
-        }
-      ]
-    },
-    {
-      "repo": "anadim/information-theory",
-      "url": "https://github.com/anadim/information-theory",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T07:51:13Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24059730188",
-          "actor": "alreadydone",
-          "repo": "anadim/information-theory",
-          "type": "star",
-          "at": "2026-12-19T07:51:13Z"
-        }
-      ]
-    },
-    {
-      "repo": "lsernau/abc-lean",
-      "url": "https://github.com/lsernau/abc-lean",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T04:52:14Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24050750003",
-          "actor": "alreadydone",
-          "repo": "lsernau/abc-lean",
-          "type": "star",
-          "at": "2026-12-19T04:52:14Z"
-        }
-      ]
-    },
-    {
-      "repo": "fireflySentinel-experiments/wp-open-math-problem-llm-experiment",
-      "url": "https://github.com/fireflySentinel-experiments/wp-open-math-problem-llm-experiment",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-18T21:03:35Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24020149365",
-          "actor": "alreadydone",
-          "repo": "fireflySentinel-experiments/wp-open-math-problem-llm-experiment",
-          "type": "star",
-          "at": "2026-12-18T21:03:35Z"
         }
       ]
     }
