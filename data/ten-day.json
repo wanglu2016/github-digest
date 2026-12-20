@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T01:56:54.766144Z",
+  "generated_at": "2026-12-20T16:11:51.878507Z",
   "user": "wanglu2016",
   "following_count": 11,
   "successful_count": 11,
@@ -9,9 +9,9 @@
     "DeanChensj"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-10T01:56:54.766144Z",
+  "window_start": "2026-12-10T16:11:51.878507Z",
   "days": 10,
-  "candidate_count": 119,
+  "candidate_count": 116,
   "candidates": [
     {
       "repo": "DeanChensj/review-hub",
@@ -24,9 +24,17 @@
         "push",
         "release"
       ],
-      "last_activity": "2026-12-19T08:59:57Z",
-      "event_count": 2,
+      "last_activity": "2026-12-19T09:11:27Z",
+      "event_count": 10,
       "evidence": [
+        {
+          "id": "30745558133",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/review-hub",
+          "type": "push",
+          "at": "2026-12-19T09:11:27Z",
+          "detail": "refs/heads/main"
+        },
         {
           "id": "30683021610",
           "actor": "DeanChensj",
@@ -36,91 +44,51 @@
           "detail": "refs/heads/main"
         },
         {
-          "id": "24048835336",
+          "id": "30752118512",
           "actor": "DeanChensj",
           "repo": "DeanChensj/review-hub",
-          "type": "release",
-          "at": "2026-12-19T04:13:41Z",
-          "detail": "v0.1.1"
-        }
-      ]
-    },
-    {
-      "repo": "thejesh23/sigdrift",
-      "url": "https://github.com/thejesh23/sigdrift",
-      "score": 6,
-      "actors": [
-        "thejesh23"
-      ],
-      "types": [
-        "push",
-        "release"
-      ],
-      "last_activity": "2026-12-19T05:53:24Z",
-      "event_count": 29,
-      "evidence": [
-        {
-          "id": "24053792435",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
-          "type": "release",
-          "at": "2026-12-19T05:53:24Z",
-          "detail": "v1.0.5"
-        },
-        {
-          "id": "23334174443",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
-          "type": "release",
-          "at": "2026-12-14T01:20:35Z",
-          "detail": "v1.0.4"
-        },
-        {
-          "id": "30092967210",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
           "type": "push",
-          "at": "2026-12-14T01:18:58Z",
+          "at": "2026-12-19T08:31:05Z",
           "detail": "refs/heads/main"
         },
         {
-          "id": "30128010640",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
+          "id": "30735835877",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/review-hub",
           "type": "push",
-          "at": "2026-12-13T18:58:10Z",
+          "at": "2026-12-19T07:21:37Z",
           "detail": "refs/heads/main"
         },
         {
-          "id": "30176063834",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
+          "id": "30734846979",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/review-hub",
           "type": "push",
-          "at": "2026-12-13T16:33:03Z",
+          "at": "2026-12-19T06:53:13Z",
+          "detail": "refs/heads/feat/phase2-concurrency-reliability-inbox"
+        },
+        {
+          "id": "30732346019",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/review-hub",
+          "type": "push",
+          "at": "2026-12-19T06:19:51Z",
           "detail": "refs/heads/main"
         },
         {
-          "id": "23291961555",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
-          "type": "release",
-          "at": "2026-12-13T13:52:38Z",
-          "detail": "v1.0.3"
-        },
-        {
-          "id": "30119237593",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
+          "id": "30738632133",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/review-hub",
           "type": "push",
-          "at": "2026-12-13T13:52:07Z",
+          "at": "2026-12-19T05:29:14Z",
           "detail": "refs/heads/main"
         },
         {
-          "id": "30149562740",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
+          "id": "30735555165",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/review-hub",
           "type": "push",
-          "at": "2026-12-13T13:23:26Z",
+          "at": "2026-12-19T04:48:16Z",
           "detail": "refs/heads/main"
         }
       ]
@@ -136,15 +104,31 @@
         "push",
         "release"
       ],
-      "last_activity": "2026-12-18T18:08:32Z",
-      "event_count": 87,
+      "last_activity": "2026-12-19T07:34:09Z",
+      "event_count": 88,
       "evidence": [
+        {
+          "id": "30745082849",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-19T07:34:09Z",
+          "detail": "refs/heads/main"
+        },
         {
           "id": "30679079143",
           "actor": "DeanChensj",
           "repo": "DeanChensj/jiangshan-map",
           "type": "push",
           "at": "2026-12-18T18:08:32Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "30723413605",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-18T18:02:20Z",
           "detail": "refs/heads/main"
         },
         {
@@ -186,22 +170,86 @@
           "type": "push",
           "at": "2026-12-18T02:01:01Z",
           "detail": "refs/heads/main"
+        }
+      ]
+    },
+    {
+      "repo": "thejesh23/sigdrift",
+      "url": "https://github.com/thejesh23/sigdrift",
+      "score": 6,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "push",
+        "release"
+      ],
+      "last_activity": "2026-12-19T05:53:24Z",
+      "event_count": 22,
+      "evidence": [
+        {
+          "id": "24053792435",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "release",
+          "at": "2026-12-19T05:53:24Z",
+          "detail": "v1.0.5"
         },
         {
-          "id": "30510865661",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
+          "id": "30735550296",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
           "type": "push",
-          "at": "2026-12-17T19:17:13Z",
-          "detail": "refs/heads/fix/longzhong-nanyang-note"
-        },
-        {
-          "id": "30510625773",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-17T17:46:24Z",
+          "at": "2026-12-19T03:50:12Z",
           "detail": "refs/heads/main"
+        },
+        {
+          "id": "30728651906",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-19T03:43:55Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "23334174443",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "release",
+          "at": "2026-12-14T01:20:35Z",
+          "detail": "v1.0.4"
+        },
+        {
+          "id": "30092967210",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-14T01:18:58Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "30128010640",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-13T18:58:10Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "30176063834",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-13T16:33:03Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "23291961555",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "release",
+          "at": "2026-12-13T13:52:38Z",
+          "detail": "v1.0.3"
         }
       ]
     },
@@ -281,6 +329,28 @@
           "repo": "alonamit1729/fusible-numbers",
           "type": "star",
           "at": "2026-12-19T09:00:29Z"
+        }
+      ]
+    },
+    {
+      "repo": "pjscruggs/lean-analysis",
+      "url": "https://github.com/pjscruggs/lean-analysis",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-20T15:35:14Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24158961982",
+          "actor": "alreadydone",
+          "repo": "pjscruggs/lean-analysis",
+          "type": "star",
+          "at": "2026-12-20T15:35:14Z"
         }
       ]
     },
@@ -699,28 +769,6 @@
           "repo": "mathadoor-labs/corGK-lean4-cones",
           "type": "star",
           "at": "2026-12-19T08:42:01Z"
-        }
-      ]
-    },
-    {
-      "repo": "liubaiying101/Masullo-s-trace-comparison-and-the-extended-Riemann-hypothesis-for-finite-order-Hecke-characters",
-      "url": "https://github.com/liubaiying101/Masullo-s-trace-comparison-and-the-extended-Riemann-hypothesis-for-finite-order-Hecke-characters",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T08:37:49Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24061964055",
-          "actor": "alreadydone",
-          "repo": "liubaiying101/Masullo-s-trace-comparison-and-the-extended-Riemann-hypothesis-for-finite-order-Hecke-characters",
-          "type": "star",
-          "at": "2026-12-19T08:37:49Z"
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T01:56:54.766144Z",
+  "generated_at": "2026-12-20T16:11:51.878507Z",
   "user": "wanglu2016",
   "following_count": 11,
   "successful_count": 11,
@@ -9,93 +9,29 @@
     "DeanChensj"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-19T01:56:54.766144Z",
+  "window_start": "2026-12-19T16:11:51.878507Z",
   "days": 1,
-  "candidate_count": 30,
+  "candidate_count": 7,
   "candidates": [
     {
-      "repo": "DeanChensj/review-hub",
-      "url": "https://github.com/DeanChensj/review-hub",
-      "score": 6,
-      "actors": [
-        "DeanChensj"
-      ],
-      "types": [
-        "push",
-        "release"
-      ],
-      "last_activity": "2026-12-19T08:59:57Z",
-      "event_count": 2,
-      "evidence": [
-        {
-          "id": "30683021610",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/review-hub",
-          "type": "push",
-          "at": "2026-12-19T08:59:57Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "24048835336",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/review-hub",
-          "type": "release",
-          "at": "2026-12-19T04:13:41Z",
-          "detail": "v0.1.1"
-        }
-      ]
-    },
-    {
-      "repo": "alonamit1729/fusible-numbers",
-      "url": "https://github.com/alonamit1729/fusible-numbers",
-      "score": 5,
+      "repo": "pjscruggs/lean-analysis",
+      "url": "https://github.com/pjscruggs/lean-analysis",
+      "score": 4,
       "actors": [
         "alreadydone"
       ],
       "types": [
-        "fork",
         "star"
       ],
-      "last_activity": "2026-12-19T09:01:00Z",
-      "event_count": 2,
-      "evidence": [
-        {
-          "id": "24063058134",
-          "actor": "alreadydone",
-          "repo": "alonamit1729/fusible-numbers",
-          "type": "fork",
-          "at": "2026-12-19T09:01:00Z",
-          "detail": "alreadydone/fusible-numbers"
-        },
-        {
-          "id": "24063031294",
-          "actor": "alreadydone",
-          "repo": "alonamit1729/fusible-numbers",
-          "type": "star",
-          "at": "2026-12-19T09:00:29Z"
-        }
-      ]
-    },
-    {
-      "repo": "thejesh23/sigdrift",
-      "url": "https://github.com/thejesh23/sigdrift",
-      "score": 5,
-      "actors": [
-        "thejesh23"
-      ],
-      "types": [
-        "release"
-      ],
-      "last_activity": "2026-12-19T05:53:24Z",
+      "last_activity": "2026-12-20T15:35:14Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "24053792435",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
-          "type": "release",
-          "at": "2026-12-19T05:53:24Z",
-          "detail": "v1.0.5"
+          "id": "24158961982",
+          "actor": "alreadydone",
+          "repo": "pjscruggs/lean-analysis",
+          "type": "star",
+          "at": "2026-12-20T15:35:14Z"
         }
       ]
     },
@@ -188,398 +124,48 @@
       ]
     },
     {
-      "repo": "KokunoYumeto/mathematics-workbenches",
-      "url": "https://github.com/KokunoYumeto/mathematics-workbenches",
-      "score": 4,
+      "repo": "makermate/own_everything",
+      "url": "https://github.com/makermate/own_everything",
+      "score": 3,
       "actors": [
-        "alreadydone"
+        "dbourdeau"
       ],
       "types": [
-        "star"
+        "fork"
       ],
-      "last_activity": "2026-12-19T16:05:59Z",
+      "last_activity": "2026-12-20T05:28:59Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "24085659506",
-          "actor": "alreadydone",
-          "repo": "KokunoYumeto/mathematics-workbenches",
-          "type": "star",
-          "at": "2026-12-19T16:05:59Z"
+          "id": "24127275587",
+          "actor": "dbourdeau",
+          "repo": "makermate/own_everything",
+          "type": "fork",
+          "at": "2026-12-20T05:28:59Z",
+          "detail": "dbourdeau/own_everything"
         }
       ]
     },
     {
-      "repo": "TrishenGunaratnam/Integrable-qfts",
-      "url": "https://github.com/TrishenGunaratnam/Integrable-qfts",
-      "score": 4,
+      "repo": "dbourdeau/cyphersolver",
+      "url": "https://github.com/dbourdeau/cyphersolver",
+      "score": 1,
       "actors": [
-        "alreadydone"
+        "dbourdeau"
       ],
       "types": [
-        "star"
+        "push"
       ],
-      "last_activity": "2026-12-19T14:54:09Z",
+      "last_activity": "2026-12-19T21:08:12Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "24081436397",
-          "actor": "alreadydone",
-          "repo": "TrishenGunaratnam/Integrable-qfts",
-          "type": "star",
-          "at": "2026-12-19T14:54:09Z"
-        }
-      ]
-    },
-    {
-      "repo": "Zihan-Liu-CNU/oler-strong-kepler",
-      "url": "https://github.com/Zihan-Liu-CNU/oler-strong-kepler",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T14:41:34Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24080711335",
-          "actor": "alreadydone",
-          "repo": "Zihan-Liu-CNU/oler-strong-kepler",
-          "type": "star",
-          "at": "2026-12-19T14:41:34Z"
-        }
-      ]
-    },
-    {
-      "repo": "lispc/kepler-lean4",
-      "url": "https://github.com/lispc/kepler-lean4",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T13:05:47Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24075407248",
-          "actor": "alreadydone",
-          "repo": "lispc/kepler-lean4",
-          "type": "star",
-          "at": "2026-12-19T13:05:47Z"
-        }
-      ]
-    },
-    {
-      "repo": "Guilhermefds/second-moment",
-      "url": "https://github.com/Guilhermefds/second-moment",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T11:29:24Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24070368709",
-          "actor": "alreadydone",
-          "repo": "Guilhermefds/second-moment",
-          "type": "star",
-          "at": "2026-12-19T11:29:24Z"
-        }
-      ]
-    },
-    {
-      "repo": "dannyadkins/vibemath",
-      "url": "https://github.com/dannyadkins/vibemath",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T11:21:56Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24069994561",
-          "actor": "alreadydone",
-          "repo": "dannyadkins/vibemath",
-          "type": "star",
-          "at": "2026-12-19T11:21:56Z"
-        }
-      ]
-    },
-    {
-      "repo": "lanxinge/YesMetaZFC",
-      "url": "https://github.com/lanxinge/YesMetaZFC",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T11:20:56Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24069943555",
-          "actor": "alreadydone",
-          "repo": "lanxinge/YesMetaZFC",
-          "type": "star",
-          "at": "2026-12-19T11:20:56Z"
-        }
-      ]
-    },
-    {
-      "repo": "apgoucher/q5_bounds",
-      "url": "https://github.com/apgoucher/q5_bounds",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T11:18:23Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24069816720",
-          "actor": "alreadydone",
-          "repo": "apgoucher/q5_bounds",
-          "type": "star",
-          "at": "2026-12-19T11:18:23Z"
-        }
-      ]
-    },
-    {
-      "repo": "Rogerhu12/laver-reflection",
-      "url": "https://github.com/Rogerhu12/laver-reflection",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T11:16:42Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24069731742",
-          "actor": "alreadydone",
-          "repo": "Rogerhu12/laver-reflection",
-          "type": "star",
-          "at": "2026-12-19T11:16:42Z"
-        }
-      ]
-    },
-    {
-      "repo": "hol-light-family/Fermat",
-      "url": "https://github.com/hol-light-family/Fermat",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T11:13:31Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24069574435",
-          "actor": "alreadydone",
-          "repo": "hol-light-family/Fermat",
-          "type": "star",
-          "at": "2026-12-19T11:13:31Z"
-        }
-      ]
-    },
-    {
-      "repo": "mccorvie/arithmetic-deformations-masullo",
-      "url": "https://github.com/mccorvie/arithmetic-deformations-masullo",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T10:41:40Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24067991213",
-          "actor": "alreadydone",
-          "repo": "mccorvie/arithmetic-deformations-masullo",
-          "type": "star",
-          "at": "2026-12-19T10:41:40Z"
-        }
-      ]
-    },
-    {
-      "repo": "elliotglazer/smooth-dimensions",
-      "url": "https://github.com/elliotglazer/smooth-dimensions",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T10:21:42Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24067018983",
-          "actor": "alreadydone",
-          "repo": "elliotglazer/smooth-dimensions",
-          "type": "star",
-          "at": "2026-12-19T10:21:42Z"
-        }
-      ]
-    },
-    {
-      "repo": "FNacc/High-ranks",
-      "url": "https://github.com/FNacc/High-ranks",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T09:19:44Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24063986696",
-          "actor": "alreadydone",
-          "repo": "FNacc/High-ranks",
-          "type": "star",
-          "at": "2026-12-19T09:19:44Z"
-        }
-      ]
-    },
-    {
-      "repo": "archie-mckenzie/subexponential-sudoku",
-      "url": "https://github.com/archie-mckenzie/subexponential-sudoku",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T09:17:22Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24063872425",
-          "actor": "alreadydone",
-          "repo": "archie-mckenzie/subexponential-sudoku",
-          "type": "star",
-          "at": "2026-12-19T09:17:22Z"
-        }
-      ]
-    },
-    {
-      "repo": "mathadoor-labs/corGK-lean4-cones",
-      "url": "https://github.com/mathadoor-labs/corGK-lean4-cones",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T08:42:01Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24062161403",
-          "actor": "alreadydone",
-          "repo": "mathadoor-labs/corGK-lean4-cones",
-          "type": "star",
-          "at": "2026-12-19T08:42:01Z"
-        }
-      ]
-    },
-    {
-      "repo": "liubaiying101/Masullo-s-trace-comparison-and-the-extended-Riemann-hypothesis-for-finite-order-Hecke-characters",
-      "url": "https://github.com/liubaiying101/Masullo-s-trace-comparison-and-the-extended-Riemann-hypothesis-for-finite-order-Hecke-characters",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T08:37:49Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24061964055",
-          "actor": "alreadydone",
-          "repo": "liubaiying101/Masullo-s-trace-comparison-and-the-extended-Riemann-hypothesis-for-finite-order-Hecke-characters",
-          "type": "star",
-          "at": "2026-12-19T08:37:49Z"
-        }
-      ]
-    },
-    {
-      "repo": "nous67/LocalizedZagierPolylogarithms",
-      "url": "https://github.com/nous67/LocalizedZagierPolylogarithms",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T07:58:26Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24060069289",
-          "actor": "alreadydone",
-          "repo": "nous67/LocalizedZagierPolylogarithms",
-          "type": "star",
-          "at": "2026-12-19T07:58:26Z"
-        }
-      ]
-    },
-    {
-      "repo": "Zakobian/chowla-chowla-lean",
-      "url": "https://github.com/Zakobian/chowla-chowla-lean",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T07:55:21Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24059928827",
-          "actor": "alreadydone",
-          "repo": "Zakobian/chowla-chowla-lean",
-          "type": "star",
-          "at": "2026-12-19T07:55:21Z"
+          "id": "30752162037",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-19T21:08:12Z",
+          "detail": "refs/heads/claude/sad-bun-df3048"
         }
       ]
     }
