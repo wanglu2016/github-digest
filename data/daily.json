@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T02:07:55.427626Z",
+  "generated_at": "2026-12-21T20:17:26.551880Z",
   "user": "wanglu2016",
   "following_count": 11,
   "successful_count": 11,
@@ -9,13 +9,61 @@
     "DeanChensj"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-20T02:07:55.427626Z",
+  "window_start": "2026-12-20T20:17:26.551880Z",
   "days": 1,
-  "candidate_count": 5,
+  "candidate_count": 7,
   "candidates": [
     {
-      "repo": "manuelpaulo/awesome-mitnc",
-      "url": "https://github.com/manuelpaulo/awesome-mitnc",
+      "repo": "DeanChensj/review-hub",
+      "url": "https://github.com/DeanChensj/review-hub",
+      "score": 6,
+      "actors": [
+        "DeanChensj"
+      ],
+      "types": [
+        "push",
+        "release"
+      ],
+      "last_activity": "2026-12-21T10:04:25Z",
+      "event_count": 4,
+      "evidence": [
+        {
+          "id": "30855658020",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/review-hub",
+          "type": "push",
+          "at": "2026-12-21T10:04:25Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "30851687085",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/review-hub",
+          "type": "push",
+          "at": "2026-12-21T09:14:06Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "30844521108",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/review-hub",
+          "type": "push",
+          "at": "2026-12-21T08:45:04Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "24206654969",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/review-hub",
+          "type": "release",
+          "at": "2026-12-21T04:35:34Z",
+          "detail": "v0.2.0"
+        }
+      ]
+    },
+    {
+      "repo": "Vilin97/homotopy-groups-lean",
+      "url": "https://github.com/Vilin97/homotopy-groups-lean",
       "score": 4,
       "actors": [
         "alreadydone"
@@ -23,21 +71,21 @@
       "types": [
         "star"
       ],
-      "last_activity": "2026-12-20T16:14:07Z",
+      "last_activity": "2026-12-21T19:43:12Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "24161349383",
+          "id": "24300200840",
           "actor": "alreadydone",
-          "repo": "manuelpaulo/awesome-mitnc",
+          "repo": "Vilin97/homotopy-groups-lean",
           "type": "star",
-          "at": "2026-12-20T16:14:07Z"
+          "at": "2026-12-21T19:43:12Z"
         }
       ]
     },
     {
-      "repo": "the-shop/mitnc",
-      "url": "https://github.com/the-shop/mitnc",
+      "repo": "GAIR-NLP/Kervaire126",
+      "url": "https://github.com/GAIR-NLP/Kervaire126",
       "score": 4,
       "actors": [
         "alreadydone"
@@ -45,21 +93,21 @@
       "types": [
         "star"
       ],
-      "last_activity": "2026-12-20T16:12:45Z",
+      "last_activity": "2026-12-21T19:42:46Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "24161262695",
+          "id": "24300161433",
           "actor": "alreadydone",
-          "repo": "the-shop/mitnc",
+          "repo": "GAIR-NLP/Kervaire126",
           "type": "star",
-          "at": "2026-12-20T16:12:45Z"
+          "at": "2026-12-21T19:42:46Z"
         }
       ]
     },
     {
-      "repo": "pjscruggs/lean-analysis",
-      "url": "https://github.com/pjscruggs/lean-analysis",
+      "repo": "AndrewVSutherland2/FLTspeedrun",
+      "url": "https://github.com/AndrewVSutherland2/FLTspeedrun",
       "score": 4,
       "actors": [
         "alreadydone"
@@ -67,44 +115,66 @@
       "types": [
         "star"
       ],
-      "last_activity": "2026-12-20T15:35:14Z",
+      "last_activity": "2026-12-21T15:28:19Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "24158961982",
+          "id": "24271307435",
           "actor": "alreadydone",
-          "repo": "pjscruggs/lean-analysis",
+          "repo": "AndrewVSutherland2/FLTspeedrun",
           "type": "star",
-          "at": "2026-12-20T15:35:14Z"
+          "at": "2026-12-21T15:28:19Z"
         }
       ]
     },
     {
-      "repo": "makermate/own_everything",
-      "url": "https://github.com/makermate/own_everything",
-      "score": 3,
+      "repo": "doctorhetfield-cmd/simpleui.koplugin",
+      "url": "https://github.com/doctorhetfield-cmd/simpleui.koplugin",
+      "score": 4,
+      "actors": [
+        "Evostructs"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-21T14:57:47Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24267542831",
+          "actor": "Evostructs",
+          "repo": "doctorhetfield-cmd/simpleui.koplugin",
+          "type": "star",
+          "at": "2026-12-21T14:57:47Z"
+        }
+      ]
+    },
+    {
+      "repo": "dbourdeau/cyphersolver",
+      "url": "https://github.com/dbourdeau/cyphersolver",
+      "score": 1,
       "actors": [
         "dbourdeau"
       ],
       "types": [
-        "fork"
+        "push"
       ],
-      "last_activity": "2026-12-20T05:28:59Z",
+      "last_activity": "2026-12-21T13:08:20Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "24127275587",
+          "id": "30883393192",
           "actor": "dbourdeau",
-          "repo": "makermate/own_everything",
-          "type": "fork",
-          "at": "2026-12-20T05:28:59Z",
-          "detail": "dbourdeau/own_everything"
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-21T13:08:20Z",
+          "detail": "refs/heads/main"
         }
       ]
     },
     {
-      "repo": "DeanChensj/jiangshan-map",
-      "url": "https://github.com/DeanChensj/jiangshan-map",
+      "repo": "DeanChensj/DeanChensj.github.io",
+      "url": "https://github.com/DeanChensj/DeanChensj.github.io",
       "score": 1,
       "actors": [
         "DeanChensj"
@@ -112,16 +182,16 @@
       "types": [
         "push"
       ],
-      "last_activity": "2026-12-20T07:49:51Z",
+      "last_activity": "2026-12-21T09:54:20Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "30807212197",
+          "id": "30857043380",
           "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
+          "repo": "DeanChensj/DeanChensj.github.io",
           "type": "push",
-          "at": "2026-12-20T07:49:51Z",
-          "detail": "refs/heads/main"
+          "at": "2026-12-21T09:54:20Z",
+          "detail": "refs/heads/master"
         }
       ]
     }
