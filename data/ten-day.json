@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:11:51.878507Z",
+  "generated_at": "2026-12-21T02:07:55.427626Z",
   "user": "wanglu2016",
   "following_count": 11,
   "successful_count": 11,
@@ -9,90 +9,10 @@
     "DeanChensj"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-10T16:11:51.878507Z",
+  "window_start": "2026-12-11T02:07:55.427626Z",
   "days": 10,
-  "candidate_count": 116,
+  "candidate_count": 117,
   "candidates": [
-    {
-      "repo": "DeanChensj/review-hub",
-      "url": "https://github.com/DeanChensj/review-hub",
-      "score": 6,
-      "actors": [
-        "DeanChensj"
-      ],
-      "types": [
-        "push",
-        "release"
-      ],
-      "last_activity": "2026-12-19T09:11:27Z",
-      "event_count": 10,
-      "evidence": [
-        {
-          "id": "30745558133",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/review-hub",
-          "type": "push",
-          "at": "2026-12-19T09:11:27Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30683021610",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/review-hub",
-          "type": "push",
-          "at": "2026-12-19T08:59:57Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30752118512",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/review-hub",
-          "type": "push",
-          "at": "2026-12-19T08:31:05Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30735835877",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/review-hub",
-          "type": "push",
-          "at": "2026-12-19T07:21:37Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30734846979",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/review-hub",
-          "type": "push",
-          "at": "2026-12-19T06:53:13Z",
-          "detail": "refs/heads/feat/phase2-concurrency-reliability-inbox"
-        },
-        {
-          "id": "30732346019",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/review-hub",
-          "type": "push",
-          "at": "2026-12-19T06:19:51Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30738632133",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/review-hub",
-          "type": "push",
-          "at": "2026-12-19T05:29:14Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30735555165",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/review-hub",
-          "type": "push",
-          "at": "2026-12-19T04:48:16Z",
-          "detail": "refs/heads/main"
-        }
-      ]
-    },
     {
       "repo": "DeanChensj/jiangshan-map",
       "url": "https://github.com/DeanChensj/jiangshan-map",
@@ -104,9 +24,17 @@
         "push",
         "release"
       ],
-      "last_activity": "2026-12-19T07:34:09Z",
-      "event_count": 88,
+      "last_activity": "2026-12-20T07:49:51Z",
+      "event_count": 82,
       "evidence": [
+        {
+          "id": "30807212197",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-20T07:49:51Z",
+          "detail": "refs/heads/main"
+        },
         {
           "id": "30745082849",
           "actor": "DeanChensj",
@@ -162,13 +90,85 @@
           "type": "push",
           "at": "2026-12-18T07:37:38Z",
           "detail": "refs/heads/main"
+        }
+      ]
+    },
+    {
+      "repo": "DeanChensj/review-hub",
+      "url": "https://github.com/DeanChensj/review-hub",
+      "score": 6,
+      "actors": [
+        "DeanChensj"
+      ],
+      "types": [
+        "push",
+        "release"
+      ],
+      "last_activity": "2026-12-19T09:11:27Z",
+      "event_count": 12,
+      "evidence": [
+        {
+          "id": "30745558133",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/review-hub",
+          "type": "push",
+          "at": "2026-12-19T09:11:27Z",
+          "detail": "refs/heads/main"
         },
         {
-          "id": "30542420016",
+          "id": "30683021610",
           "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
+          "repo": "DeanChensj/review-hub",
           "type": "push",
-          "at": "2026-12-18T02:01:01Z",
+          "at": "2026-12-19T08:59:57Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "30752118512",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/review-hub",
+          "type": "push",
+          "at": "2026-12-19T08:31:05Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "30735835877",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/review-hub",
+          "type": "push",
+          "at": "2026-12-19T07:21:37Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "30781096212",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/review-hub",
+          "type": "push",
+          "at": "2026-12-19T06:55:29Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "30734846979",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/review-hub",
+          "type": "push",
+          "at": "2026-12-19T06:53:13Z",
+          "detail": "refs/heads/feat/phase2-concurrency-reliability-inbox"
+        },
+        {
+          "id": "30732346019",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/review-hub",
+          "type": "push",
+          "at": "2026-12-19T06:19:51Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "30776268813",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/review-hub",
+          "type": "push",
+          "at": "2026-12-19T05:54:47Z",
           "detail": "refs/heads/main"
         }
       ]
@@ -185,7 +185,7 @@
         "release"
       ],
       "last_activity": "2026-12-19T05:53:24Z",
-      "event_count": 22,
+      "event_count": 24,
       "evidence": [
         {
           "id": "24053792435",
@@ -194,6 +194,22 @@
           "type": "release",
           "at": "2026-12-19T05:53:24Z",
           "detail": "v1.0.5"
+        },
+        {
+          "id": "30789037844",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-19T05:52:03Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "30796464527",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-19T05:50:33Z",
+          "detail": "refs/heads/release-1.0.5"
         },
         {
           "id": "30735550296",
@@ -234,22 +250,6 @@
           "type": "push",
           "at": "2026-12-13T18:58:10Z",
           "detail": "refs/heads/main"
-        },
-        {
-          "id": "30176063834",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
-          "type": "push",
-          "at": "2026-12-13T16:33:03Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "23291961555",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
-          "type": "release",
-          "at": "2026-12-13T13:52:38Z",
-          "detail": "v1.0.3"
         }
       ]
     },
@@ -329,6 +329,50 @@
           "repo": "alonamit1729/fusible-numbers",
           "type": "star",
           "at": "2026-12-19T09:00:29Z"
+        }
+      ]
+    },
+    {
+      "repo": "manuelpaulo/awesome-mitnc",
+      "url": "https://github.com/manuelpaulo/awesome-mitnc",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-20T16:14:07Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24161349383",
+          "actor": "alreadydone",
+          "repo": "manuelpaulo/awesome-mitnc",
+          "type": "star",
+          "at": "2026-12-20T16:14:07Z"
+        }
+      ]
+    },
+    {
+      "repo": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-20T16:12:45Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24161262695",
+          "actor": "alreadydone",
+          "repo": "the-shop/mitnc",
+          "type": "star",
+          "at": "2026-12-20T16:12:45Z"
         }
       ]
     },
@@ -725,50 +769,6 @@
           "repo": "FNacc/High-ranks",
           "type": "star",
           "at": "2026-12-19T09:19:44Z"
-        }
-      ]
-    },
-    {
-      "repo": "archie-mckenzie/subexponential-sudoku",
-      "url": "https://github.com/archie-mckenzie/subexponential-sudoku",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T09:17:22Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24063872425",
-          "actor": "alreadydone",
-          "repo": "archie-mckenzie/subexponential-sudoku",
-          "type": "star",
-          "at": "2026-12-19T09:17:22Z"
-        }
-      ]
-    },
-    {
-      "repo": "mathadoor-labs/corGK-lean4-cones",
-      "url": "https://github.com/mathadoor-labs/corGK-lean4-cones",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T08:42:01Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24062161403",
-          "actor": "alreadydone",
-          "repo": "mathadoor-labs/corGK-lean4-cones",
-          "type": "star",
-          "at": "2026-12-19T08:42:01Z"
         }
       ]
     }

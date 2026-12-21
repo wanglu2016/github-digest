@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:11:51.878507Z",
+  "generated_at": "2026-12-21T02:07:55.427626Z",
   "user": "wanglu2016",
   "following_count": 11,
   "successful_count": 11,
@@ -9,10 +9,54 @@
     "DeanChensj"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-19T16:11:51.878507Z",
+  "window_start": "2026-12-20T02:07:55.427626Z",
   "days": 1,
-  "candidate_count": 7,
+  "candidate_count": 5,
   "candidates": [
+    {
+      "repo": "manuelpaulo/awesome-mitnc",
+      "url": "https://github.com/manuelpaulo/awesome-mitnc",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-20T16:14:07Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24161349383",
+          "actor": "alreadydone",
+          "repo": "manuelpaulo/awesome-mitnc",
+          "type": "star",
+          "at": "2026-12-20T16:14:07Z"
+        }
+      ]
+    },
+    {
+      "repo": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-20T16:12:45Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24161262695",
+          "actor": "alreadydone",
+          "repo": "the-shop/mitnc",
+          "type": "star",
+          "at": "2026-12-20T16:12:45Z"
+        }
+      ]
+    },
     {
       "repo": "pjscruggs/lean-analysis",
       "url": "https://github.com/pjscruggs/lean-analysis",
@@ -32,94 +76,6 @@
           "repo": "pjscruggs/lean-analysis",
           "type": "star",
           "at": "2026-12-20T15:35:14Z"
-        }
-      ]
-    },
-    {
-      "repo": "omarbakkacha-del/A-Counterexample-to-Yau-s-conjecture-on-bounded-pseudonconvex-homogeneous-domains",
-      "url": "https://github.com/omarbakkacha-del/A-Counterexample-to-Yau-s-conjecture-on-bounded-pseudonconvex-homogeneous-domains",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T18:53:43Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24095534677",
-          "actor": "alreadydone",
-          "repo": "omarbakkacha-del/A-Counterexample-to-Yau-s-conjecture-on-bounded-pseudonconvex-homogeneous-domains",
-          "type": "star",
-          "at": "2026-12-19T18:53:43Z"
-        }
-      ]
-    },
-    {
-      "repo": "guanyangwang/rattle-kernels",
-      "url": "https://github.com/guanyangwang/rattle-kernels",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T18:03:35Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24092611224",
-          "actor": "alreadydone",
-          "repo": "guanyangwang/rattle-kernels",
-          "type": "star",
-          "at": "2026-12-19T18:03:35Z"
-        }
-      ]
-    },
-    {
-      "repo": "emberian/swarmholler",
-      "url": "https://github.com/emberian/swarmholler",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T17:47:10Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24091657467",
-          "actor": "alreadydone",
-          "repo": "emberian/swarmholler",
-          "type": "star",
-          "at": "2026-12-19T17:47:10Z"
-        }
-      ]
-    },
-    {
-      "repo": "anig1scur/tocify",
-      "url": "https://github.com/anig1scur/tocify",
-      "score": 4,
-      "actors": [
-        "Evostructs"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T17:22:39Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24090193410",
-          "actor": "Evostructs",
-          "repo": "anig1scur/tocify",
-          "type": "star",
-          "at": "2026-12-19T17:22:39Z"
         }
       ]
     },
@@ -147,25 +103,25 @@
       ]
     },
     {
-      "repo": "dbourdeau/cyphersolver",
-      "url": "https://github.com/dbourdeau/cyphersolver",
+      "repo": "DeanChensj/jiangshan-map",
+      "url": "https://github.com/DeanChensj/jiangshan-map",
       "score": 1,
       "actors": [
-        "dbourdeau"
+        "DeanChensj"
       ],
       "types": [
         "push"
       ],
-      "last_activity": "2026-12-19T21:08:12Z",
+      "last_activity": "2026-12-20T07:49:51Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "30752162037",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
+          "id": "30807212197",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
           "type": "push",
-          "at": "2026-12-19T21:08:12Z",
-          "detail": "refs/heads/claude/sad-bun-df3048"
+          "at": "2026-12-20T07:49:51Z",
+          "detail": "refs/heads/main"
         }
       ]
     }
