@@ -1,5 +1,29 @@
 [
   {
+    "id": "24333778287",
+    "actor": "DeanChensj",
+    "repo": "DeanChensj/review-hub",
+    "type": "release",
+    "at": "2026-12-22T01:07:35Z",
+    "detail": "v0.3.0"
+  },
+  {
+    "id": "24325764374",
+    "actor": "bolechen",
+    "repo": "ninehills/weixin-runtime",
+    "type": "fork",
+    "at": "2026-12-21T23:42:24Z",
+    "detail": "bolechen/weixin-runtime"
+  },
+  {
+    "id": "24304443548",
+    "actor": "thejesh23",
+    "repo": "huggingface/pytorch-image-models",
+    "type": "fork",
+    "at": "2026-12-21T20:22:29Z",
+    "detail": "thejesh23/pytorch-image-models"
+  },
+  {
     "id": "24300200840",
     "actor": "alreadydone",
     "repo": "Vilin97/homotopy-groups-lean",
@@ -26,6 +50,14 @@
     "repo": "doctorhetfield-cmd/simpleui.koplugin",
     "type": "star",
     "at": "2026-12-21T14:57:47Z"
+  },
+  {
+    "id": "30898958945",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-21T14:52:53Z",
+    "detail": "refs/heads/main"
   },
   {
     "id": "30883393192",
@@ -76,6 +108,62 @@
     "detail": "v0.2.0"
   },
   {
+    "id": "30899284733",
+    "actor": "DeanChensj",
+    "repo": "DeanChensj/review-hub",
+    "type": "push",
+    "at": "2026-12-20T22:33:10Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "30895943201",
+    "actor": "DeanChensj",
+    "repo": "DeanChensj/review-hub",
+    "type": "push",
+    "at": "2026-12-20T21:59:49Z",
+    "detail": "refs/heads/fix/harness-hardening"
+  },
+  {
+    "id": "30913044032",
+    "actor": "DeanChensj",
+    "repo": "DeanChensj/review-hub",
+    "type": "push",
+    "at": "2026-12-20T21:49:55Z",
+    "detail": "refs/heads/feat/deepseek-harness"
+  },
+  {
+    "id": "30910843351",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-20T21:23:11Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "30891200984",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-20T21:10:41Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "30889675350",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-20T20:54:56Z",
+    "detail": "refs/heads/claude/sad-bun-df3048-wave2"
+  },
+  {
+    "id": "30896063282",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-20T18:31:24Z",
+    "detail": "refs/heads/main"
+  },
+  {
     "id": "24161349383",
     "actor": "alreadydone",
     "repo": "manuelpaulo/awesome-mitnc",
@@ -121,6 +209,14 @@
     "detail": "refs/heads/main"
   },
   {
+    "id": "30918225492",
+    "actor": "DeanChensj",
+    "repo": "DeanChensj/jiangshan-map",
+    "type": "push",
+    "at": "2026-12-20T08:50:40Z",
+    "detail": "refs/heads/main"
+  },
+  {
     "id": "30872768997",
     "actor": "DeanChensj",
     "repo": "DeanChensj/jiangshan-map",
@@ -142,6 +238,14 @@
     "repo": "DeanChensj/jiangshan-map",
     "type": "push",
     "at": "2026-12-20T07:49:51Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "30908595048",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-20T06:37:10Z",
     "detail": "refs/heads/main"
   },
   {

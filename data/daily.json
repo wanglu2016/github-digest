@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T20:17:26.551880Z",
+  "generated_at": "2026-12-22T03:56:25.788484Z",
   "user": "wanglu2016",
   "following_count": 11,
   "successful_count": 11,
@@ -9,9 +9,9 @@
     "DeanChensj"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-20T20:17:26.551880Z",
+  "window_start": "2026-12-21T03:56:25.788484Z",
   "days": 1,
-  "candidate_count": 7,
+  "candidate_count": 9,
   "candidates": [
     {
       "repo": "DeanChensj/review-hub",
@@ -24,9 +24,17 @@
         "push",
         "release"
       ],
-      "last_activity": "2026-12-21T10:04:25Z",
-      "event_count": 4,
+      "last_activity": "2026-12-22T01:07:35Z",
+      "event_count": 5,
       "evidence": [
+        {
+          "id": "24333778287",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/review-hub",
+          "type": "release",
+          "at": "2026-12-22T01:07:35Z",
+          "detail": "v0.3.0"
+        },
         {
           "id": "30855658020",
           "actor": "DeanChensj",
@@ -150,6 +158,52 @@
       ]
     },
     {
+      "repo": "ninehills/weixin-runtime",
+      "url": "https://github.com/ninehills/weixin-runtime",
+      "score": 3,
+      "actors": [
+        "bolechen"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-21T23:42:24Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24325764374",
+          "actor": "bolechen",
+          "repo": "ninehills/weixin-runtime",
+          "type": "fork",
+          "at": "2026-12-21T23:42:24Z",
+          "detail": "bolechen/weixin-runtime"
+        }
+      ]
+    },
+    {
+      "repo": "huggingface/pytorch-image-models",
+      "url": "https://github.com/huggingface/pytorch-image-models",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-21T20:22:29Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24304443548",
+          "actor": "thejesh23",
+          "repo": "huggingface/pytorch-image-models",
+          "type": "fork",
+          "at": "2026-12-21T20:22:29Z",
+          "detail": "thejesh23/pytorch-image-models"
+        }
+      ]
+    },
+    {
       "repo": "dbourdeau/cyphersolver",
       "url": "https://github.com/dbourdeau/cyphersolver",
       "score": 1,
@@ -159,9 +213,17 @@
       "types": [
         "push"
       ],
-      "last_activity": "2026-12-21T13:08:20Z",
-      "event_count": 1,
+      "last_activity": "2026-12-21T14:52:53Z",
+      "event_count": 2,
       "evidence": [
+        {
+          "id": "30898958945",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-21T14:52:53Z",
+          "detail": "refs/heads/main"
+        },
         {
           "id": "30883393192",
           "actor": "dbourdeau",
