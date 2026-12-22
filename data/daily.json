@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:56:25.788484Z",
+  "generated_at": "2026-12-22T17:59:41.213824Z",
   "user": "wanglu2016",
   "following_count": 11,
   "successful_count": 11,
@@ -9,23 +9,22 @@
     "DeanChensj"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-21T03:56:25.788484Z",
+  "window_start": "2026-12-21T17:59:41.213824Z",
   "days": 1,
-  "candidate_count": 9,
+  "candidate_count": 11,
   "candidates": [
     {
       "repo": "DeanChensj/review-hub",
       "url": "https://github.com/DeanChensj/review-hub",
-      "score": 6,
+      "score": 5,
       "actors": [
         "DeanChensj"
       ],
       "types": [
-        "push",
         "release"
       ],
       "last_activity": "2026-12-22T01:07:35Z",
-      "event_count": 5,
+      "event_count": 1,
       "evidence": [
         {
           "id": "24333778287",
@@ -34,38 +33,116 @@
           "type": "release",
           "at": "2026-12-22T01:07:35Z",
           "detail": "v0.3.0"
-        },
+        }
+      ]
+    },
+    {
+      "repo": "JosiahPark/paper-lib-entire-catalog",
+      "url": "https://github.com/JosiahPark/paper-lib-entire-catalog",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-22T15:54:16Z",
+      "event_count": 1,
+      "evidence": [
         {
-          "id": "30855658020",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/review-hub",
-          "type": "push",
-          "at": "2026-12-21T10:04:25Z",
-          "detail": "refs/heads/main"
-        },
+          "id": "24432662572",
+          "actor": "alreadydone",
+          "repo": "JosiahPark/paper-lib-entire-catalog",
+          "type": "star",
+          "at": "2026-12-22T15:54:16Z"
+        }
+      ]
+    },
+    {
+      "repo": "AxiomMath/AnalyticRankExpDecay",
+      "url": "https://github.com/AxiomMath/AnalyticRankExpDecay",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-22T14:50:24Z",
+      "event_count": 1,
+      "evidence": [
         {
-          "id": "30851687085",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/review-hub",
-          "type": "push",
-          "at": "2026-12-21T09:14:06Z",
-          "detail": "refs/heads/main"
-        },
+          "id": "24423832633",
+          "actor": "alreadydone",
+          "repo": "AxiomMath/AnalyticRankExpDecay",
+          "type": "star",
+          "at": "2026-12-22T14:50:24Z"
+        }
+      ]
+    },
+    {
+      "repo": "AxiomMath/BCHM",
+      "url": "https://github.com/AxiomMath/BCHM",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-22T14:49:36Z",
+      "event_count": 1,
+      "evidence": [
         {
-          "id": "30844521108",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/review-hub",
-          "type": "push",
-          "at": "2026-12-21T08:45:04Z",
-          "detail": "refs/heads/main"
-        },
+          "id": "24423727361",
+          "actor": "alreadydone",
+          "repo": "AxiomMath/BCHM",
+          "type": "star",
+          "at": "2026-12-22T14:49:36Z"
+        }
+      ]
+    },
+    {
+      "repo": "b-mehta/OpenAIproofs",
+      "url": "https://github.com/b-mehta/OpenAIproofs",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-22T11:03:12Z",
+      "event_count": 1,
+      "evidence": [
         {
-          "id": "24206654969",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/review-hub",
-          "type": "release",
-          "at": "2026-12-21T04:35:34Z",
-          "detail": "v0.2.0"
+          "id": "24394403601",
+          "actor": "alreadydone",
+          "repo": "b-mehta/OpenAIproofs",
+          "type": "star",
+          "at": "2026-12-22T11:03:12Z"
+        }
+      ]
+    },
+    {
+      "repo": "silverdavi/lonely-runner",
+      "url": "https://github.com/silverdavi/lonely-runner",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-22T11:01:15Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24394165080",
+          "actor": "alreadydone",
+          "repo": "silverdavi/lonely-runner",
+          "type": "star",
+          "at": "2026-12-22T11:01:15Z"
         }
       ]
     },
@@ -110,50 +187,6 @@
           "repo": "GAIR-NLP/Kervaire126",
           "type": "star",
           "at": "2026-12-21T19:42:46Z"
-        }
-      ]
-    },
-    {
-      "repo": "AndrewVSutherland2/FLTspeedrun",
-      "url": "https://github.com/AndrewVSutherland2/FLTspeedrun",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-21T15:28:19Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24271307435",
-          "actor": "alreadydone",
-          "repo": "AndrewVSutherland2/FLTspeedrun",
-          "type": "star",
-          "at": "2026-12-21T15:28:19Z"
-        }
-      ]
-    },
-    {
-      "repo": "doctorhetfield-cmd/simpleui.koplugin",
-      "url": "https://github.com/doctorhetfield-cmd/simpleui.koplugin",
-      "score": 4,
-      "actors": [
-        "Evostructs"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-21T14:57:47Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24267542831",
-          "actor": "Evostructs",
-          "repo": "doctorhetfield-cmd/simpleui.koplugin",
-          "type": "star",
-          "at": "2026-12-21T14:57:47Z"
         }
       ]
     },
@@ -213,47 +246,72 @@
       "types": [
         "push"
       ],
-      "last_activity": "2026-12-21T14:52:53Z",
-      "event_count": 2,
+      "last_activity": "2026-12-22T15:03:22Z",
+      "event_count": 8,
       "evidence": [
         {
-          "id": "30898958945",
+          "id": "30971881882",
           "actor": "dbourdeau",
           "repo": "dbourdeau/cyphersolver",
           "type": "push",
-          "at": "2026-12-21T14:52:53Z",
+          "at": "2026-12-22T15:03:22Z",
           "detail": "refs/heads/main"
         },
         {
-          "id": "30883393192",
+          "id": "30965148156",
           "actor": "dbourdeau",
           "repo": "dbourdeau/cyphersolver",
           "type": "push",
-          "at": "2026-12-21T13:08:20Z",
+          "at": "2026-12-22T14:38:36Z",
           "detail": "refs/heads/main"
-        }
-      ]
-    },
-    {
-      "repo": "DeanChensj/DeanChensj.github.io",
-      "url": "https://github.com/DeanChensj/DeanChensj.github.io",
-      "score": 1,
-      "actors": [
-        "DeanChensj"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-21T09:54:20Z",
-      "event_count": 1,
-      "evidence": [
+        },
         {
-          "id": "30857043380",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/DeanChensj.github.io",
+          "id": "30950217655",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
           "type": "push",
-          "at": "2026-12-21T09:54:20Z",
-          "detail": "refs/heads/master"
+          "at": "2026-12-22T06:37:34Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "30922789758",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-22T02:53:35Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "30921787845",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-22T02:45:08Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "30957125358",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-21T22:11:10Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "30959454733",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-21T22:00:32Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "30927538210",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-21T18:30:50Z",
+          "detail": "refs/heads/main"
         }
       ]
     }

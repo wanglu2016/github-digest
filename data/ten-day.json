@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:56:25.788484Z",
+  "generated_at": "2026-12-22T17:59:41.213824Z",
   "user": "wanglu2016",
   "following_count": 11,
   "successful_count": 11,
@@ -9,9 +9,9 @@
     "DeanChensj"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-12T03:56:25.788484Z",
+  "window_start": "2026-12-12T17:59:41.213824Z",
   "days": 10,
-  "candidate_count": 116,
+  "candidate_count": 120,
   "candidates": [
     {
       "repo": "DeanChensj/review-hub",
@@ -25,7 +25,7 @@
         "release"
       ],
       "last_activity": "2026-12-22T01:07:35Z",
-      "event_count": 22,
+      "event_count": 31,
       "evidence": [
         {
           "id": "24333778287",
@@ -68,28 +68,28 @@
           "detail": "v0.2.0"
         },
         {
+          "id": "30962232396",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/review-hub",
+          "type": "push",
+          "at": "2026-12-21T00:58:06Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "30953064661",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/review-hub",
+          "type": "push",
+          "at": "2026-12-20T23:12:25Z",
+          "detail": "refs/heads/main"
+        },
+        {
           "id": "30899284733",
           "actor": "DeanChensj",
           "repo": "DeanChensj/review-hub",
           "type": "push",
           "at": "2026-12-20T22:33:10Z",
           "detail": "refs/heads/main"
-        },
-        {
-          "id": "30895943201",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/review-hub",
-          "type": "push",
-          "at": "2026-12-20T21:59:49Z",
-          "detail": "refs/heads/fix/harness-hardening"
-        },
-        {
-          "id": "30913044032",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/review-hub",
-          "type": "push",
-          "at": "2026-12-20T21:49:55Z",
-          "detail": "refs/heads/feat/deepseek-harness"
         }
       ]
     },
@@ -104,9 +104,17 @@
         "push",
         "release"
       ],
-      "last_activity": "2026-12-20T08:58:08Z",
-      "event_count": 83,
+      "last_activity": "2026-12-20T19:43:40Z",
+      "event_count": 80,
       "evidence": [
+        {
+          "id": "30936988109",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-20T19:43:40Z",
+          "detail": "refs/heads/main"
+        },
         {
           "id": "30849141133",
           "actor": "DeanChensj",
@@ -161,14 +169,6 @@
           "repo": "DeanChensj/jiangshan-map",
           "type": "push",
           "at": "2026-12-20T01:27:29Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30844722105",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-20T01:21:36Z",
           "detail": "refs/heads/main"
         }
       ]
@@ -313,6 +313,116 @@
           "repo": "alonamit1729/fusible-numbers",
           "type": "star",
           "at": "2026-12-19T09:00:29Z"
+        }
+      ]
+    },
+    {
+      "repo": "JosiahPark/paper-lib-entire-catalog",
+      "url": "https://github.com/JosiahPark/paper-lib-entire-catalog",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-22T15:54:16Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24432662572",
+          "actor": "alreadydone",
+          "repo": "JosiahPark/paper-lib-entire-catalog",
+          "type": "star",
+          "at": "2026-12-22T15:54:16Z"
+        }
+      ]
+    },
+    {
+      "repo": "AxiomMath/AnalyticRankExpDecay",
+      "url": "https://github.com/AxiomMath/AnalyticRankExpDecay",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-22T14:50:24Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24423832633",
+          "actor": "alreadydone",
+          "repo": "AxiomMath/AnalyticRankExpDecay",
+          "type": "star",
+          "at": "2026-12-22T14:50:24Z"
+        }
+      ]
+    },
+    {
+      "repo": "AxiomMath/BCHM",
+      "url": "https://github.com/AxiomMath/BCHM",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-22T14:49:36Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24423727361",
+          "actor": "alreadydone",
+          "repo": "AxiomMath/BCHM",
+          "type": "star",
+          "at": "2026-12-22T14:49:36Z"
+        }
+      ]
+    },
+    {
+      "repo": "b-mehta/OpenAIproofs",
+      "url": "https://github.com/b-mehta/OpenAIproofs",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-22T11:03:12Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24394403601",
+          "actor": "alreadydone",
+          "repo": "b-mehta/OpenAIproofs",
+          "type": "star",
+          "at": "2026-12-22T11:03:12Z"
+        }
+      ]
+    },
+    {
+      "repo": "silverdavi/lonely-runner",
+      "url": "https://github.com/silverdavi/lonely-runner",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-22T11:01:15Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24394165080",
+          "actor": "alreadydone",
+          "repo": "silverdavi/lonely-runner",
+          "type": "star",
+          "at": "2026-12-22T11:01:15Z"
         }
       ]
     },
@@ -643,116 +753,6 @@
           "repo": "lispc/kepler-lean4",
           "type": "star",
           "at": "2026-12-19T13:05:47Z"
-        }
-      ]
-    },
-    {
-      "repo": "Guilhermefds/second-moment",
-      "url": "https://github.com/Guilhermefds/second-moment",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T11:29:24Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24070368709",
-          "actor": "alreadydone",
-          "repo": "Guilhermefds/second-moment",
-          "type": "star",
-          "at": "2026-12-19T11:29:24Z"
-        }
-      ]
-    },
-    {
-      "repo": "dannyadkins/vibemath",
-      "url": "https://github.com/dannyadkins/vibemath",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T11:21:56Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24069994561",
-          "actor": "alreadydone",
-          "repo": "dannyadkins/vibemath",
-          "type": "star",
-          "at": "2026-12-19T11:21:56Z"
-        }
-      ]
-    },
-    {
-      "repo": "lanxinge/YesMetaZFC",
-      "url": "https://github.com/lanxinge/YesMetaZFC",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T11:20:56Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24069943555",
-          "actor": "alreadydone",
-          "repo": "lanxinge/YesMetaZFC",
-          "type": "star",
-          "at": "2026-12-19T11:20:56Z"
-        }
-      ]
-    },
-    {
-      "repo": "apgoucher/q5_bounds",
-      "url": "https://github.com/apgoucher/q5_bounds",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T11:18:23Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24069816720",
-          "actor": "alreadydone",
-          "repo": "apgoucher/q5_bounds",
-          "type": "star",
-          "at": "2026-12-19T11:18:23Z"
-        }
-      ]
-    },
-    {
-      "repo": "Rogerhu12/laver-reflection",
-      "url": "https://github.com/Rogerhu12/laver-reflection",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T11:16:42Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24069731742",
-          "actor": "alreadydone",
-          "repo": "Rogerhu12/laver-reflection",
-          "type": "star",
-          "at": "2026-12-19T11:16:42Z"
         }
       ]
     }
