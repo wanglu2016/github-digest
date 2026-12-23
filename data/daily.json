@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T17:59:41.213824Z",
+  "generated_at": "2026-12-23T03:20:27.857622Z",
   "user": "wanglu2016",
   "following_count": 11,
   "successful_count": 11,
@@ -9,33 +9,10 @@
     "DeanChensj"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-21T17:59:41.213824Z",
+  "window_start": "2026-12-22T03:20:27.857622Z",
   "days": 1,
-  "candidate_count": 11,
+  "candidate_count": 7,
   "candidates": [
-    {
-      "repo": "DeanChensj/review-hub",
-      "url": "https://github.com/DeanChensj/review-hub",
-      "score": 5,
-      "actors": [
-        "DeanChensj"
-      ],
-      "types": [
-        "release"
-      ],
-      "last_activity": "2026-12-22T01:07:35Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24333778287",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/review-hub",
-          "type": "release",
-          "at": "2026-12-22T01:07:35Z",
-          "detail": "v0.3.0"
-        }
-      ]
-    },
     {
       "repo": "JosiahPark/paper-lib-entire-catalog",
       "url": "https://github.com/JosiahPark/paper-lib-entire-catalog",
@@ -147,92 +124,25 @@
       ]
     },
     {
-      "repo": "Vilin97/homotopy-groups-lean",
-      "url": "https://github.com/Vilin97/homotopy-groups-lean",
-      "score": 4,
+      "repo": "DeanChensj/jiangshan-map",
+      "url": "https://github.com/DeanChensj/jiangshan-map",
+      "score": 1,
       "actors": [
-        "alreadydone"
+        "DeanChensj"
       ],
       "types": [
-        "star"
+        "push"
       ],
-      "last_activity": "2026-12-21T19:43:12Z",
+      "last_activity": "2026-12-22T17:52:28Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "24300200840",
-          "actor": "alreadydone",
-          "repo": "Vilin97/homotopy-groups-lean",
-          "type": "star",
-          "at": "2026-12-21T19:43:12Z"
-        }
-      ]
-    },
-    {
-      "repo": "GAIR-NLP/Kervaire126",
-      "url": "https://github.com/GAIR-NLP/Kervaire126",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-21T19:42:46Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24300161433",
-          "actor": "alreadydone",
-          "repo": "GAIR-NLP/Kervaire126",
-          "type": "star",
-          "at": "2026-12-21T19:42:46Z"
-        }
-      ]
-    },
-    {
-      "repo": "ninehills/weixin-runtime",
-      "url": "https://github.com/ninehills/weixin-runtime",
-      "score": 3,
-      "actors": [
-        "bolechen"
-      ],
-      "types": [
-        "fork"
-      ],
-      "last_activity": "2026-12-21T23:42:24Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24325764374",
-          "actor": "bolechen",
-          "repo": "ninehills/weixin-runtime",
-          "type": "fork",
-          "at": "2026-12-21T23:42:24Z",
-          "detail": "bolechen/weixin-runtime"
-        }
-      ]
-    },
-    {
-      "repo": "huggingface/pytorch-image-models",
-      "url": "https://github.com/huggingface/pytorch-image-models",
-      "score": 3,
-      "actors": [
-        "thejesh23"
-      ],
-      "types": [
-        "fork"
-      ],
-      "last_activity": "2026-12-21T20:22:29Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24304443548",
-          "actor": "thejesh23",
-          "repo": "huggingface/pytorch-image-models",
-          "type": "fork",
-          "at": "2026-12-21T20:22:29Z",
-          "detail": "thejesh23/pytorch-image-models"
+          "id": "31001018792",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-22T17:52:28Z",
+          "detail": "refs/heads/main"
         }
       ]
     },
@@ -247,7 +157,7 @@
         "push"
       ],
       "last_activity": "2026-12-22T15:03:22Z",
-      "event_count": 8,
+      "event_count": 3,
       "evidence": [
         {
           "id": "30971881882",
@@ -271,46 +181,6 @@
           "repo": "dbourdeau/cyphersolver",
           "type": "push",
           "at": "2026-12-22T06:37:34Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30922789758",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-22T02:53:35Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30921787845",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-22T02:45:08Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30957125358",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-21T22:11:10Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30959454733",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-21T22:00:32Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30927538210",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-21T18:30:50Z",
           "detail": "refs/heads/main"
         }
       ]
