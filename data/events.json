@@ -1,5 +1,84 @@
 [
   {
+    "id": "24596009167",
+    "actor": "hax",
+    "repo": "Zzzode/Weakup",
+    "type": "fork",
+    "at": "2026-12-23T15:21:05Z",
+    "detail": "hax/Weakup"
+  },
+  {
+    "id": "24583579406",
+    "actor": "alreadydone",
+    "repo": "waltonfuture/Riemann-8K",
+    "type": "star",
+    "at": "2026-12-23T13:48:12Z"
+  },
+  {
+    "id": "31051538955",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-23T05:02:43Z",
+    "detail": "refs/heads/writeup-ljs456"
+  },
+  {
+    "id": "31049199858",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-23T04:44:10Z",
+    "detail": "refs/heads/review-20261222d"
+  },
+  {
+    "id": "31060942568",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-23T03:15:20Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "31053880698",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-23T02:22:43Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "31028438422",
+    "actor": "ruanyf",
+    "repo": "ruanyf/articles",
+    "type": "push",
+    "at": "2026-12-23T02:04:49Z",
+    "detail": "refs/heads/master"
+  },
+  {
+    "id": "31064185452",
+    "actor": "DeanChensj",
+    "repo": "DeanChensj/jiangshan-map",
+    "type": "push",
+    "at": "2026-12-23T01:10:07Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "31043152065",
+    "actor": "DeanChensj",
+    "repo": "yxjsxy/jiangshan-map",
+    "type": "push",
+    "at": "2026-12-23T01:05:07Z",
+    "detail": "refs/heads/fix/wuguan-chronology-sources"
+  },
+  {
+    "id": "31067571408",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-22T18:44:23Z",
+    "detail": "refs/heads/main"
+  },
+  {
     "id": "31001018792",
     "actor": "DeanChensj",
     "repo": "DeanChensj/jiangshan-map",
@@ -8,11 +87,43 @@
     "detail": "refs/heads/main"
   },
   {
+    "id": "31031061589",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-22T16:47:10Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "31026180029",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-22T16:20:12Z",
+    "detail": "refs/heads/owed-20261222"
+  },
+  {
     "id": "24432662572",
     "actor": "alreadydone",
     "repo": "JosiahPark/paper-lib-entire-catalog",
     "type": "star",
     "at": "2026-12-22T15:54:16Z"
+  },
+  {
+    "id": "31017638362",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-22T15:44:09Z",
+    "detail": "refs/heads/claude/heidelberg597-new-passages-18d77e"
+  },
+  {
+    "id": "31034215847",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-22T15:32:39Z",
+    "detail": "refs/heads/claude/heidelberg597-new-passages-18d77e"
   },
   {
     "id": "30971881882",
@@ -42,6 +153,14 @@
     "repo": "dbourdeau/cyphersolver",
     "type": "push",
     "at": "2026-12-22T14:38:36Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "31023414014",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-22T14:32:07Z",
     "detail": "refs/heads/main"
   },
   {

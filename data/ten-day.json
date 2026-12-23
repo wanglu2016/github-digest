@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T03:20:27.857622Z",
+  "generated_at": "2026-12-23T17:55:34.003252Z",
   "user": "wanglu2016",
   "following_count": 11,
   "successful_count": 11,
@@ -9,9 +9,9 @@
     "DeanChensj"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-13T03:20:27.857622Z",
+  "window_start": "2026-12-13T17:55:34.003252Z",
   "days": 10,
-  "candidate_count": 119,
+  "candidate_count": 116,
   "candidates": [
     {
       "repo": "DeanChensj/review-hub",
@@ -105,7 +105,7 @@
         "release"
       ],
       "last_activity": "2026-12-19T05:53:24Z",
-      "event_count": 14,
+      "event_count": 8,
       "evidence": [
         {
           "id": "24053792435",
@@ -201,6 +201,28 @@
           "repo": "alonamit1729/fusible-numbers",
           "type": "star",
           "at": "2026-12-19T09:00:29Z"
+        }
+      ]
+    },
+    {
+      "repo": "waltonfuture/Riemann-8K",
+      "url": "https://github.com/waltonfuture/Riemann-8K",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-23T13:48:12Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24583579406",
+          "actor": "alreadydone",
+          "repo": "waltonfuture/Riemann-8K",
+          "type": "star",
+          "at": "2026-12-23T13:48:12Z"
         }
       ]
     },
@@ -663,28 +685,6 @@
           "repo": "Guilhermefds/second-moment",
           "type": "star",
           "at": "2026-12-19T11:29:24Z"
-        }
-      ]
-    },
-    {
-      "repo": "dannyadkins/vibemath",
-      "url": "https://github.com/dannyadkins/vibemath",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T11:21:56Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24069994561",
-          "actor": "alreadydone",
-          "repo": "dannyadkins/vibemath",
-          "type": "star",
-          "at": "2026-12-19T11:21:56Z"
         }
       ]
     }

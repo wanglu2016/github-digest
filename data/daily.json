@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T03:20:27.857622Z",
+  "generated_at": "2026-12-23T17:55:34.003252Z",
   "user": "wanglu2016",
   "following_count": 11,
   "successful_count": 11,
@@ -9,13 +9,13 @@
     "DeanChensj"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-22T03:20:27.857622Z",
+  "window_start": "2026-12-22T17:55:34.003252Z",
   "days": 1,
-  "candidate_count": 7,
+  "candidate_count": 6,
   "candidates": [
     {
-      "repo": "JosiahPark/paper-lib-entire-catalog",
-      "url": "https://github.com/JosiahPark/paper-lib-entire-catalog",
+      "repo": "waltonfuture/Riemann-8K",
+      "url": "https://github.com/waltonfuture/Riemann-8K",
       "score": 4,
       "actors": [
         "alreadydone"
@@ -23,126 +23,38 @@
       "types": [
         "star"
       ],
-      "last_activity": "2026-12-22T15:54:16Z",
+      "last_activity": "2026-12-23T13:48:12Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "24432662572",
+          "id": "24583579406",
           "actor": "alreadydone",
-          "repo": "JosiahPark/paper-lib-entire-catalog",
+          "repo": "waltonfuture/Riemann-8K",
           "type": "star",
-          "at": "2026-12-22T15:54:16Z"
+          "at": "2026-12-23T13:48:12Z"
         }
       ]
     },
     {
-      "repo": "AxiomMath/AnalyticRankExpDecay",
-      "url": "https://github.com/AxiomMath/AnalyticRankExpDecay",
-      "score": 4,
+      "repo": "Zzzode/Weakup",
+      "url": "https://github.com/Zzzode/Weakup",
+      "score": 3,
       "actors": [
-        "alreadydone"
+        "hax"
       ],
       "types": [
-        "star"
+        "fork"
       ],
-      "last_activity": "2026-12-22T14:50:24Z",
+      "last_activity": "2026-12-23T15:21:05Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "24423832633",
-          "actor": "alreadydone",
-          "repo": "AxiomMath/AnalyticRankExpDecay",
-          "type": "star",
-          "at": "2026-12-22T14:50:24Z"
-        }
-      ]
-    },
-    {
-      "repo": "AxiomMath/BCHM",
-      "url": "https://github.com/AxiomMath/BCHM",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-22T14:49:36Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24423727361",
-          "actor": "alreadydone",
-          "repo": "AxiomMath/BCHM",
-          "type": "star",
-          "at": "2026-12-22T14:49:36Z"
-        }
-      ]
-    },
-    {
-      "repo": "b-mehta/OpenAIproofs",
-      "url": "https://github.com/b-mehta/OpenAIproofs",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-22T11:03:12Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24394403601",
-          "actor": "alreadydone",
-          "repo": "b-mehta/OpenAIproofs",
-          "type": "star",
-          "at": "2026-12-22T11:03:12Z"
-        }
-      ]
-    },
-    {
-      "repo": "silverdavi/lonely-runner",
-      "url": "https://github.com/silverdavi/lonely-runner",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-22T11:01:15Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24394165080",
-          "actor": "alreadydone",
-          "repo": "silverdavi/lonely-runner",
-          "type": "star",
-          "at": "2026-12-22T11:01:15Z"
-        }
-      ]
-    },
-    {
-      "repo": "DeanChensj/jiangshan-map",
-      "url": "https://github.com/DeanChensj/jiangshan-map",
-      "score": 1,
-      "actors": [
-        "DeanChensj"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-22T17:52:28Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "31001018792",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-22T17:52:28Z",
-          "detail": "refs/heads/main"
+          "id": "24596009167",
+          "actor": "hax",
+          "repo": "Zzzode/Weakup",
+          "type": "fork",
+          "at": "2026-12-23T15:21:05Z",
+          "detail": "hax/Weakup"
         }
       ]
     },
@@ -156,32 +68,117 @@
       "types": [
         "push"
       ],
-      "last_activity": "2026-12-22T15:03:22Z",
-      "event_count": 3,
+      "last_activity": "2026-12-23T05:02:43Z",
+      "event_count": 5,
       "evidence": [
         {
-          "id": "30971881882",
+          "id": "31051538955",
           "actor": "dbourdeau",
           "repo": "dbourdeau/cyphersolver",
           "type": "push",
-          "at": "2026-12-22T15:03:22Z",
+          "at": "2026-12-23T05:02:43Z",
+          "detail": "refs/heads/writeup-ljs456"
+        },
+        {
+          "id": "31049199858",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-23T04:44:10Z",
+          "detail": "refs/heads/review-20261222d"
+        },
+        {
+          "id": "31060942568",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-23T03:15:20Z",
           "detail": "refs/heads/main"
         },
         {
-          "id": "30965148156",
+          "id": "31053880698",
           "actor": "dbourdeau",
           "repo": "dbourdeau/cyphersolver",
           "type": "push",
-          "at": "2026-12-22T14:38:36Z",
+          "at": "2026-12-23T02:22:43Z",
           "detail": "refs/heads/main"
         },
         {
-          "id": "30950217655",
+          "id": "31067571408",
           "actor": "dbourdeau",
           "repo": "dbourdeau/cyphersolver",
           "type": "push",
-          "at": "2026-12-22T06:37:34Z",
+          "at": "2026-12-22T18:44:23Z",
           "detail": "refs/heads/main"
+        }
+      ]
+    },
+    {
+      "repo": "ruanyf/articles",
+      "url": "https://github.com/ruanyf/articles",
+      "score": 1,
+      "actors": [
+        "ruanyf"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2026-12-23T02:04:49Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "31028438422",
+          "actor": "ruanyf",
+          "repo": "ruanyf/articles",
+          "type": "push",
+          "at": "2026-12-23T02:04:49Z",
+          "detail": "refs/heads/master"
+        }
+      ]
+    },
+    {
+      "repo": "DeanChensj/jiangshan-map",
+      "url": "https://github.com/DeanChensj/jiangshan-map",
+      "score": 1,
+      "actors": [
+        "DeanChensj"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2026-12-23T01:10:07Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "31064185452",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-23T01:10:07Z",
+          "detail": "refs/heads/main"
+        }
+      ]
+    },
+    {
+      "repo": "yxjsxy/jiangshan-map",
+      "url": "https://github.com/yxjsxy/jiangshan-map",
+      "score": 1,
+      "actors": [
+        "DeanChensj"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2026-12-23T01:05:07Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "31043152065",
+          "actor": "DeanChensj",
+          "repo": "yxjsxy/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-23T01:05:07Z",
+          "detail": "refs/heads/fix/wuguan-chronology-sources"
         }
       ]
     }
