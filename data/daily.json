@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T03:16:42.055690Z",
+  "generated_at": "2026-12-24T17:47:30.787903Z",
   "user": "wanglu2016",
   "following_count": 11,
   "successful_count": 11,
@@ -9,13 +9,13 @@
     "DeanChensj"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-23T03:16:42.055690Z",
+  "window_start": "2026-12-23T17:47:30.787903Z",
   "days": 1,
-  "candidate_count": 6,
+  "candidate_count": 8,
   "candidates": [
     {
-      "repo": "waltonfuture/Riemann-8K",
-      "url": "https://github.com/waltonfuture/Riemann-8K",
+      "repo": "AxiomMath/AbcDConjecture",
+      "url": "https://github.com/AxiomMath/AbcDConjecture",
       "score": 4,
       "actors": [
         "alreadydone"
@@ -23,38 +23,161 @@
       "types": [
         "star"
       ],
-      "last_activity": "2026-12-23T13:48:12Z",
+      "last_activity": "2026-12-24T13:34:14Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "24583579406",
+          "id": "24738124570",
           "actor": "alreadydone",
-          "repo": "waltonfuture/Riemann-8K",
+          "repo": "AxiomMath/AbcDConjecture",
           "type": "star",
-          "at": "2026-12-23T13:48:12Z"
+          "at": "2026-12-24T13:34:14Z"
         }
       ]
     },
     {
-      "repo": "Zzzode/Weakup",
-      "url": "https://github.com/Zzzode/Weakup",
+      "repo": "1337isnot1337/bsd-further",
+      "url": "https://github.com/1337isnot1337/bsd-further",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-24T13:21:31Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24736771602",
+          "actor": "alreadydone",
+          "repo": "1337isnot1337/bsd-further",
+          "type": "star",
+          "at": "2026-12-24T13:21:31Z"
+        }
+      ]
+    },
+    {
+      "repo": "formal-math-library/quantum-topology",
+      "url": "https://github.com/formal-math-library/quantum-topology",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-24T04:26:03Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24682846432",
+          "actor": "alreadydone",
+          "repo": "formal-math-library/quantum-topology",
+          "type": "star",
+          "at": "2026-12-24T04:26:03Z"
+        }
+      ]
+    },
+    {
+      "repo": "JCodesMore/ai-website-cloner-template",
+      "url": "https://github.com/JCodesMore/ai-website-cloner-template",
       "score": 3,
       "actors": [
-        "hax"
+        "thejesh23"
       ],
       "types": [
         "fork"
       ],
-      "last_activity": "2026-12-23T15:21:05Z",
+      "last_activity": "2026-12-24T16:57:52Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "24596009167",
-          "actor": "hax",
-          "repo": "Zzzode/Weakup",
+          "id": "24759794133",
+          "actor": "thejesh23",
+          "repo": "JCodesMore/ai-website-cloner-template",
           "type": "fork",
-          "at": "2026-12-23T15:21:05Z",
-          "detail": "hax/Weakup"
+          "at": "2026-12-24T16:57:52Z",
+          "detail": "thejesh23/ai-website-cloner-template"
+        }
+      ]
+    },
+    {
+      "repo": "dbourdeau/cyphersolver",
+      "url": "https://github.com/dbourdeau/cyphersolver",
+      "score": 1,
+      "actors": [
+        "dbourdeau"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2026-12-24T16:15:19Z",
+      "event_count": 8,
+      "evidence": [
+        {
+          "id": "31173058542",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-24T16:15:19Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "31171216926",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-24T16:03:47Z",
+          "detail": "refs/heads/claude/happy-hawking-1785zy"
+        },
+        {
+          "id": "31164124745",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-24T05:31:11Z",
+          "detail": "refs/heads/arabe2357-arabe1224"
+        },
+        {
+          "id": "31135049490",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-24T01:59:16Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "31132111281",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-24T01:38:57Z",
+          "detail": "refs/heads/review-20261223g"
+        },
+        {
+          "id": "31133147408",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-23T23:42:11Z",
+          "detail": "refs/heads/arabe2357-arabe1224"
+        },
+        {
+          "id": "31082499949",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-23T18:42:36Z",
+          "detail": "refs/heads/writeup-ljs456"
+        },
+        {
+          "id": "31079150868",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-23T18:24:52Z",
+          "detail": "refs/heads/main"
         }
       ]
     },
@@ -132,85 +255,6 @@
           "type": "push",
           "at": "2026-12-23T19:14:19Z",
           "detail": "refs/heads/fix/nanyue-titulature"
-        }
-      ]
-    },
-    {
-      "repo": "dbourdeau/cyphersolver",
-      "url": "https://github.com/dbourdeau/cyphersolver",
-      "score": 1,
-      "actors": [
-        "dbourdeau"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-23T18:42:36Z",
-      "event_count": 11,
-      "evidence": [
-        {
-          "id": "31082499949",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-23T18:42:36Z",
-          "detail": "refs/heads/writeup-ljs456"
-        },
-        {
-          "id": "31079150868",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-23T18:24:52Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "31088639479",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-23T09:14:57Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "31077470219",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-23T08:10:54Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "31099536346",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-23T08:03:18Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "31107886247",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-23T06:55:06Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "31093323549",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-23T05:03:39Z",
-          "detail": "refs/heads/writeup-ljs456"
-        },
-        {
-          "id": "31051538955",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-23T05:02:43Z",
-          "detail": "refs/heads/writeup-ljs456"
         }
       ]
     }
