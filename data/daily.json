@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T17:55:34.003252Z",
+  "generated_at": "2026-12-24T03:16:42.055690Z",
   "user": "wanglu2016",
   "following_count": 11,
   "successful_count": 11,
@@ -9,7 +9,7 @@
     "DeanChensj"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-22T17:55:34.003252Z",
+  "window_start": "2026-12-23T03:16:42.055690Z",
   "days": 1,
   "candidate_count": 6,
   "candidates": [
@@ -59,80 +59,33 @@
       ]
     },
     {
-      "repo": "dbourdeau/cyphersolver",
-      "url": "https://github.com/dbourdeau/cyphersolver",
+      "repo": "hax/tsc-compa",
+      "url": "https://github.com/hax/tsc-compa",
       "score": 1,
       "actors": [
-        "dbourdeau"
+        "hax"
       ],
       "types": [
         "push"
       ],
-      "last_activity": "2026-12-23T05:02:43Z",
-      "event_count": 5,
+      "last_activity": "2026-12-23T23:21:29Z",
+      "event_count": 2,
       "evidence": [
         {
-          "id": "31051538955",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
+          "id": "31112696986",
+          "actor": "hax",
+          "repo": "hax/tsc-compa",
           "type": "push",
-          "at": "2026-12-23T05:02:43Z",
-          "detail": "refs/heads/writeup-ljs456"
+          "at": "2026-12-23T23:21:29Z",
+          "detail": "refs/heads/feat/ts712-cli-build-batch4"
         },
         {
-          "id": "31049199858",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
+          "id": "31098276875",
+          "actor": "hax",
+          "repo": "hax/tsc-compa",
           "type": "push",
-          "at": "2026-12-23T04:44:10Z",
-          "detail": "refs/heads/review-20261222d"
-        },
-        {
-          "id": "31060942568",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-23T03:15:20Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "31053880698",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-23T02:22:43Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "31067571408",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-22T18:44:23Z",
-          "detail": "refs/heads/main"
-        }
-      ]
-    },
-    {
-      "repo": "ruanyf/articles",
-      "url": "https://github.com/ruanyf/articles",
-      "score": 1,
-      "actors": [
-        "ruanyf"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-23T02:04:49Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "31028438422",
-          "actor": "ruanyf",
-          "repo": "ruanyf/articles",
-          "type": "push",
-          "at": "2026-12-23T02:04:49Z",
-          "detail": "refs/heads/master"
+          "at": "2026-12-23T20:10:36Z",
+          "detail": "refs/heads/feat/ts712-cli-build-batch2"
         }
       ]
     },
@@ -146,15 +99,15 @@
       "types": [
         "push"
       ],
-      "last_activity": "2026-12-23T01:10:07Z",
+      "last_activity": "2026-12-23T19:19:58Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "31064185452",
+          "id": "31089413890",
           "actor": "DeanChensj",
           "repo": "DeanChensj/jiangshan-map",
           "type": "push",
-          "at": "2026-12-23T01:10:07Z",
+          "at": "2026-12-23T19:19:58Z",
           "detail": "refs/heads/main"
         }
       ]
@@ -169,16 +122,95 @@
       "types": [
         "push"
       ],
-      "last_activity": "2026-12-23T01:05:07Z",
+      "last_activity": "2026-12-23T19:14:19Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "31043152065",
+          "id": "31088320661",
           "actor": "DeanChensj",
           "repo": "yxjsxy/jiangshan-map",
           "type": "push",
-          "at": "2026-12-23T01:05:07Z",
-          "detail": "refs/heads/fix/wuguan-chronology-sources"
+          "at": "2026-12-23T19:14:19Z",
+          "detail": "refs/heads/fix/nanyue-titulature"
+        }
+      ]
+    },
+    {
+      "repo": "dbourdeau/cyphersolver",
+      "url": "https://github.com/dbourdeau/cyphersolver",
+      "score": 1,
+      "actors": [
+        "dbourdeau"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2026-12-23T18:42:36Z",
+      "event_count": 11,
+      "evidence": [
+        {
+          "id": "31082499949",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-23T18:42:36Z",
+          "detail": "refs/heads/writeup-ljs456"
+        },
+        {
+          "id": "31079150868",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-23T18:24:52Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "31088639479",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-23T09:14:57Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "31077470219",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-23T08:10:54Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "31099536346",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-23T08:03:18Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "31107886247",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-23T06:55:06Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "31093323549",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-23T05:03:39Z",
+          "detail": "refs/heads/writeup-ljs456"
+        },
+        {
+          "id": "31051538955",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-23T05:02:43Z",
+          "detail": "refs/heads/writeup-ljs456"
         }
       ]
     }

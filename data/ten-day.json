@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T17:55:34.003252Z",
+  "generated_at": "2026-12-24T03:16:42.055690Z",
   "user": "wanglu2016",
   "following_count": 11,
   "successful_count": 11,
@@ -9,9 +9,9 @@
     "DeanChensj"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-13T17:55:34.003252Z",
+  "window_start": "2026-12-14T03:16:42.055690Z",
   "days": 10,
-  "candidate_count": 116,
+  "candidate_count": 115,
   "candidates": [
     {
       "repo": "DeanChensj/review-hub",
@@ -105,7 +105,7 @@
         "release"
       ],
       "last_activity": "2026-12-19T05:53:24Z",
-      "event_count": 8,
+      "event_count": 5,
       "evidence": [
         {
           "id": "24053792435",
@@ -145,30 +145,6 @@
           "repo": "thejesh23/sigdrift",
           "type": "push",
           "at": "2026-12-19T03:43:55Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "23334174443",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
-          "type": "release",
-          "at": "2026-12-14T01:20:35Z",
-          "detail": "v1.0.4"
-        },
-        {
-          "id": "30092967210",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
-          "type": "push",
-          "at": "2026-12-14T01:18:58Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30128010640",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
-          "type": "push",
-          "at": "2026-12-13T18:58:10Z",
           "detail": "refs/heads/main"
         }
       ]
