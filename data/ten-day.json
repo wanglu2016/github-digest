@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T17:47:30.787903Z",
+  "generated_at": "2026-12-25T03:09:27.841690Z",
   "user": "wanglu2016",
   "following_count": 11,
   "successful_count": 11,
@@ -9,9 +9,9 @@
     "DeanChensj"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-14T17:47:30.787903Z",
+  "window_start": "2026-12-15T03:09:27.841690Z",
   "days": 10,
-  "candidate_count": 113,
+  "candidate_count": 116,
   "candidates": [
     {
       "repo": "DeanChensj/review-hub",
