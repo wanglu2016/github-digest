@@ -1,5 +1,196 @@
 [
   {
+    "id": "24868977939",
+    "actor": "ruanyf",
+    "repo": "akopachov/telegram2rss",
+    "type": "fork",
+    "at": "2026-12-25T15:36:24Z",
+    "detail": "ruanyf/telegram2rss"
+  },
+  {
+    "id": "31277438400",
+    "actor": "hax",
+    "repo": "hax/Weakup",
+    "type": "push",
+    "at": "2026-12-25T15:22:52Z",
+    "detail": "refs/heads/feature/closed-lid-sleep"
+  },
+  {
+    "id": "31276191628",
+    "actor": "thejesh23",
+    "repo": "thejesh23/open-code-review",
+    "type": "push",
+    "at": "2026-12-25T11:26:45Z",
+    "detail": "refs/heads/fix/cursor-plugin-skills-path"
+  },
+  {
+    "id": "31264368456",
+    "actor": "thejesh23",
+    "repo": "thejesh23/FastGPT",
+    "type": "push",
+    "at": "2026-12-25T11:19:43Z",
+    "detail": "refs/heads/fix/marketplace-download-count-race"
+  },
+  {
+    "id": "31274972282",
+    "actor": "thejesh23",
+    "repo": "thejesh23/deer-flow",
+    "type": "push",
+    "at": "2026-12-25T11:15:55Z",
+    "detail": "refs/heads/fix/claude-to-deerflow-pat"
+  },
+  {
+    "id": "31257777441",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-25T09:02:42Z",
+    "detail": "refs/heads/writeup-hacienda1928"
+  },
+  {
+    "id": "24831589872",
+    "actor": "alreadydone",
+    "repo": "leanprover/doppio",
+    "type": "star",
+    "at": "2026-12-25T07:24:29Z"
+  },
+  {
+    "id": "31243064355",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-25T07:23:24Z",
+    "detail": "refs/heads/writeup-eck1532mar"
+  },
+  {
+    "id": "31236323806",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-25T06:37:14Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "24824330139",
+    "actor": "thejesh23",
+    "repo": "xbtlin/ai-berkshire",
+    "type": "fork",
+    "at": "2026-12-25T05:53:13Z",
+    "detail": "thejesh23/ai-berkshire"
+  },
+  {
+    "id": "24823260462",
+    "actor": "thejesh23",
+    "repo": "thejesh23/sigdrift",
+    "type": "release",
+    "at": "2026-12-25T05:38:59Z",
+    "detail": "v1.0.6"
+  },
+  {
+    "id": "31256310955",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-25T05:31:11Z",
+    "detail": "refs/heads/musayyar1200"
+  },
+  {
+    "id": "31252126053",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-25T05:30:14Z",
+    "detail": "refs/heads/writeup-roncho1546"
+  },
+  {
+    "id": "31226455502",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-25T05:26:42Z",
+    "detail": "refs/heads/ljs455-attempt"
+  },
+  {
+    "id": "31254964715",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-25T05:20:38Z",
+    "detail": "refs/heads/writeup-orange1572"
+  },
+  {
+    "id": "31247990712",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-25T04:57:52Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "31251752146",
+    "actor": "thejesh23",
+    "repo": "thejesh23/claw-code",
+    "type": "push",
+    "at": "2026-12-25T04:55:52Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "31248566346",
+    "actor": "thejesh23",
+    "repo": "thejesh23/craft-anything",
+    "type": "push",
+    "at": "2026-12-25T03:59:56Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "31267814707",
+    "actor": "thejesh23",
+    "repo": "thejesh23/pnpm",
+    "type": "push",
+    "at": "2026-12-25T03:33:04Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "31256682630",
+    "actor": "thejesh23",
+    "repo": "thejesh23/kiri",
+    "type": "push",
+    "at": "2026-12-25T02:09:49Z",
+    "detail": "refs/heads/fix/unnamed-create-name-fallback"
+  },
+  {
+    "id": "31253764918",
+    "actor": "thejesh23",
+    "repo": "thejesh23/sigdrift",
+    "type": "push",
+    "at": "2026-12-25T01:46:21Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "31244583009",
+    "actor": "thejesh23",
+    "repo": "thejesh23/sigdrift",
+    "type": "push",
+    "at": "2026-12-25T00:35:08Z",
+    "detail": "refs/heads/translations-ci"
+  },
+  {
+    "id": "31223728748",
+    "actor": "thejesh23",
+    "repo": "thejesh23/sigdrift",
+    "type": "push",
+    "at": "2026-12-25T00:33:32Z",
+    "detail": "refs/heads/translations-ci"
+  },
+  {
+    "id": "31218171046",
+    "actor": "thejesh23",
+    "repo": "thejesh23/taste-skill",
+    "type": "push",
+    "at": "2026-12-25T00:32:30Z",
+    "detail": "refs/heads/main"
+  },
+  {
     "id": "24796823278",
     "actor": "thejesh23",
     "repo": "jackwener/OpenCLI",
@@ -8,12 +199,28 @@
     "detail": "thejesh23/OpenCLI"
   },
   {
+    "id": "31235809478",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-24T23:29:10Z",
+    "detail": "refs/heads/musayyar1200"
+  },
+  {
     "id": "24794577884",
     "actor": "thejesh23",
     "repo": "huggingface/sentence-transformers",
     "type": "fork",
     "at": "2026-12-24T23:27:10Z",
     "detail": "thejesh23/sentence-transformers"
+  },
+  {
+    "id": "31256966014",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-24T23:10:41Z",
+    "detail": "refs/heads/main"
   },
   {
     "id": "31200030507",
@@ -54,6 +261,14 @@
     "type": "push",
     "at": "2026-12-24T21:30:41Z",
     "detail": "refs/heads/fix/duration-script-ranges"
+  },
+  {
+    "id": "31242566165",
+    "actor": "thejesh23",
+    "repo": "thejesh23/VoiceStudio",
+    "type": "push",
+    "at": "2026-12-24T21:30:01Z",
+    "detail": "refs/heads/main"
   },
   {
     "id": "31189326577",
@@ -108,6 +323,14 @@
     "repo": "1337isnot1337/bsd-further",
     "type": "star",
     "at": "2026-12-24T13:21:31Z"
+  },
+  {
+    "id": "31255003458",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-24T12:32:55Z",
+    "detail": "refs/heads/main"
   },
   {
     "id": "31197613725",
@@ -173,12 +396,28 @@
     "detail": "refs/heads/main"
   },
   {
+    "id": "31244035568",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-24T01:55:19Z",
+    "detail": "refs/heads/arabe2357-arabe1224"
+  },
+  {
     "id": "31132111281",
     "actor": "dbourdeau",
     "repo": "dbourdeau/cyphersolver",
     "type": "push",
     "at": "2026-12-24T01:38:57Z",
     "detail": "refs/heads/review-20261223g"
+  },
+  {
+    "id": "31235411697",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-24T00:45:33Z",
+    "detail": "refs/heads/main"
   },
   {
     "id": "31133147408",
@@ -197,12 +436,36 @@
     "detail": "refs/heads/feat/ts712-cli-build-batch4"
   },
   {
+    "id": "31231307082",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-23T23:06:19Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "31223800918",
+    "actor": "DeanChensj",
+    "repo": "DeanChensj/jiangshan-map",
+    "type": "push",
+    "at": "2026-12-23T22:18:09Z",
+    "detail": "refs/heads/main"
+  },
+  {
     "id": "31212378582",
     "actor": "dbourdeau",
     "repo": "dbourdeau/cyphersolver",
     "type": "push",
     "at": "2026-12-23T21:04:12Z",
     "detail": "refs/heads/arabe2357-arabe1224"
+  },
+  {
+    "id": "31229552850",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-23T20:32:53Z",
+    "detail": "refs/heads/main"
   },
   {
     "id": "31098276875",

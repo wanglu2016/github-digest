@@ -1,18 +1,97 @@
 {
-  "generated_at": "2026-12-25T03:09:27.841690Z",
+  "generated_at": "2026-12-25T17:49:06.235400Z",
   "user": "wanglu2016",
   "following_count": 11,
   "successful_count": 11,
   "errors": [],
   "possibly_truncated_users": [
-    "dbourdeau",
     "DeanChensj"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-15T03:09:27.841690Z",
+  "window_start": "2026-12-15T17:49:06.235400Z",
   "days": 10,
-  "candidate_count": 116,
+  "candidate_count": 119,
   "candidates": [
+    {
+      "repo": "thejesh23/sigdrift",
+      "url": "https://github.com/thejesh23/sigdrift",
+      "score": 6,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "push",
+        "release"
+      ],
+      "last_activity": "2026-12-25T05:38:59Z",
+      "event_count": 9,
+      "evidence": [
+        {
+          "id": "24823260462",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "release",
+          "at": "2026-12-25T05:38:59Z",
+          "detail": "v1.0.6"
+        },
+        {
+          "id": "31253764918",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-25T01:46:21Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "31244583009",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-25T00:35:08Z",
+          "detail": "refs/heads/translations-ci"
+        },
+        {
+          "id": "31223728748",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-25T00:33:32Z",
+          "detail": "refs/heads/translations-ci"
+        },
+        {
+          "id": "24053792435",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "release",
+          "at": "2026-12-19T05:53:24Z",
+          "detail": "v1.0.5"
+        },
+        {
+          "id": "30789037844",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-19T05:52:03Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "30796464527",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-19T05:50:33Z",
+          "detail": "refs/heads/release-1.0.5"
+        },
+        {
+          "id": "30735550296",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-19T03:50:12Z",
+          "detail": "refs/heads/main"
+        }
+      ]
+    },
     {
       "repo": "DeanChensj/review-hub",
       "url": "https://github.com/DeanChensj/review-hub",
@@ -94,62 +173,6 @@
       ]
     },
     {
-      "repo": "thejesh23/sigdrift",
-      "url": "https://github.com/thejesh23/sigdrift",
-      "score": 6,
-      "actors": [
-        "thejesh23"
-      ],
-      "types": [
-        "push",
-        "release"
-      ],
-      "last_activity": "2026-12-19T05:53:24Z",
-      "event_count": 5,
-      "evidence": [
-        {
-          "id": "24053792435",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
-          "type": "release",
-          "at": "2026-12-19T05:53:24Z",
-          "detail": "v1.0.5"
-        },
-        {
-          "id": "30789037844",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
-          "type": "push",
-          "at": "2026-12-19T05:52:03Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30796464527",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
-          "type": "push",
-          "at": "2026-12-19T05:50:33Z",
-          "detail": "refs/heads/release-1.0.5"
-        },
-        {
-          "id": "30735550296",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
-          "type": "push",
-          "at": "2026-12-19T03:50:12Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30728651906",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
-          "type": "push",
-          "at": "2026-12-19T03:43:55Z",
-          "detail": "refs/heads/main"
-        }
-      ]
-    },
-    {
       "repo": "alonamit1729/fusible-numbers",
       "url": "https://github.com/alonamit1729/fusible-numbers",
       "score": 5,
@@ -177,6 +200,28 @@
           "repo": "alonamit1729/fusible-numbers",
           "type": "star",
           "at": "2026-12-19T09:00:29Z"
+        }
+      ]
+    },
+    {
+      "repo": "leanprover/doppio",
+      "url": "https://github.com/leanprover/doppio",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-25T07:24:29Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "24831589872",
+          "actor": "alreadydone",
+          "repo": "leanprover/doppio",
+          "type": "star",
+          "at": "2026-12-25T07:24:29Z"
         }
       ]
     },
@@ -639,28 +684,6 @@
           "repo": "KokunoYumeto/mathematics-workbenches",
           "type": "star",
           "at": "2026-12-19T16:05:59Z"
-        }
-      ]
-    },
-    {
-      "repo": "TrishenGunaratnam/Integrable-qfts",
-      "url": "https://github.com/TrishenGunaratnam/Integrable-qfts",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T14:54:09Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24081436397",
-          "actor": "alreadydone",
-          "repo": "TrishenGunaratnam/Integrable-qfts",
-          "type": "star",
-          "at": "2026-12-19T14:54:09Z"
         }
       ]
     }
