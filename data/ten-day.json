@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T03:03:03.853529Z",
+  "generated_at": "2026-12-26T16:52:42.759232Z",
   "user": "wanglu2016",
   "following_count": 11,
   "successful_count": 11,
@@ -10,9 +10,9 @@
     "thejesh23"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-16T03:03:03.853529Z",
+  "window_start": "2026-12-16T16:52:42.759232Z",
   "days": 10,
-  "candidate_count": 127,
+  "candidate_count": 129,
   "candidates": [
     {
       "repo": "thejesh23/sigdrift",
@@ -26,7 +26,7 @@
         "release"
       ],
       "last_activity": "2026-12-25T05:38:59Z",
-      "event_count": 9,
+      "event_count": 11,
       "evidence": [
         {
           "id": "24823260462",
@@ -35,6 +35,14 @@
           "type": "release",
           "at": "2026-12-25T05:38:59Z",
           "detail": "v1.0.6"
+        },
+        {
+          "id": "31372633543",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-25T05:38:48Z",
+          "detail": "refs/heads/main"
         },
         {
           "id": "31253764918",
@@ -51,6 +59,14 @@
           "type": "push",
           "at": "2026-12-25T00:35:08Z",
           "detail": "refs/heads/translations-ci"
+        },
+        {
+          "id": "31332028122",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-25T00:35:04Z",
+          "detail": "refs/heads/resolve-and-messages"
         },
         {
           "id": "31223728748",
@@ -74,22 +90,6 @@
           "repo": "thejesh23/sigdrift",
           "type": "push",
           "at": "2026-12-19T05:52:03Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30796464527",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
-          "type": "push",
-          "at": "2026-12-19T05:50:33Z",
-          "detail": "refs/heads/release-1.0.5"
-        },
-        {
-          "id": "30735550296",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
-          "type": "push",
-          "at": "2026-12-19T03:50:12Z",
           "detail": "refs/heads/main"
         }
       ]
