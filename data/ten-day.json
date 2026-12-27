@@ -1,18 +1,19 @@
 {
-  "generated_at": "2026-12-26T16:52:42.759232Z",
+  "generated_at": "2026-12-27T02:35:50.178256Z",
   "user": "wanglu2016",
-  "following_count": 11,
-  "successful_count": 11,
+  "following_count": 12,
+  "successful_count": 12,
   "errors": [],
   "possibly_truncated_users": [
     "dbourdeau",
+    "Trinkle23897",
     "DeanChensj",
     "thejesh23"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-16T16:52:42.759232Z",
+  "window_start": "2026-12-17T02:35:50.178256Z",
   "days": 10,
-  "candidate_count": 129,
+  "candidate_count": 131,
   "candidates": [
     {
       "repo": "thejesh23/sigdrift",
