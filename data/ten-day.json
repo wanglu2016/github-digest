@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T02:35:50.178256Z",
+  "generated_at": "2026-12-27T17:24:53.379990Z",
   "user": "wanglu2016",
   "following_count": 12,
   "successful_count": 12,
@@ -11,9 +11,9 @@
     "thejesh23"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-17T02:35:50.178256Z",
+  "window_start": "2026-12-17T17:24:53.379990Z",
   "days": 10,
-  "candidate_count": 131,
+  "candidate_count": 129,
   "candidates": [
     {
       "repo": "thejesh23/sigdrift",
@@ -26,9 +26,17 @@
         "push",
         "release"
       ],
-      "last_activity": "2026-12-25T05:38:59Z",
-      "event_count": 11,
+      "last_activity": "2026-12-26T02:42:27Z",
+      "event_count": 12,
       "evidence": [
+        {
+          "id": "31439173876",
+          "actor": "thejesh23",
+          "repo": "thejesh23/sigdrift",
+          "type": "push",
+          "at": "2026-12-26T02:42:27Z",
+          "detail": "refs/heads/main"
+        },
         {
           "id": "24823260462",
           "actor": "thejesh23",
@@ -84,14 +92,6 @@
           "type": "release",
           "at": "2026-12-19T05:53:24Z",
           "detail": "v1.0.5"
-        },
-        {
-          "id": "30789037844",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
-          "type": "push",
-          "at": "2026-12-19T05:52:03Z",
-          "detail": "refs/heads/main"
         }
       ]
     },
@@ -172,6 +172,29 @@
           "type": "push",
           "at": "2026-12-20T23:12:25Z",
           "detail": "refs/heads/main"
+        }
+      ]
+    },
+    {
+      "repo": "thejesh23/freefall",
+      "url": "https://github.com/thejesh23/freefall",
+      "score": 5,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "release"
+      ],
+      "last_activity": "2026-12-27T13:27:58Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25053295720",
+          "actor": "thejesh23",
+          "repo": "thejesh23/freefall",
+          "type": "release",
+          "at": "2026-12-27T13:27:58Z",
+          "detail": "demo-request-as-written"
         }
       ]
     },
@@ -665,28 +688,6 @@
           "repo": "anig1scur/tocify",
           "type": "star",
           "at": "2026-12-19T17:22:39Z"
-        }
-      ]
-    },
-    {
-      "repo": "KokunoYumeto/mathematics-workbenches",
-      "url": "https://github.com/KokunoYumeto/mathematics-workbenches",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T16:05:59Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24085659506",
-          "actor": "alreadydone",
-          "repo": "KokunoYumeto/mathematics-workbenches",
-          "type": "star",
-          "at": "2026-12-19T16:05:59Z"
         }
       ]
     }

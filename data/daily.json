@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T02:35:50.178256Z",
+  "generated_at": "2026-12-27T17:24:53.379990Z",
   "user": "wanglu2016",
   "following_count": 12,
   "successful_count": 12,
@@ -11,10 +11,133 @@
     "thejesh23"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-26T02:35:50.178256Z",
+  "window_start": "2026-12-26T17:24:53.379990Z",
   "days": 1,
-  "candidate_count": 7,
+  "candidate_count": 6,
   "candidates": [
+    {
+      "repo": "thejesh23/freefall",
+      "url": "https://github.com/thejesh23/freefall",
+      "score": 5,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "release"
+      ],
+      "last_activity": "2026-12-27T13:27:58Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25053295720",
+          "actor": "thejesh23",
+          "repo": "thejesh23/freefall",
+          "type": "release",
+          "at": "2026-12-27T13:27:58Z",
+          "detail": "demo-request-as-written"
+        }
+      ]
+    },
+    {
+      "repo": "microsoft/markitdown",
+      "url": "https://github.com/microsoft/markitdown",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-27T12:53:52Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25050853867",
+          "actor": "thejesh23",
+          "repo": "microsoft/markitdown",
+          "type": "fork",
+          "at": "2026-12-27T12:53:52Z",
+          "detail": "thejesh23/markitdown"
+        }
+      ]
+    },
+    {
+      "repo": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-27T12:41:13Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25049963607",
+          "actor": "thejesh23",
+          "repo": "walidboulanouar/freefall",
+          "type": "fork",
+          "at": "2026-12-27T12:41:13Z",
+          "detail": "thejesh23/freefall"
+        }
+      ]
+    },
+    {
+      "repo": "sail-sg/envpool",
+      "url": "https://github.com/sail-sg/envpool",
+      "score": 1,
+      "actors": [
+        "Trinkle23897"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2026-12-27T10:02:39Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "31465853012",
+          "actor": "Trinkle23897",
+          "repo": "sail-sg/envpool",
+          "type": "push",
+          "at": "2026-12-27T10:02:39Z",
+          "detail": "refs/heads/jiayi/vizdoom-heuristics"
+        }
+      ]
+    },
+    {
+      "repo": "DeanChensj/jiangshan-map",
+      "url": "https://github.com/DeanChensj/jiangshan-map",
+      "score": 1,
+      "actors": [
+        "DeanChensj"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2026-12-27T09:43:32Z",
+      "event_count": 2,
+      "evidence": [
+        {
+          "id": "31463508932",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-27T09:43:32Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "31484973594",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-27T08:34:22Z",
+          "detail": "refs/heads/main"
+        }
+      ]
+    },
     {
       "repo": "dbourdeau/cyphersolver",
       "url": "https://github.com/dbourdeau/cyphersolver",
@@ -25,9 +148,41 @@
       "types": [
         "push"
       ],
-      "last_activity": "2026-12-26T21:19:15Z",
-      "event_count": 25,
+      "last_activity": "2026-12-27T04:35:07Z",
+      "event_count": 9,
       "evidence": [
+        {
+          "id": "31456924180",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-27T04:35:07Z",
+          "detail": "refs/heads/early-medieval-results"
+        },
+        {
+          "id": "31486008895",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-27T02:34:06Z",
+          "detail": "refs/heads/claude/quirky-archimedes-epvbsk"
+        },
+        {
+          "id": "31474154586",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-27T00:48:03Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "31456828755",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-26T22:15:26Z",
+          "detail": "refs/heads/main"
+        },
         {
           "id": "31406598352",
           "actor": "dbourdeau",
@@ -45,270 +200,20 @@
           "detail": "refs/heads/main"
         },
         {
-          "id": "31397155817",
+          "id": "31464521526",
           "actor": "dbourdeau",
           "repo": "dbourdeau/cyphersolver",
           "type": "push",
-          "at": "2026-12-26T14:03:00Z",
-          "detail": "refs/heads/einsiedeln-sweep"
+          "at": "2026-12-26T18:26:07Z",
+          "detail": "refs/heads/main"
         },
         {
-          "id": "31395021294",
+          "id": "31463384069",
           "actor": "dbourdeau",
           "repo": "dbourdeau/cyphersolver",
           "type": "push",
-          "at": "2026-12-26T13:44:53Z",
+          "at": "2026-12-26T18:03:22Z",
           "detail": "refs/heads/main"
-        },
-        {
-          "id": "31401272930",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-26T07:05:36Z",
-          "detail": "refs/heads/musayyar1200"
-        },
-        {
-          "id": "31340038733",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-26T05:17:23Z",
-          "detail": "refs/heads/musayyar1200"
-        },
-        {
-          "id": "31398104568",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-26T05:03:56Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "31369042374",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-26T04:59:41Z",
-          "detail": "refs/heads/writeup-hacienda1930"
-        }
-      ]
-    },
-    {
-      "repo": "Trinkle23897/beating-neural-nets",
-      "url": "https://github.com/Trinkle23897/beating-neural-nets",
-      "score": 1,
-      "actors": [
-        "Trinkle23897"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-26T08:29:27Z",
-      "event_count": 3,
-      "evidence": [
-        {
-          "id": "31419569691",
-          "actor": "Trinkle23897",
-          "repo": "Trinkle23897/beating-neural-nets",
-          "type": "push",
-          "at": "2026-12-26T08:29:27Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "31419288260",
-          "actor": "Trinkle23897",
-          "repo": "Trinkle23897/beating-neural-nets",
-          "type": "push",
-          "at": "2026-12-26T08:26:49Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "31359098681",
-          "actor": "Trinkle23897",
-          "repo": "Trinkle23897/beating-neural-nets",
-          "type": "push",
-          "at": "2026-12-26T08:24:23Z",
-          "detail": "refs/heads/main"
-        }
-      ]
-    },
-    {
-      "repo": "Trinkle23897/learning-beyond-gradients",
-      "url": "https://github.com/Trinkle23897/learning-beyond-gradients",
-      "score": 1,
-      "actors": [
-        "Trinkle23897"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-26T08:29:25Z",
-      "event_count": 4,
-      "evidence": [
-        {
-          "id": "31409696658",
-          "actor": "Trinkle23897",
-          "repo": "Trinkle23897/learning-beyond-gradients",
-          "type": "push",
-          "at": "2026-12-26T08:29:25Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "31359041349",
-          "actor": "Trinkle23897",
-          "repo": "Trinkle23897/learning-beyond-gradients",
-          "type": "push",
-          "at": "2026-12-26T08:23:55Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "31358186168",
-          "actor": "Trinkle23897",
-          "repo": "Trinkle23897/learning-beyond-gradients",
-          "type": "push",
-          "at": "2026-12-26T08:17:16Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "31330418103",
-          "actor": "Trinkle23897",
-          "repo": "Trinkle23897/learning-beyond-gradients",
-          "type": "push",
-          "at": "2026-12-26T03:43:48Z",
-          "detail": "refs/heads/main"
-        }
-      ]
-    },
-    {
-      "repo": "thejesh23/pnpm",
-      "url": "https://github.com/thejesh23/pnpm",
-      "score": 1,
-      "actors": [
-        "thejesh23"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-26T08:10:10Z",
-      "event_count": 2,
-      "evidence": [
-        {
-          "id": "31417377722",
-          "actor": "thejesh23",
-          "repo": "thejesh23/pnpm",
-          "type": "push",
-          "at": "2026-12-26T08:10:10Z",
-          "detail": "refs/heads/fix/version-policy-negation"
-        },
-        {
-          "id": "31412262250",
-          "actor": "thejesh23",
-          "repo": "thejesh23/pnpm",
-          "type": "push",
-          "at": "2026-12-26T07:22:28Z",
-          "detail": "refs/heads/fix/version-policy-negation"
-        }
-      ]
-    },
-    {
-      "repo": "sail-sg/envpool",
-      "url": "https://github.com/sail-sg/envpool",
-      "score": 1,
-      "actors": [
-        "Trinkle23897"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-26T07:51:35Z",
-      "event_count": 5,
-      "evidence": [
-        {
-          "id": "31415401929",
-          "actor": "Trinkle23897",
-          "repo": "sail-sg/envpool",
-          "type": "push",
-          "at": "2026-12-26T07:51:35Z",
-          "detail": "refs/heads/jiayi/atari-heuristics"
-        },
-        {
-          "id": "31386812036",
-          "actor": "Trinkle23897",
-          "repo": "sail-sg/envpool",
-          "type": "push",
-          "at": "2026-12-26T07:33:45Z",
-          "detail": "refs/heads/jiayi/atari-heuristics"
-        },
-        {
-          "id": "31396711578",
-          "actor": "Trinkle23897",
-          "repo": "sail-sg/envpool",
-          "type": "push",
-          "at": "2026-12-26T06:24:14Z",
-          "detail": "refs/heads/jiayi/atari-heuristics"
-        },
-        {
-          "id": "31367466337",
-          "actor": "Trinkle23897",
-          "repo": "sail-sg/envpool",
-          "type": "push",
-          "at": "2026-12-26T04:45:01Z",
-          "detail": "refs/heads/jiayi/atari-heuristics"
-        },
-        {
-          "id": "31329888823",
-          "actor": "Trinkle23897",
-          "repo": "sail-sg/envpool",
-          "type": "push",
-          "at": "2026-12-26T03:40:03Z",
-          "detail": "refs/heads/jiayi/atari-heuristics"
-        }
-      ]
-    },
-    {
-      "repo": "thejesh23/git-log-ai",
-      "url": "https://github.com/thejesh23/git-log-ai",
-      "score": 1,
-      "actors": [
-        "thejesh23"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-26T07:17:00Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "31351908807",
-          "actor": "thejesh23",
-          "repo": "thejesh23/git-log-ai",
-          "type": "push",
-          "at": "2026-12-26T07:17:00Z",
-          "detail": "refs/heads/main"
-        }
-      ]
-    },
-    {
-      "repo": "thejesh23/black",
-      "url": "https://github.com/thejesh23/black",
-      "score": 1,
-      "actors": [
-        "thejesh23"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-26T05:35:29Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "31401249292",
-          "actor": "thejesh23",
-          "repo": "thejesh23/black",
-          "type": "push",
-          "at": "2026-12-26T05:35:29Z",
-          "detail": "refs/heads/gitignore-intermediate-dirs"
         }
       ]
     }
