@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T02:52:03.070813Z",
+  "generated_at": "2026-12-28T21:32:45.672245Z",
   "user": "wanglu2016",
   "following_count": 12,
   "successful_count": 12,
@@ -11,30 +11,304 @@
     "thejesh23"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-27T02:52:03.070813Z",
+  "window_start": "2026-12-27T21:32:45.672245Z",
   "days": 1,
-  "candidate_count": 13,
+  "candidate_count": 18,
   "candidates": [
     {
-      "repo": "thejesh23/freefall",
-      "url": "https://github.com/thejesh23/freefall",
-      "score": 5,
+      "repo": "lana-agents/iut",
+      "url": "https://github.com/lana-agents/iut",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-28T17:56:13Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25200100278",
+          "actor": "alreadydone",
+          "repo": "lana-agents/iut",
+          "type": "star",
+          "at": "2026-12-28T17:56:13Z"
+        }
+      ]
+    },
+    {
+      "repo": "AnabLab/section-conjecture",
+      "url": "https://github.com/AnabLab/section-conjecture",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-28T14:00:52Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25173535947",
+          "actor": "alreadydone",
+          "repo": "AnabLab/section-conjecture",
+          "type": "star",
+          "at": "2026-12-28T14:00:52Z"
+        }
+      ]
+    },
+    {
+      "repo": "react/react-native-web",
+      "url": "https://github.com/react/react-native-web",
+      "score": 3,
       "actors": [
         "thejesh23"
       ],
       "types": [
-        "release"
+        "fork"
       ],
-      "last_activity": "2026-12-27T13:27:58Z",
+      "last_activity": "2026-12-28T18:31:59Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "25053295720",
+          "id": "25204036902",
           "actor": "thejesh23",
-          "repo": "thejesh23/freefall",
-          "type": "release",
-          "at": "2026-12-27T13:27:58Z",
-          "detail": "demo-request-as-written"
+          "repo": "react/react-native-web",
+          "type": "fork",
+          "at": "2026-12-28T18:31:59Z",
+          "detail": "thejesh23/react-native-web"
+        }
+      ]
+    },
+    {
+      "repo": "docsifyjs/docsify",
+      "url": "https://github.com/docsifyjs/docsify",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-28T18:20:51Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25202816556",
+          "actor": "thejesh23",
+          "repo": "docsifyjs/docsify",
+          "type": "fork",
+          "at": "2026-12-28T18:20:51Z",
+          "detail": "thejesh23/docsify"
+        }
+      ]
+    },
+    {
+      "repo": "iovisor/bcc",
+      "url": "https://github.com/iovisor/bcc",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-28T17:47:16Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25199131276",
+          "actor": "thejesh23",
+          "repo": "iovisor/bcc",
+          "type": "fork",
+          "at": "2026-12-28T17:47:16Z",
+          "detail": "thejesh23/bcc"
+        }
+      ]
+    },
+    {
+      "repo": "dmlc/xgboost",
+      "url": "https://github.com/dmlc/xgboost",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-28T17:43:22Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25198704555",
+          "actor": "thejesh23",
+          "repo": "dmlc/xgboost",
+          "type": "fork",
+          "at": "2026-12-28T17:43:22Z",
+          "detail": "thejesh23/xgboost"
+        }
+      ]
+    },
+    {
+      "repo": "apify/crawlee",
+      "url": "https://github.com/apify/crawlee",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-28T17:10:58Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25195091645",
+          "actor": "thejesh23",
+          "repo": "apify/crawlee",
+          "type": "fork",
+          "at": "2026-12-28T17:10:58Z",
+          "detail": "thejesh23/crawlee"
+        }
+      ]
+    },
+    {
+      "repo": "codex-team/editor.js",
+      "url": "https://github.com/codex-team/editor.js",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-28T16:56:27Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25193447914",
+          "actor": "thejesh23",
+          "repo": "codex-team/editor.js",
+          "type": "fork",
+          "at": "2026-12-28T16:56:27Z",
+          "detail": "thejesh23/editor.js"
+        }
+      ]
+    },
+    {
+      "repo": "statelyai/xstate",
+      "url": "https://github.com/statelyai/xstate",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-28T16:33:35Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25190901198",
+          "actor": "thejesh23",
+          "repo": "statelyai/xstate",
+          "type": "fork",
+          "at": "2026-12-28T16:33:35Z",
+          "detail": "thejesh23/xstate"
+        }
+      ]
+    },
+    {
+      "repo": "chidiwilliams/buzz",
+      "url": "https://github.com/chidiwilliams/buzz",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-28T16:24:18Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25189847190",
+          "actor": "thejesh23",
+          "repo": "chidiwilliams/buzz",
+          "type": "fork",
+          "at": "2026-12-28T16:24:18Z",
+          "detail": "thejesh23/buzz"
+        }
+      ]
+    },
+    {
+      "repo": "kovidgoyal/calibre",
+      "url": "https://github.com/kovidgoyal/calibre",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-28T16:22:10Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25189610398",
+          "actor": "thejesh23",
+          "repo": "kovidgoyal/calibre",
+          "type": "fork",
+          "at": "2026-12-28T16:22:10Z",
+          "detail": "thejesh23/calibre"
+        }
+      ]
+    },
+    {
+      "repo": "formal-math-library/quantum-topology",
+      "url": "https://github.com/formal-math-library/quantum-topology",
+      "score": 3,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-28T14:33:09Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25177194343",
+          "actor": "alreadydone",
+          "repo": "formal-math-library/quantum-topology",
+          "type": "fork",
+          "at": "2026-12-28T14:33:09Z",
+          "detail": "alreadydone/quantum-topology"
+        }
+      ]
+    },
+    {
+      "repo": "WebReflection/flatted",
+      "url": "https://github.com/WebReflection/flatted",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-28T14:29:00Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25176733541",
+          "actor": "thejesh23",
+          "repo": "WebReflection/flatted",
+          "type": "fork",
+          "at": "2026-12-28T14:29:00Z",
+          "detail": "thejesh23/flatted"
         }
       ]
     },
@@ -131,91 +405,6 @@
       ]
     },
     {
-      "repo": "microsoft/markitdown",
-      "url": "https://github.com/microsoft/markitdown",
-      "score": 3,
-      "actors": [
-        "thejesh23"
-      ],
-      "types": [
-        "fork"
-      ],
-      "last_activity": "2026-12-27T12:53:52Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "25050853867",
-          "actor": "thejesh23",
-          "repo": "microsoft/markitdown",
-          "type": "fork",
-          "at": "2026-12-27T12:53:52Z",
-          "detail": "thejesh23/markitdown"
-        }
-      ]
-    },
-    {
-      "repo": "walidboulanouar/freefall",
-      "url": "https://github.com/walidboulanouar/freefall",
-      "score": 3,
-      "actors": [
-        "thejesh23"
-      ],
-      "types": [
-        "fork"
-      ],
-      "last_activity": "2026-12-27T12:41:13Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "25049963607",
-          "actor": "thejesh23",
-          "repo": "walidboulanouar/freefall",
-          "type": "fork",
-          "at": "2026-12-27T12:41:13Z",
-          "detail": "thejesh23/freefall"
-        }
-      ]
-    },
-    {
-      "repo": "sail-sg/envpool",
-      "url": "https://github.com/sail-sg/envpool",
-      "score": 1,
-      "actors": [
-        "Trinkle23897"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-27T18:19:14Z",
-      "event_count": 3,
-      "evidence": [
-        {
-          "id": "31531370469",
-          "actor": "Trinkle23897",
-          "repo": "sail-sg/envpool",
-          "type": "push",
-          "at": "2026-12-27T18:19:14Z",
-          "detail": "refs/heads/jiayi/vizdoom-heuristics"
-        },
-        {
-          "id": "31465853012",
-          "actor": "Trinkle23897",
-          "repo": "sail-sg/envpool",
-          "type": "push",
-          "at": "2026-12-27T10:02:39Z",
-          "detail": "refs/heads/jiayi/vizdoom-heuristics"
-        },
-        {
-          "id": "31530484355",
-          "actor": "Trinkle23897",
-          "repo": "sail-sg/envpool",
-          "type": "push",
-          "at": "2026-12-27T09:53:35Z",
-          "detail": "refs/heads/jiayi/vizdoom-heuristics"
-        }
-      ]
-    },
-    {
       "repo": "dbourdeau/cyphersolver",
       "url": "https://github.com/dbourdeau/cyphersolver",
       "score": 1,
@@ -225,124 +414,72 @@
       "types": [
         "push"
       ],
-      "last_activity": "2026-12-27T17:00:40Z",
-      "event_count": 2,
+      "last_activity": "2026-12-28T14:36:38Z",
+      "event_count": 12,
       "evidence": [
         {
-          "id": "31520689036",
+          "id": "31601083056",
           "actor": "dbourdeau",
           "repo": "dbourdeau/cyphersolver",
           "type": "push",
-          "at": "2026-12-27T17:00:40Z",
+          "at": "2026-12-28T14:36:38Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "31577066954",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-28T12:40:47Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "31606962832",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-28T04:20:17Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "31603939589",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-28T03:56:14Z",
+          "detail": "refs/heads/claude/happy-hawking-1785zy"
+        },
+        {
+          "id": "31581487401",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-28T00:53:48Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "31609763365",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-27T23:23:47Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "31606666111",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-27T23:02:06Z",
+          "detail": "refs/heads/review-20261227r39"
+        },
+        {
+          "id": "31604155863",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-27T22:43:28Z",
           "detail": "refs/heads/writeup-arabe44"
-        },
-        {
-          "id": "31456924180",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-27T04:35:07Z",
-          "detail": "refs/heads/early-medieval-results"
-        }
-      ]
-    },
-    {
-      "repo": "thejesh23/pr-agent",
-      "url": "https://github.com/thejesh23/pr-agent",
-      "score": 1,
-      "actors": [
-        "thejesh23"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-27T14:09:55Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "31497626295",
-          "actor": "thejesh23",
-          "repo": "thejesh23/pr-agent",
-          "type": "push",
-          "at": "2026-12-27T14:09:55Z",
-          "detail": "refs/heads/fix/risk-nested-config-defaults"
-        }
-      ]
-    },
-    {
-      "repo": "thejesh23/awesome-llm-apps",
-      "url": "https://github.com/thejesh23/awesome-llm-apps",
-      "score": 1,
-      "actors": [
-        "thejesh23"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-27T12:35:49Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "31516246900",
-          "actor": "thejesh23",
-          "repo": "thejesh23/awesome-llm-apps",
-          "type": "push",
-          "at": "2026-12-27T12:35:49Z",
-          "detail": "refs/heads/fix/custom-tracing-add-event"
-        }
-      ]
-    },
-    {
-      "repo": "DeanChensj/sv-life-reboot",
-      "url": "https://github.com/DeanChensj/sv-life-reboot",
-      "score": 1,
-      "actors": [
-        "DeanChensj"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-27T10:08:45Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "31532186779",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/sv-life-reboot",
-          "type": "push",
-          "at": "2026-12-27T10:08:45Z",
-          "detail": "refs/heads/main"
-        }
-      ]
-    },
-    {
-      "repo": "DeanChensj/jiangshan-map",
-      "url": "https://github.com/DeanChensj/jiangshan-map",
-      "score": 1,
-      "actors": [
-        "DeanChensj"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-27T09:43:32Z",
-      "event_count": 2,
-      "evidence": [
-        {
-          "id": "31463508932",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-27T09:43:32Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "31484973594",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-27T08:34:22Z",
-          "detail": "refs/heads/main"
         }
       ]
     }

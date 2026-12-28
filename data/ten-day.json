@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T02:52:03.070813Z",
+  "generated_at": "2026-12-28T21:32:45.672245Z",
   "user": "wanglu2016",
   "following_count": 12,
   "successful_count": 12,
@@ -11,9 +11,9 @@
     "thejesh23"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-18T02:52:03.070813Z",
+  "window_start": "2026-12-18T21:32:45.672245Z",
   "days": 10,
-  "candidate_count": 131,
+  "candidate_count": 128,
   "candidates": [
     {
       "repo": "thejesh23/sigdrift",
@@ -176,6 +176,37 @@
       ]
     },
     {
+      "repo": "formal-math-library/quantum-topology",
+      "url": "https://github.com/formal-math-library/quantum-topology",
+      "score": 5,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "fork",
+        "star"
+      ],
+      "last_activity": "2026-12-28T14:33:09Z",
+      "event_count": 2,
+      "evidence": [
+        {
+          "id": "25177194343",
+          "actor": "alreadydone",
+          "repo": "formal-math-library/quantum-topology",
+          "type": "fork",
+          "at": "2026-12-28T14:33:09Z",
+          "detail": "alreadydone/quantum-topology"
+        },
+        {
+          "id": "24682846432",
+          "actor": "alreadydone",
+          "repo": "formal-math-library/quantum-topology",
+          "type": "star",
+          "at": "2026-12-24T04:26:03Z"
+        }
+      ]
+    },
+    {
       "repo": "thejesh23/freefall",
       "url": "https://github.com/thejesh23/freefall",
       "score": 5,
@@ -226,6 +257,50 @@
           "repo": "alonamit1729/fusible-numbers",
           "type": "star",
           "at": "2026-12-19T09:00:29Z"
+        }
+      ]
+    },
+    {
+      "repo": "lana-agents/iut",
+      "url": "https://github.com/lana-agents/iut",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-28T17:56:13Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25200100278",
+          "actor": "alreadydone",
+          "repo": "lana-agents/iut",
+          "type": "star",
+          "at": "2026-12-28T17:56:13Z"
+        }
+      ]
+    },
+    {
+      "repo": "AnabLab/section-conjecture",
+      "url": "https://github.com/AnabLab/section-conjecture",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-28T14:00:52Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25173535947",
+          "actor": "alreadydone",
+          "repo": "AnabLab/section-conjecture",
+          "type": "star",
+          "at": "2026-12-28T14:00:52Z"
         }
       ]
     },
@@ -292,28 +367,6 @@
           "repo": "1337isnot1337/bsd-further",
           "type": "star",
           "at": "2026-12-24T13:21:31Z"
-        }
-      ]
-    },
-    {
-      "repo": "formal-math-library/quantum-topology",
-      "url": "https://github.com/formal-math-library/quantum-topology",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-24T04:26:03Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24682846432",
-          "actor": "alreadydone",
-          "repo": "formal-math-library/quantum-topology",
-          "type": "star",
-          "at": "2026-12-24T04:26:03Z"
         }
       ]
     },
@@ -644,50 +697,6 @@
           "repo": "guanyangwang/rattle-kernels",
           "type": "star",
           "at": "2026-12-19T18:03:35Z"
-        }
-      ]
-    },
-    {
-      "repo": "emberian/swarmholler",
-      "url": "https://github.com/emberian/swarmholler",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T17:47:10Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24091657467",
-          "actor": "alreadydone",
-          "repo": "emberian/swarmholler",
-          "type": "star",
-          "at": "2026-12-19T17:47:10Z"
-        }
-      ]
-    },
-    {
-      "repo": "anig1scur/tocify",
-      "url": "https://github.com/anig1scur/tocify",
-      "score": 4,
-      "actors": [
-        "Evostructs"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T17:22:39Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24090193410",
-          "actor": "Evostructs",
-          "repo": "anig1scur/tocify",
-          "type": "star",
-          "at": "2026-12-19T17:22:39Z"
         }
       ]
     }
