@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T17:24:53.379990Z",
+  "generated_at": "2026-12-28T02:52:03.070813Z",
   "user": "wanglu2016",
   "following_count": 12,
   "successful_count": 12,
@@ -11,9 +11,9 @@
     "thejesh23"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-26T17:24:53.379990Z",
+  "window_start": "2026-12-27T02:52:03.070813Z",
   "days": 1,
-  "candidate_count": 6,
+  "candidate_count": 13,
   "candidates": [
     {
       "repo": "thejesh23/freefall",
@@ -35,6 +35,98 @@
           "type": "release",
           "at": "2026-12-27T13:27:58Z",
           "detail": "demo-request-as-written"
+        }
+      ]
+    },
+    {
+      "repo": "fyne-io/fyne",
+      "url": "https://github.com/fyne-io/fyne",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-28T01:02:35Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25104265005",
+          "actor": "thejesh23",
+          "repo": "fyne-io/fyne",
+          "type": "fork",
+          "at": "2026-12-28T01:02:35Z",
+          "detail": "thejesh23/fyne"
+        }
+      ]
+    },
+    {
+      "repo": "lucide-icons/lucide",
+      "url": "https://github.com/lucide-icons/lucide",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-28T00:52:01Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25103498349",
+          "actor": "thejesh23",
+          "repo": "lucide-icons/lucide",
+          "type": "fork",
+          "at": "2026-12-28T00:52:01Z",
+          "detail": "thejesh23/lucide"
+        }
+      ]
+    },
+    {
+      "repo": "koreader/koreader",
+      "url": "https://github.com/koreader/koreader",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-28T00:35:41Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25102287828",
+          "actor": "thejesh23",
+          "repo": "koreader/koreader",
+          "type": "fork",
+          "at": "2026-12-28T00:35:41Z",
+          "detail": "thejesh23/koreader"
+        }
+      ]
+    },
+    {
+      "repo": "Automattic/mongoose",
+      "url": "https://github.com/Automattic/mongoose",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-28T00:12:51Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25100542536",
+          "actor": "thejesh23",
+          "repo": "Automattic/mongoose",
+          "type": "fork",
+          "at": "2026-12-28T00:12:51Z",
+          "detail": "thejesh23/mongoose"
         }
       ]
     },
@@ -94,9 +186,17 @@
       "types": [
         "push"
       ],
-      "last_activity": "2026-12-27T10:02:39Z",
-      "event_count": 1,
+      "last_activity": "2026-12-27T18:19:14Z",
+      "event_count": 3,
       "evidence": [
+        {
+          "id": "31531370469",
+          "actor": "Trinkle23897",
+          "repo": "sail-sg/envpool",
+          "type": "push",
+          "at": "2026-12-27T18:19:14Z",
+          "detail": "refs/heads/jiayi/vizdoom-heuristics"
+        },
         {
           "id": "31465853012",
           "actor": "Trinkle23897",
@@ -104,6 +204,114 @@
           "type": "push",
           "at": "2026-12-27T10:02:39Z",
           "detail": "refs/heads/jiayi/vizdoom-heuristics"
+        },
+        {
+          "id": "31530484355",
+          "actor": "Trinkle23897",
+          "repo": "sail-sg/envpool",
+          "type": "push",
+          "at": "2026-12-27T09:53:35Z",
+          "detail": "refs/heads/jiayi/vizdoom-heuristics"
+        }
+      ]
+    },
+    {
+      "repo": "dbourdeau/cyphersolver",
+      "url": "https://github.com/dbourdeau/cyphersolver",
+      "score": 1,
+      "actors": [
+        "dbourdeau"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2026-12-27T17:00:40Z",
+      "event_count": 2,
+      "evidence": [
+        {
+          "id": "31520689036",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-27T17:00:40Z",
+          "detail": "refs/heads/writeup-arabe44"
+        },
+        {
+          "id": "31456924180",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-27T04:35:07Z",
+          "detail": "refs/heads/early-medieval-results"
+        }
+      ]
+    },
+    {
+      "repo": "thejesh23/pr-agent",
+      "url": "https://github.com/thejesh23/pr-agent",
+      "score": 1,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2026-12-27T14:09:55Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "31497626295",
+          "actor": "thejesh23",
+          "repo": "thejesh23/pr-agent",
+          "type": "push",
+          "at": "2026-12-27T14:09:55Z",
+          "detail": "refs/heads/fix/risk-nested-config-defaults"
+        }
+      ]
+    },
+    {
+      "repo": "thejesh23/awesome-llm-apps",
+      "url": "https://github.com/thejesh23/awesome-llm-apps",
+      "score": 1,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2026-12-27T12:35:49Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "31516246900",
+          "actor": "thejesh23",
+          "repo": "thejesh23/awesome-llm-apps",
+          "type": "push",
+          "at": "2026-12-27T12:35:49Z",
+          "detail": "refs/heads/fix/custom-tracing-add-event"
+        }
+      ]
+    },
+    {
+      "repo": "DeanChensj/sv-life-reboot",
+      "url": "https://github.com/DeanChensj/sv-life-reboot",
+      "score": 1,
+      "actors": [
+        "DeanChensj"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2026-12-27T10:08:45Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "31532186779",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/sv-life-reboot",
+          "type": "push",
+          "at": "2026-12-27T10:08:45Z",
+          "detail": "refs/heads/main"
         }
       ]
     },
@@ -134,85 +342,6 @@
           "repo": "DeanChensj/jiangshan-map",
           "type": "push",
           "at": "2026-12-27T08:34:22Z",
-          "detail": "refs/heads/main"
-        }
-      ]
-    },
-    {
-      "repo": "dbourdeau/cyphersolver",
-      "url": "https://github.com/dbourdeau/cyphersolver",
-      "score": 1,
-      "actors": [
-        "dbourdeau"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-27T04:35:07Z",
-      "event_count": 9,
-      "evidence": [
-        {
-          "id": "31456924180",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-27T04:35:07Z",
-          "detail": "refs/heads/early-medieval-results"
-        },
-        {
-          "id": "31486008895",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-27T02:34:06Z",
-          "detail": "refs/heads/claude/quirky-archimedes-epvbsk"
-        },
-        {
-          "id": "31474154586",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-27T00:48:03Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "31456828755",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-26T22:15:26Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "31406598352",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-26T21:19:15Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "31400977136",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-26T20:34:54Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "31464521526",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-26T18:26:07Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "31463384069",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-26T18:03:22Z",
           "detail": "refs/heads/main"
         }
       ]

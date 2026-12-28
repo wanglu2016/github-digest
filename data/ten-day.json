@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T17:24:53.379990Z",
+  "generated_at": "2026-12-28T02:52:03.070813Z",
   "user": "wanglu2016",
   "following_count": 12,
   "successful_count": 12,
@@ -11,9 +11,9 @@
     "thejesh23"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-17T17:24:53.379990Z",
+  "window_start": "2026-12-18T02:52:03.070813Z",
   "days": 10,
-  "candidate_count": 129,
+  "candidate_count": 131,
   "candidates": [
     {
       "repo": "thejesh23/sigdrift",
