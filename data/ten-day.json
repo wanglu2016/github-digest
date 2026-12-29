@@ -1,19 +1,17 @@
 {
-  "generated_at": "2026-12-29T04:39:14.253526Z",
+  "generated_at": "2026-12-29T18:54:44.191346Z",
   "user": "wanglu2016",
   "following_count": 12,
   "successful_count": 12,
   "errors": [],
   "possibly_truncated_users": [
     "dbourdeau",
-    "Trinkle23897",
-    "DeanChensj",
-    "thejesh23"
+    "Trinkle23897"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-19T04:39:14.253526Z",
+  "window_start": "2026-12-19T18:54:44.191346Z",
   "days": 10,
-  "candidate_count": 126,
+  "candidate_count": 114,
   "candidates": [
     {
       "repo": "thejesh23/sigdrift",
@@ -27,7 +25,7 @@
         "release"
       ],
       "last_activity": "2026-12-26T02:42:27Z",
-      "event_count": 10,
+      "event_count": 7,
       "evidence": [
         {
           "id": "31439173876",
@@ -84,14 +82,6 @@
           "type": "push",
           "at": "2026-12-25T00:33:32Z",
           "detail": "refs/heads/translations-ci"
-        },
-        {
-          "id": "24053792435",
-          "actor": "thejesh23",
-          "repo": "thejesh23/sigdrift",
-          "type": "release",
-          "at": "2026-12-19T05:53:24Z",
-          "detail": "v1.0.5"
         }
       ]
     },
@@ -107,7 +97,7 @@
         "release"
       ],
       "last_activity": "2026-12-22T01:52:05Z",
-      "event_count": 30,
+      "event_count": 20,
       "evidence": [
         {
           "id": "30988749405",
@@ -176,6 +166,37 @@
       ]
     },
     {
+      "repo": "noobnooc/searchkeep",
+      "url": "https://github.com/noobnooc/searchkeep",
+      "score": 5,
+      "actors": [
+        "bolechen"
+      ],
+      "types": [
+        "fork",
+        "star"
+      ],
+      "last_activity": "2026-12-29T05:35:54Z",
+      "event_count": 2,
+      "evidence": [
+        {
+          "id": "25263360267",
+          "actor": "bolechen",
+          "repo": "noobnooc/searchkeep",
+          "type": "star",
+          "at": "2026-12-29T05:35:54Z"
+        },
+        {
+          "id": "25261146191",
+          "actor": "bolechen",
+          "repo": "noobnooc/searchkeep",
+          "type": "fork",
+          "at": "2026-12-29T05:07:51Z",
+          "detail": "bolechen/searchkeep"
+        }
+      ]
+    },
+    {
       "repo": "formal-math-library/quantum-topology",
       "url": "https://github.com/formal-math-library/quantum-topology",
       "score": 5,
@@ -230,33 +251,46 @@
       ]
     },
     {
-      "repo": "alonamit1729/fusible-numbers",
-      "url": "https://github.com/alonamit1729/fusible-numbers",
-      "score": 5,
+      "repo": "constantterm/gln",
+      "url": "https://github.com/constantterm/gln",
+      "score": 4,
       "actors": [
         "alreadydone"
       ],
       "types": [
-        "fork",
         "star"
       ],
-      "last_activity": "2026-12-19T09:01:00Z",
-      "event_count": 2,
+      "last_activity": "2026-12-29T10:39:36Z",
+      "event_count": 1,
       "evidence": [
         {
-          "id": "24063058134",
+          "id": "25291558209",
           "actor": "alreadydone",
-          "repo": "alonamit1729/fusible-numbers",
-          "type": "fork",
-          "at": "2026-12-19T09:01:00Z",
-          "detail": "alreadydone/fusible-numbers"
-        },
-        {
-          "id": "24063031294",
-          "actor": "alreadydone",
-          "repo": "alonamit1729/fusible-numbers",
+          "repo": "constantterm/gln",
           "type": "star",
-          "at": "2026-12-19T09:00:29Z"
+          "at": "2026-12-29T10:39:36Z"
+        }
+      ]
+    },
+    {
+      "repo": "sheilman77/one_third_two_thirds_formalv2",
+      "url": "https://github.com/sheilman77/one_third_two_thirds_formalv2",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-29T08:47:21Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25280208891",
+          "actor": "alreadydone",
+          "repo": "sheilman77/one_third_two_thirds_formalv2",
+          "type": "star",
+          "at": "2026-12-29T08:47:21Z"
         }
       ]
     },
@@ -653,50 +687,6 @@
           "repo": "the-shop/mitnc",
           "type": "star",
           "at": "2026-12-20T16:12:45Z"
-        }
-      ]
-    },
-    {
-      "repo": "pjscruggs/lean-analysis",
-      "url": "https://github.com/pjscruggs/lean-analysis",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-20T15:35:14Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24158961982",
-          "actor": "alreadydone",
-          "repo": "pjscruggs/lean-analysis",
-          "type": "star",
-          "at": "2026-12-20T15:35:14Z"
-        }
-      ]
-    },
-    {
-      "repo": "omarbakkacha-del/A-Counterexample-to-Yau-s-conjecture-on-bounded-pseudonconvex-homogeneous-domains",
-      "url": "https://github.com/omarbakkacha-del/A-Counterexample-to-Yau-s-conjecture-on-bounded-pseudonconvex-homogeneous-domains",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T18:53:43Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24095534677",
-          "actor": "alreadydone",
-          "repo": "omarbakkacha-del/A-Counterexample-to-Yau-s-conjecture-on-bounded-pseudonconvex-homogeneous-domains",
-          "type": "star",
-          "at": "2026-12-19T18:53:43Z"
         }
       ]
     }
