@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T21:32:45.672245Z",
+  "generated_at": "2026-12-29T04:39:14.253526Z",
   "user": "wanglu2016",
   "following_count": 12,
   "successful_count": 12,
@@ -11,9 +11,9 @@
     "thejesh23"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-18T21:32:45.672245Z",
+  "window_start": "2026-12-19T04:39:14.253526Z",
   "days": 10,
-  "candidate_count": 128,
+  "candidate_count": 126,
   "candidates": [
     {
       "repo": "thejesh23/sigdrift",
@@ -27,7 +27,7 @@
         "release"
       ],
       "last_activity": "2026-12-26T02:42:27Z",
-      "event_count": 12,
+      "event_count": 10,
       "evidence": [
         {
           "id": "31439173876",
@@ -107,7 +107,7 @@
         "release"
       ],
       "last_activity": "2026-12-22T01:52:05Z",
-      "event_count": 32,
+      "event_count": 30,
       "evidence": [
         {
           "id": "30988749405",
@@ -257,6 +257,28 @@
           "repo": "alonamit1729/fusible-numbers",
           "type": "star",
           "at": "2026-12-19T09:00:29Z"
+        }
+      ]
+    },
+    {
+      "repo": "aidenybai/tla-ts",
+      "url": "https://github.com/aidenybai/tla-ts",
+      "score": 4,
+      "actors": [
+        "hax"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-28T21:39:47Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25223818190",
+          "actor": "hax",
+          "repo": "aidenybai/tla-ts",
+          "type": "star",
+          "at": "2026-12-28T21:39:47Z"
         }
       ]
     },
@@ -675,28 +697,6 @@
           "repo": "omarbakkacha-del/A-Counterexample-to-Yau-s-conjecture-on-bounded-pseudonconvex-homogeneous-domains",
           "type": "star",
           "at": "2026-12-19T18:53:43Z"
-        }
-      ]
-    },
-    {
-      "repo": "guanyangwang/rattle-kernels",
-      "url": "https://github.com/guanyangwang/rattle-kernels",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-19T18:03:35Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24092611224",
-          "actor": "alreadydone",
-          "repo": "guanyangwang/rattle-kernels",
-          "type": "star",
-          "at": "2026-12-19T18:03:35Z"
         }
       ]
     }
