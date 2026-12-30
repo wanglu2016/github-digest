@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T03:32:46.778763Z",
+  "generated_at": "2026-12-30T18:29:57.705143Z",
   "user": "wanglu2016",
   "following_count": 12,
   "successful_count": 12,
@@ -10,9 +10,9 @@
     "DeanChensj"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-20T03:32:46.778763Z",
+  "window_start": "2026-12-20T18:29:57.705143Z",
   "days": 10,
-  "candidate_count": 119,
+  "candidate_count": 127,
   "candidates": [
     {
       "repo": "thejesh23/sigdrift",
@@ -98,7 +98,7 @@
         "release"
       ],
       "last_activity": "2026-12-22T01:52:05Z",
-      "event_count": 19,
+      "event_count": 18,
       "evidence": [
         {
           "id": "30988749405",
@@ -279,6 +279,28 @@
           "type": "release",
           "at": "2026-12-27T13:27:58Z",
           "detail": "demo-request-as-written"
+        }
+      ]
+    },
+    {
+      "repo": "dharmamitra/dharmamitra-skills",
+      "url": "https://github.com/dharmamitra/dharmamitra-skills",
+      "score": 4,
+      "actors": [
+        "bolechen"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-30T13:42:49Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25450419668",
+          "actor": "bolechen",
+          "repo": "dharmamitra/dharmamitra-skills",
+          "type": "star",
+          "at": "2026-12-30T13:42:49Z"
         }
       ]
     },
@@ -657,46 +679,25 @@
       ]
     },
     {
-      "repo": "manuelpaulo/awesome-mitnc",
-      "url": "https://github.com/manuelpaulo/awesome-mitnc",
-      "score": 4,
+      "repo": "ytdl-org/youtube-dl",
+      "url": "https://github.com/ytdl-org/youtube-dl",
+      "score": 3,
       "actors": [
-        "alreadydone"
+        "thejesh23"
       ],
       "types": [
-        "star"
+        "fork"
       ],
-      "last_activity": "2026-12-20T16:14:07Z",
+      "last_activity": "2026-12-30T15:49:55Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "24161349383",
-          "actor": "alreadydone",
-          "repo": "manuelpaulo/awesome-mitnc",
-          "type": "star",
-          "at": "2026-12-20T16:14:07Z"
-        }
-      ]
-    },
-    {
-      "repo": "the-shop/mitnc",
-      "url": "https://github.com/the-shop/mitnc",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-20T16:12:45Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24161262695",
-          "actor": "alreadydone",
-          "repo": "the-shop/mitnc",
-          "type": "star",
-          "at": "2026-12-20T16:12:45Z"
+          "id": "25464743896",
+          "actor": "thejesh23",
+          "repo": "ytdl-org/youtube-dl",
+          "type": "fork",
+          "at": "2026-12-30T15:49:55Z",
+          "detail": "thejesh23/youtube-dl"
         }
       ]
     }

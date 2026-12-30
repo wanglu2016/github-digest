@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T03:32:46.778763Z",
+  "generated_at": "2026-12-30T18:29:57.705143Z",
   "user": "wanglu2016",
   "following_count": 12,
   "successful_count": 12,
@@ -10,82 +10,282 @@
     "DeanChensj"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-29T03:32:46.778763Z",
+  "window_start": "2026-12-29T18:29:57.705143Z",
   "days": 1,
-  "candidate_count": 25,
+  "candidate_count": 19,
   "candidates": [
     {
-      "repo": "noobnooc/searchkeep",
-      "url": "https://github.com/noobnooc/searchkeep",
-      "score": 5,
+      "repo": "dharmamitra/dharmamitra-skills",
+      "url": "https://github.com/dharmamitra/dharmamitra-skills",
+      "score": 4,
       "actors": [
         "bolechen"
       ],
       "types": [
-        "fork",
         "star"
       ],
-      "last_activity": "2026-12-29T05:35:54Z",
-      "event_count": 2,
+      "last_activity": "2026-12-30T13:42:49Z",
+      "event_count": 1,
       "evidence": [
         {
-          "id": "25263360267",
+          "id": "25450419668",
           "actor": "bolechen",
-          "repo": "noobnooc/searchkeep",
+          "repo": "dharmamitra/dharmamitra-skills",
           "type": "star",
-          "at": "2026-12-29T05:35:54Z"
-        },
+          "at": "2026-12-30T13:42:49Z"
+        }
+      ]
+    },
+    {
+      "repo": "ytdl-org/youtube-dl",
+      "url": "https://github.com/ytdl-org/youtube-dl",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-30T15:49:55Z",
+      "event_count": 1,
+      "evidence": [
         {
-          "id": "25261146191",
-          "actor": "bolechen",
-          "repo": "noobnooc/searchkeep",
+          "id": "25464743896",
+          "actor": "thejesh23",
+          "repo": "ytdl-org/youtube-dl",
           "type": "fork",
-          "at": "2026-12-29T05:07:51Z",
-          "detail": "bolechen/searchkeep"
+          "at": "2026-12-30T15:49:55Z",
+          "detail": "thejesh23/youtube-dl"
         }
       ]
     },
     {
-      "repo": "constantterm/gln",
-      "url": "https://github.com/constantterm/gln",
-      "score": 4,
+      "repo": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "score": 3,
       "actors": [
-        "alreadydone"
+        "thejesh23"
       ],
       "types": [
-        "star"
+        "fork"
       ],
-      "last_activity": "2026-12-29T10:39:36Z",
+      "last_activity": "2026-12-30T15:40:43Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "25291558209",
-          "actor": "alreadydone",
-          "repo": "constantterm/gln",
-          "type": "star",
-          "at": "2026-12-29T10:39:36Z"
+          "id": "25463699705",
+          "actor": "thejesh23",
+          "repo": "Panniantong/Agent-Reach",
+          "type": "fork",
+          "at": "2026-12-30T15:40:43Z",
+          "detail": "thejesh23/Agent-Reach"
         }
       ]
     },
     {
-      "repo": "sheilman77/one_third_two_thirds_formalv2",
-      "url": "https://github.com/sheilman77/one_third_two_thirds_formalv2",
-      "score": 4,
+      "repo": "excalidraw/excalidraw",
+      "url": "https://github.com/excalidraw/excalidraw",
+      "score": 3,
       "actors": [
-        "alreadydone"
+        "thejesh23"
       ],
       "types": [
-        "star"
+        "fork"
       ],
-      "last_activity": "2026-12-29T08:47:21Z",
+      "last_activity": "2026-12-30T14:40:21Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "25280208891",
-          "actor": "alreadydone",
-          "repo": "sheilman77/one_third_two_thirds_formalv2",
-          "type": "star",
-          "at": "2026-12-29T08:47:21Z"
+          "id": "25456815481",
+          "actor": "thejesh23",
+          "repo": "excalidraw/excalidraw",
+          "type": "fork",
+          "at": "2026-12-30T14:40:21Z",
+          "detail": "thejesh23/excalidraw"
+        }
+      ]
+    },
+    {
+      "repo": "krahets/hello-algo",
+      "url": "https://github.com/krahets/hello-algo",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-30T14:38:41Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25456628279",
+          "actor": "thejesh23",
+          "repo": "krahets/hello-algo",
+          "type": "fork",
+          "at": "2026-12-30T14:38:41Z",
+          "detail": "thejesh23/hello-algo"
+        }
+      ]
+    },
+    {
+      "repo": "iptv-org/iptv",
+      "url": "https://github.com/iptv-org/iptv",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-30T14:31:32Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25455818086",
+          "actor": "thejesh23",
+          "repo": "iptv-org/iptv",
+          "type": "fork",
+          "at": "2026-12-30T14:31:32Z",
+          "detail": "thejesh23/iptv"
+        }
+      ]
+    },
+    {
+      "repo": "harry0703/MoneyPrinterTurbo",
+      "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-30T14:30:27Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25455694756",
+          "actor": "thejesh23",
+          "repo": "harry0703/MoneyPrinterTurbo",
+          "type": "fork",
+          "at": "2026-12-30T14:30:27Z",
+          "detail": "thejesh23/MoneyPrinterTurbo"
+        }
+      ]
+    },
+    {
+      "repo": "thedotmack/claude-mem",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-30T14:30:14Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25455679496",
+          "actor": "thejesh23",
+          "repo": "thedotmack/claude-mem",
+          "type": "fork",
+          "at": "2026-12-30T14:30:14Z",
+          "detail": "thejesh23/claude-mem"
+        }
+      ]
+    },
+    {
+      "repo": "Snailclimb/JavaGuide",
+      "url": "https://github.com/Snailclimb/JavaGuide",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-30T13:43:42Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25450520207",
+          "actor": "thejesh23",
+          "repo": "Snailclimb/JavaGuide",
+          "type": "fork",
+          "at": "2026-12-30T13:43:42Z",
+          "detail": "thejesh23/JavaGuide"
+        }
+      ]
+    },
+    {
+      "repo": "ruanyf/weekly",
+      "url": "https://github.com/ruanyf/weekly",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-30T13:42:47Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25450421424",
+          "actor": "thejesh23",
+          "repo": "ruanyf/weekly",
+          "type": "fork",
+          "at": "2026-12-30T13:42:47Z",
+          "detail": "thejesh23/weekly"
+        }
+      ]
+    },
+    {
+      "repo": "Genymobile/scrcpy",
+      "url": "https://github.com/Genymobile/scrcpy",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-30T13:23:01Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25448294251",
+          "actor": "thejesh23",
+          "repo": "Genymobile/scrcpy",
+          "type": "fork",
+          "at": "2026-12-30T13:23:01Z",
+          "detail": "thejesh23/scrcpy"
+        }
+      ]
+    },
+    {
+      "repo": "garrytan/gstack",
+      "url": "https://github.com/garrytan/gstack",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-30T08:52:01Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25421111064",
+          "actor": "thejesh23",
+          "repo": "garrytan/gstack",
+          "type": "fork",
+          "at": "2026-12-30T08:52:01Z",
+          "detail": "thejesh23/gstack"
         }
       ]
     },
@@ -113,209 +313,48 @@
       ]
     },
     {
-      "repo": "RxinnotRstar/Rxinns-video-museum",
-      "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
-      "score": 3,
+      "repo": "DeanChensj/DeanChensj",
+      "url": "https://github.com/DeanChensj/DeanChensj",
+      "score": 1,
       "actors": [
-        "thejesh23"
+        "DeanChensj"
       ],
       "types": [
-        "fork"
+        "push"
       ],
-      "last_activity": "2026-12-29T08:31:54Z",
+      "last_activity": "2026-12-30T09:59:06Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "25278725629",
-          "actor": "thejesh23",
-          "repo": "RxinnotRstar/Rxinns-video-museum",
-          "type": "fork",
-          "at": "2026-12-29T08:31:54Z",
-          "detail": "thejesh23/Rxinns-video-museum"
+          "id": "31828367437",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/DeanChensj",
+          "type": "push",
+          "at": "2026-12-30T09:59:06Z",
+          "detail": "refs/heads/main"
         }
       ]
     },
     {
-      "repo": "Ray-lea/Argus",
-      "url": "https://github.com/Ray-lea/Argus",
-      "score": 3,
+      "repo": "alreadydone/section-conjecture",
+      "url": "https://github.com/alreadydone/section-conjecture",
+      "score": 1,
       "actors": [
-        "thejesh23"
+        "alreadydone"
       ],
       "types": [
-        "fork"
+        "push"
       ],
-      "last_activity": "2026-12-29T08:24:27Z",
+      "last_activity": "2026-12-30T03:46:34Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "25278018284",
-          "actor": "thejesh23",
-          "repo": "Ray-lea/Argus",
-          "type": "fork",
-          "at": "2026-12-29T08:24:27Z",
-          "detail": "thejesh23/Argus"
-        }
-      ]
-    },
-    {
-      "repo": "pingdotgg/t3code",
-      "url": "https://github.com/pingdotgg/t3code",
-      "score": 3,
-      "actors": [
-        "thejesh23"
-      ],
-      "types": [
-        "fork"
-      ],
-      "last_activity": "2026-12-29T08:03:16Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "25276026760",
-          "actor": "thejesh23",
-          "repo": "pingdotgg/t3code",
-          "type": "fork",
-          "at": "2026-12-29T08:03:16Z",
-          "detail": "thejesh23/t3code"
-        }
-      ]
-    },
-    {
-      "repo": "stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
-      "score": 3,
-      "actors": [
-        "thejesh23"
-      ],
-      "types": [
-        "fork"
-      ],
-      "last_activity": "2026-12-29T07:33:11Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "25273431450",
-          "actor": "thejesh23",
-          "repo": "stablyai/orca",
-          "type": "fork",
-          "at": "2026-12-29T07:33:11Z",
-          "detail": "thejesh23/orca"
-        }
-      ]
-    },
-    {
-      "repo": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "score": 3,
-      "actors": [
-        "thejesh23"
-      ],
-      "types": [
-        "fork"
-      ],
-      "last_activity": "2026-12-29T07:22:16Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "25272271221",
-          "actor": "thejesh23",
-          "repo": "kalil0321/reverse-api-engineer",
-          "type": "fork",
-          "at": "2026-12-29T07:22:16Z",
-          "detail": "thejesh23/reverse-api-engineer"
-        }
-      ]
-    },
-    {
-      "repo": "fursonek/smooth",
-      "url": "https://github.com/fursonek/smooth",
-      "score": 3,
-      "actors": [
-        "thejesh23"
-      ],
-      "types": [
-        "fork"
-      ],
-      "last_activity": "2026-12-29T07:03:20Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "25270573689",
-          "actor": "thejesh23",
-          "repo": "fursonek/smooth",
-          "type": "fork",
-          "at": "2026-12-29T07:03:20Z",
-          "detail": "thejesh23/smooth"
-        }
-      ]
-    },
-    {
-      "repo": "Leonxlnx/cinetic",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "score": 3,
-      "actors": [
-        "thejesh23"
-      ],
-      "types": [
-        "fork"
-      ],
-      "last_activity": "2026-12-29T07:00:27Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "25270323466",
-          "actor": "thejesh23",
-          "repo": "Leonxlnx/cinetic",
-          "type": "fork",
-          "at": "2026-12-29T07:00:27Z",
-          "detail": "thejesh23/cinetic"
-        }
-      ]
-    },
-    {
-      "repo": "twobirdsfly/Hentai-Park",
-      "url": "https://github.com/twobirdsfly/Hentai-Park",
-      "score": 3,
-      "actors": [
-        "thejesh23"
-      ],
-      "types": [
-        "fork"
-      ],
-      "last_activity": "2026-12-29T06:56:10Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "25269965003",
-          "actor": "thejesh23",
-          "repo": "twobirdsfly/Hentai-Park",
-          "type": "fork",
-          "at": "2026-12-29T06:56:10Z",
-          "detail": "thejesh23/Hentai-Park"
-        }
-      ]
-    },
-    {
-      "repo": "gelenmedya/rustyfiles",
-      "url": "https://github.com/gelenmedya/rustyfiles",
-      "score": 3,
-      "actors": [
-        "thejesh23"
-      ],
-      "types": [
-        "fork"
-      ],
-      "last_activity": "2026-12-29T06:49:31Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "25269397030",
-          "actor": "thejesh23",
-          "repo": "gelenmedya/rustyfiles",
-          "type": "fork",
-          "at": "2026-12-29T06:49:31Z",
-          "detail": "thejesh23/rustyfiles"
+          "id": "31808781872",
+          "actor": "alreadydone",
+          "repo": "alreadydone/section-conjecture",
+          "type": "push",
+          "at": "2026-12-30T03:46:34Z",
+          "detail": "refs/heads/bridge-modsh-stacks"
         }
       ]
     },
@@ -330,7 +369,7 @@
         "push"
       ],
       "last_activity": "2026-12-30T01:23:34Z",
-      "event_count": 23,
+      "event_count": 2,
       "evidence": [
         {
           "id": "31754959677",
@@ -347,54 +386,29 @@
           "type": "push",
           "at": "2026-12-29T18:40:54Z",
           "detail": "refs/heads/writeup-arabe44"
-        },
+        }
+      ]
+    },
+    {
+      "repo": "sail-sg/envpool",
+      "url": "https://github.com/sail-sg/envpool",
+      "score": 1,
+      "actors": [
+        "Trinkle23897"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2026-12-30T00:28:59Z",
+      "event_count": 1,
+      "evidence": [
         {
-          "id": "31759410860",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
+          "id": "31814399398",
+          "actor": "Trinkle23897",
+          "repo": "sail-sg/envpool",
           "type": "push",
-          "at": "2026-12-29T18:09:16Z",
-          "detail": "refs/heads/writeup-arabe44"
-        },
-        {
-          "id": "31732134161",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-29T18:04:00Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "31730423039",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-29T16:46:22Z",
-          "detail": "refs/heads/musayyar1200"
-        },
-        {
-          "id": "31716427105",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-29T16:22:43Z",
-          "detail": "refs/heads/writeup-arabe44"
-        },
-        {
-          "id": "31723386818",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-29T16:03:09Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "31704016725",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-29T15:00:02Z",
-          "detail": "refs/heads/musayyar1200"
+          "at": "2026-12-30T00:28:59Z",
+          "detail": "refs/heads/jiayi/vizdoom-heuristics"
         }
       ]
     },
@@ -431,9 +445,17 @@
       "types": [
         "push"
       ],
-      "last_activity": "2026-12-29T19:30:18Z",
-      "event_count": 3,
+      "last_activity": "2026-12-29T19:34:32Z",
+      "event_count": 4,
       "evidence": [
+        {
+          "id": "31818175484",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-29T19:34:32Z",
+          "detail": "refs/heads/main"
+        },
         {
           "id": "31754331598",
           "actor": "DeanChensj",
@@ -443,242 +465,19 @@
           "detail": "refs/heads/fix/batch3a-high-roi-polygons-early"
         },
         {
+          "id": "31814770218",
+          "actor": "DeanChensj",
+          "repo": "DeanChensj/jiangshan-map",
+          "type": "push",
+          "at": "2026-12-29T19:11:49Z",
+          "detail": "refs/heads/main"
+        },
+        {
           "id": "31750938741",
           "actor": "DeanChensj",
           "repo": "DeanChensj/jiangshan-map",
           "type": "push",
           "at": "2026-12-29T19:04:12Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "31735597903",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-29T06:59:41Z",
-          "detail": "refs/heads/main"
-        }
-      ]
-    },
-    {
-      "repo": "thejesh23/hyperframes",
-      "url": "https://github.com/thejesh23/hyperframes",
-      "score": 1,
-      "actors": [
-        "thejesh23"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-29T10:37:09Z",
-      "event_count": 2,
-      "evidence": [
-        {
-          "id": "31758721705",
-          "actor": "thejesh23",
-          "repo": "thejesh23/hyperframes",
-          "type": "push",
-          "at": "2026-12-29T10:37:09Z",
-          "detail": "refs/heads/fix/r2hf-lint-skip-comments"
-        },
-        {
-          "id": "31756053622",
-          "actor": "thejesh23",
-          "repo": "thejesh23/hyperframes",
-          "type": "push",
-          "at": "2026-12-29T09:28:26Z",
-          "detail": "refs/heads/fix/r2hf-lint-skip-comments"
-        }
-      ]
-    },
-    {
-      "repo": "thejesh23/agent-browser",
-      "url": "https://github.com/thejesh23/agent-browser",
-      "score": 1,
-      "actors": [
-        "thejesh23"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-29T09:28:33Z",
-      "event_count": 2,
-      "evidence": [
-        {
-          "id": "31752739591",
-          "actor": "thejesh23",
-          "repo": "thejesh23/agent-browser",
-          "type": "push",
-          "at": "2026-12-29T09:28:33Z",
-          "detail": "refs/heads/docs/eve-default-session"
-        },
-        {
-          "id": "31752707717",
-          "actor": "thejesh23",
-          "repo": "thejesh23/agent-browser",
-          "type": "push",
-          "at": "2026-12-29T09:28:20Z",
-          "detail": "refs/heads/fix/sandbox-json-before-end-of-options"
-        }
-      ]
-    },
-    {
-      "repo": "thejesh23/kilocode",
-      "url": "https://github.com/thejesh23/kilocode",
-      "score": 1,
-      "actors": [
-        "thejesh23"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-29T09:28:31Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "31752735607",
-          "actor": "thejesh23",
-          "repo": "thejesh23/kilocode",
-          "type": "push",
-          "at": "2026-12-29T09:28:31Z",
-          "detail": "refs/heads/fix/commit-message-quoted-paths"
-        }
-      ]
-    },
-    {
-      "repo": "thejesh23/guardrails",
-      "url": "https://github.com/thejesh23/guardrails",
-      "score": 1,
-      "actors": [
-        "thejesh23"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-29T09:28:14Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "31756030116",
-          "actor": "thejesh23",
-          "repo": "thejesh23/guardrails",
-          "type": "push",
-          "at": "2026-12-29T09:28:14Z",
-          "detail": "refs/heads/fix/litellm-empty-response-error"
-        }
-      ]
-    },
-    {
-      "repo": "thejesh23/awesome-llm-apps",
-      "url": "https://github.com/thejesh23/awesome-llm-apps",
-      "score": 1,
-      "actors": [
-        "thejesh23"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-29T09:27:45Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "31746832309",
-          "actor": "thejesh23",
-          "repo": "thejesh23/awesome-llm-apps",
-          "type": "push",
-          "at": "2026-12-29T09:27:45Z",
-          "detail": "refs/heads/fix/excaliflow-label-over-id"
-        }
-      ]
-    },
-    {
-      "repo": "thejesh23/FastGPT",
-      "url": "https://github.com/thejesh23/FastGPT",
-      "score": 1,
-      "actors": [
-        "thejesh23"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-29T09:18:09Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "31750982369",
-          "actor": "thejesh23",
-          "repo": "thejesh23/FastGPT",
-          "type": "push",
-          "at": "2026-12-29T09:18:09Z",
-          "detail": "refs/heads/fix/marketplace-download-count-race"
-        }
-      ]
-    },
-    {
-      "repo": "thejesh23/reverse-api-engineer",
-      "url": "https://github.com/thejesh23/reverse-api-engineer",
-      "score": 1,
-      "actors": [
-        "thejesh23"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-29T08:44:13Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "31749604848",
-          "actor": "thejesh23",
-          "repo": "thejesh23/reverse-api-engineer",
-          "type": "push",
-          "at": "2026-12-29T08:44:13Z",
-          "detail": "refs/heads/codex-follow-up"
-        }
-      ]
-    },
-    {
-      "repo": "sail-sg/envpool",
-      "url": "https://github.com/sail-sg/envpool",
-      "score": 1,
-      "actors": [
-        "Trinkle23897"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-29T08:21:53Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "31742507926",
-          "actor": "Trinkle23897",
-          "repo": "sail-sg/envpool",
-          "type": "push",
-          "at": "2026-12-29T08:21:53Z",
-          "detail": "refs/heads/jiayi/vizdoom-heuristics"
-        }
-      ]
-    },
-    {
-      "repo": "Trinkle23897/beating-neural-nets",
-      "url": "https://github.com/Trinkle23897/beating-neural-nets",
-      "score": 1,
-      "actors": [
-        "Trinkle23897"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-29T05:22:52Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "31686495752",
-          "actor": "Trinkle23897",
-          "repo": "Trinkle23897/beating-neural-nets",
-          "type": "push",
-          "at": "2026-12-29T05:22:52Z",
           "detail": "refs/heads/main"
         }
       ]
