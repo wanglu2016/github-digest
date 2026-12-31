@@ -1,19 +1,40 @@
 {
-  "generated_at": "2026-12-30T18:29:57.705143Z",
+  "generated_at": "2026-12-31T03:42:33.327211Z",
   "user": "wanglu2016",
   "following_count": 12,
   "successful_count": 12,
   "errors": [],
   "possibly_truncated_users": [
     "dbourdeau",
-    "Trinkle23897",
-    "DeanChensj"
+    "Trinkle23897"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-29T18:29:57.705143Z",
+  "window_start": "2026-12-30T03:42:33.327211Z",
   "days": 1,
   "candidate_count": 19,
   "candidates": [
+    {
+      "repo": "leepokai/Codync",
+      "url": "https://github.com/leepokai/Codync",
+      "score": 4,
+      "actors": [
+        "bolechen"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-30T23:59:54Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25513756752",
+          "actor": "bolechen",
+          "repo": "leepokai/Codync",
+          "type": "star",
+          "at": "2026-12-30T23:59:54Z"
+        }
+      ]
+    },
     {
       "repo": "dharmamitra/dharmamitra-skills",
       "url": "https://github.com/dharmamitra/dharmamitra-skills",
@@ -290,25 +311,127 @@
       ]
     },
     {
-      "repo": "AnabLab/section-conjecture",
-      "url": "https://github.com/AnabLab/section-conjecture",
-      "score": 3,
+      "repo": "dbourdeau/cyphersolver",
+      "url": "https://github.com/dbourdeau/cyphersolver",
+      "score": 1,
       "actors": [
-        "alreadydone"
+        "dbourdeau"
       ],
       "types": [
-        "fork"
+        "push"
       ],
-      "last_activity": "2026-12-30T02:35:05Z",
+      "last_activity": "2026-12-30T20:05:04Z",
+      "event_count": 9,
+      "evidence": [
+        {
+          "id": "31875740893",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-30T20:05:04Z",
+          "detail": "refs/heads/writeup-arabe44"
+        },
+        {
+          "id": "31864314951",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-30T18:51:38Z",
+          "detail": "refs/heads/musayyar1200"
+        },
+        {
+          "id": "31866303886",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-30T16:19:52Z",
+          "detail": "refs/heads/writeup-arabe44"
+        },
+        {
+          "id": "31850455923",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-30T14:38:16Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "31849882384",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-30T14:34:24Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "31839740489",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-30T13:22:13Z",
+          "detail": "refs/heads/writeup-arabe44"
+        },
+        {
+          "id": "31838825276",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-30T13:15:42Z",
+          "detail": "refs/heads/oracle-4941"
+        },
+        {
+          "id": "31863152275",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2026-12-30T06:49:18Z",
+          "detail": "refs/heads/claude/inspiring-darwin-40qdlx"
+        }
+      ]
+    },
+    {
+      "repo": "thejesh23/InvokeAI",
+      "url": "https://github.com/thejesh23/InvokeAI",
+      "score": 1,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2026-12-30T14:57:31Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "25390126519",
-          "actor": "alreadydone",
-          "repo": "AnabLab/section-conjecture",
-          "type": "fork",
-          "at": "2026-12-30T02:35:05Z",
-          "detail": "alreadydone/section-conjecture"
+          "id": "31875418955",
+          "actor": "thejesh23",
+          "repo": "thejesh23/InvokeAI",
+          "type": "push",
+          "at": "2026-12-30T14:57:31Z",
+          "detail": "refs/heads/fix/string-split-negative-stray-bracket"
+        }
+      ]
+    },
+    {
+      "repo": "thejesh23/copilot-for-engineers",
+      "url": "https://github.com/thejesh23/copilot-for-engineers",
+      "score": 1,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2026-12-30T10:00:26Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "31856117561",
+          "actor": "thejesh23",
+          "repo": "thejesh23/copilot-for-engineers",
+          "type": "push",
+          "at": "2026-12-30T10:00:26Z",
+          "detail": "refs/heads/main"
         }
       ]
     },
@@ -336,6 +459,29 @@
       ]
     },
     {
+      "repo": "thejesh23/reverse-api-engineer",
+      "url": "https://github.com/thejesh23/reverse-api-engineer",
+      "score": 1,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2026-12-30T05:43:43Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "31854867618",
+          "actor": "thejesh23",
+          "repo": "thejesh23/reverse-api-engineer",
+          "type": "push",
+          "at": "2026-12-30T05:43:43Z",
+          "detail": "refs/heads/fix/isolation-shared-error-body"
+        }
+      ]
+    },
+    {
       "repo": "alreadydone/section-conjecture",
       "url": "https://github.com/alreadydone/section-conjecture",
       "score": 1,
@@ -355,130 +501,6 @@
           "type": "push",
           "at": "2026-12-30T03:46:34Z",
           "detail": "refs/heads/bridge-modsh-stacks"
-        }
-      ]
-    },
-    {
-      "repo": "dbourdeau/cyphersolver",
-      "url": "https://github.com/dbourdeau/cyphersolver",
-      "score": 1,
-      "actors": [
-        "dbourdeau"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-30T01:23:34Z",
-      "event_count": 2,
-      "evidence": [
-        {
-          "id": "31754959677",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-30T01:23:34Z",
-          "detail": "refs/heads/claude/affectionate-einstein-ddmf3k"
-        },
-        {
-          "id": "31747510146",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-29T18:40:54Z",
-          "detail": "refs/heads/writeup-arabe44"
-        }
-      ]
-    },
-    {
-      "repo": "sail-sg/envpool",
-      "url": "https://github.com/sail-sg/envpool",
-      "score": 1,
-      "actors": [
-        "Trinkle23897"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-30T00:28:59Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "31814399398",
-          "actor": "Trinkle23897",
-          "repo": "sail-sg/envpool",
-          "type": "push",
-          "at": "2026-12-30T00:28:59Z",
-          "detail": "refs/heads/jiayi/vizdoom-heuristics"
-        }
-      ]
-    },
-    {
-      "repo": "ssk01/envpool",
-      "url": "https://github.com/ssk01/envpool",
-      "score": 1,
-      "actors": [
-        "Trinkle23897"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-29T19:34:38Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "31755872111",
-          "actor": "Trinkle23897",
-          "repo": "ssk01/envpool",
-          "type": "push",
-          "at": "2026-12-29T19:34:38Z",
-          "detail": "refs/heads/improve-predict-position"
-        }
-      ]
-    },
-    {
-      "repo": "DeanChensj/jiangshan-map",
-      "url": "https://github.com/DeanChensj/jiangshan-map",
-      "score": 1,
-      "actors": [
-        "DeanChensj"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-29T19:34:32Z",
-      "event_count": 4,
-      "evidence": [
-        {
-          "id": "31818175484",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-29T19:34:32Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "31754331598",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-29T19:30:18Z",
-          "detail": "refs/heads/fix/batch3a-high-roi-polygons-early"
-        },
-        {
-          "id": "31814770218",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-29T19:11:49Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "31750938741",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/jiangshan-map",
-          "type": "push",
-          "at": "2026-12-29T19:04:12Z",
-          "detail": "refs/heads/main"
         }
       ]
     }
