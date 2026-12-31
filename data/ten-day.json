@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T03:42:33.327211Z",
+  "generated_at": "2026-12-31T18:51:05.536758Z",
   "user": "wanglu2016",
   "following_count": 12,
   "successful_count": 12,
@@ -9,9 +9,9 @@
     "Trinkle23897"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-21T03:42:33.327211Z",
+  "window_start": "2026-12-21T18:51:05.536758Z",
   "days": 10,
-  "candidate_count": 130,
+  "candidate_count": 178,
   "candidates": [
     {
       "repo": "thejesh23/sigdrift",
@@ -97,7 +97,7 @@
         "release"
       ],
       "last_activity": "2026-12-22T01:52:05Z",
-      "event_count": 6,
+      "event_count": 2,
       "evidence": [
         {
           "id": "30988749405",
@@ -114,38 +114,39 @@
           "type": "release",
           "at": "2026-12-22T01:07:35Z",
           "detail": "v0.3.0"
-        },
+        }
+      ]
+    },
+    {
+      "repo": "ruanyf/weekly",
+      "url": "https://github.com/ruanyf/weekly",
+      "score": 5,
+      "actors": [
+        "ruanyf",
+        "thejesh23"
+      ],
+      "types": [
+        "fork",
+        "push"
+      ],
+      "last_activity": "2026-12-30T13:51:40Z",
+      "event_count": 2,
+      "evidence": [
         {
-          "id": "30855658020",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/review-hub",
+          "id": "31895631354",
+          "actor": "ruanyf",
+          "repo": "ruanyf/weekly",
           "type": "push",
-          "at": "2026-12-21T10:04:25Z",
-          "detail": "refs/heads/main"
+          "at": "2026-12-30T13:51:40Z",
+          "detail": "refs/heads/master"
         },
         {
-          "id": "30851687085",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/review-hub",
-          "type": "push",
-          "at": "2026-12-21T09:14:06Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "30844521108",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/review-hub",
-          "type": "push",
-          "at": "2026-12-21T08:45:04Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "24206654969",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/review-hub",
-          "type": "release",
-          "at": "2026-12-21T04:35:34Z",
-          "detail": "v0.2.0"
+          "id": "25450421424",
+          "actor": "thejesh23",
+          "repo": "ruanyf/weekly",
+          "type": "fork",
+          "at": "2026-12-30T13:42:47Z",
+          "detail": "thejesh23/weekly"
         }
       ]
     },
@@ -262,6 +263,72 @@
           "type": "release",
           "at": "2026-12-27T13:27:58Z",
           "detail": "demo-request-as-written"
+        }
+      ]
+    },
+    {
+      "repo": "rgrluo/anytts-zh",
+      "url": "https://github.com/rgrluo/anytts-zh",
+      "score": 4,
+      "actors": [
+        "hardway"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-31T14:20:30Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25581606603",
+          "actor": "hardway",
+          "repo": "rgrluo/anytts-zh",
+          "type": "star",
+          "at": "2026-12-31T14:20:30Z"
+        }
+      ]
+    },
+    {
+      "repo": "jonschlinkert/word-wrap",
+      "url": "https://github.com/jonschlinkert/word-wrap",
+      "score": 4,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-31T10:49:04Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25563486088",
+          "actor": "thejesh23",
+          "repo": "jonschlinkert/word-wrap",
+          "type": "star",
+          "at": "2026-12-31T10:49:04Z"
+        }
+      ]
+    },
+    {
+      "repo": "hannob/passportcerts",
+      "url": "https://github.com/hannob/passportcerts",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-31T07:43:48Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25548208719",
+          "actor": "alreadydone",
+          "repo": "hannob/passportcerts",
+          "type": "star",
+          "at": "2026-12-31T07:43:48Z"
         }
       ]
     },
@@ -592,94 +659,6 @@
           "repo": "silverdavi/lonely-runner",
           "type": "star",
           "at": "2026-12-22T11:01:15Z"
-        }
-      ]
-    },
-    {
-      "repo": "Vilin97/homotopy-groups-lean",
-      "url": "https://github.com/Vilin97/homotopy-groups-lean",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-21T19:43:12Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24300200840",
-          "actor": "alreadydone",
-          "repo": "Vilin97/homotopy-groups-lean",
-          "type": "star",
-          "at": "2026-12-21T19:43:12Z"
-        }
-      ]
-    },
-    {
-      "repo": "GAIR-NLP/Kervaire126",
-      "url": "https://github.com/GAIR-NLP/Kervaire126",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-21T19:42:46Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24300161433",
-          "actor": "alreadydone",
-          "repo": "GAIR-NLP/Kervaire126",
-          "type": "star",
-          "at": "2026-12-21T19:42:46Z"
-        }
-      ]
-    },
-    {
-      "repo": "AndrewVSutherland2/FLTspeedrun",
-      "url": "https://github.com/AndrewVSutherland2/FLTspeedrun",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-21T15:28:19Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24271307435",
-          "actor": "alreadydone",
-          "repo": "AndrewVSutherland2/FLTspeedrun",
-          "type": "star",
-          "at": "2026-12-21T15:28:19Z"
-        }
-      ]
-    },
-    {
-      "repo": "doctorhetfield-cmd/simpleui.koplugin",
-      "url": "https://github.com/doctorhetfield-cmd/simpleui.koplugin",
-      "score": 4,
-      "actors": [
-        "Evostructs"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-21T14:57:47Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24267542831",
-          "actor": "Evostructs",
-          "repo": "doctorhetfield-cmd/simpleui.koplugin",
-          "type": "star",
-          "at": "2026-12-21T14:57:47Z"
         }
       ]
     }

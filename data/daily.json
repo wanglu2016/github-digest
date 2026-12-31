@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T03:42:33.327211Z",
+  "generated_at": "2026-12-31T18:51:05.536758Z",
   "user": "wanglu2016",
   "following_count": 12,
   "successful_count": 12,
@@ -9,10 +9,76 @@
     "Trinkle23897"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-30T03:42:33.327211Z",
+  "window_start": "2026-12-30T18:51:05.536758Z",
   "days": 1,
-  "candidate_count": 19,
+  "candidate_count": 55,
   "candidates": [
+    {
+      "repo": "rgrluo/anytts-zh",
+      "url": "https://github.com/rgrluo/anytts-zh",
+      "score": 4,
+      "actors": [
+        "hardway"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-31T14:20:30Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25581606603",
+          "actor": "hardway",
+          "repo": "rgrluo/anytts-zh",
+          "type": "star",
+          "at": "2026-12-31T14:20:30Z"
+        }
+      ]
+    },
+    {
+      "repo": "jonschlinkert/word-wrap",
+      "url": "https://github.com/jonschlinkert/word-wrap",
+      "score": 4,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-31T10:49:04Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25563486088",
+          "actor": "thejesh23",
+          "repo": "jonschlinkert/word-wrap",
+          "type": "star",
+          "at": "2026-12-31T10:49:04Z"
+        }
+      ]
+    },
+    {
+      "repo": "hannob/passportcerts",
+      "url": "https://github.com/hannob/passportcerts",
+      "score": 4,
+      "actors": [
+        "alreadydone"
+      ],
+      "types": [
+        "star"
+      ],
+      "last_activity": "2026-12-31T07:43:48Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25548208719",
+          "actor": "alreadydone",
+          "repo": "hannob/passportcerts",
+          "type": "star",
+          "at": "2026-12-31T07:43:48Z"
+        }
+      ]
+    },
     {
       "repo": "leepokai/Codync",
       "url": "https://github.com/leepokai/Codync",
@@ -36,30 +102,8 @@
       ]
     },
     {
-      "repo": "dharmamitra/dharmamitra-skills",
-      "url": "https://github.com/dharmamitra/dharmamitra-skills",
-      "score": 4,
-      "actors": [
-        "bolechen"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-30T13:42:49Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "25450419668",
-          "actor": "bolechen",
-          "repo": "dharmamitra/dharmamitra-skills",
-          "type": "star",
-          "at": "2026-12-30T13:42:49Z"
-        }
-      ]
-    },
-    {
-      "repo": "ytdl-org/youtube-dl",
-      "url": "https://github.com/ytdl-org/youtube-dl",
+      "repo": "angular/angular",
+      "url": "https://github.com/angular/angular",
       "score": 3,
       "actors": [
         "thejesh23"
@@ -67,22 +111,22 @@
       "types": [
         "fork"
       ],
-      "last_activity": "2026-12-30T15:49:55Z",
+      "last_activity": "2026-12-31T15:19:24Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "25464743896",
+          "id": "25586980698",
           "actor": "thejesh23",
-          "repo": "ytdl-org/youtube-dl",
+          "repo": "angular/angular",
           "type": "fork",
-          "at": "2026-12-30T15:49:55Z",
-          "detail": "thejesh23/youtube-dl"
+          "at": "2026-12-31T15:19:24Z",
+          "detail": "thejesh23/angular"
         }
       ]
     },
     {
-      "repo": "Panniantong/Agent-Reach",
-      "url": "https://github.com/Panniantong/Agent-Reach",
+      "repo": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
       "score": 3,
       "actors": [
         "thejesh23"
@@ -90,22 +134,22 @@
       "types": [
         "fork"
       ],
-      "last_activity": "2026-12-30T15:40:43Z",
+      "last_activity": "2026-12-31T15:08:43Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "25463699705",
+          "id": "25586000520",
           "actor": "thejesh23",
-          "repo": "Panniantong/Agent-Reach",
+          "repo": "tt-a1i/archify",
           "type": "fork",
-          "at": "2026-12-30T15:40:43Z",
-          "detail": "thejesh23/Agent-Reach"
+          "at": "2026-12-31T15:08:43Z",
+          "detail": "thejesh23/archify"
         }
       ]
     },
     {
-      "repo": "excalidraw/excalidraw",
-      "url": "https://github.com/excalidraw/excalidraw",
+      "repo": "electron/electron",
+      "url": "https://github.com/electron/electron",
       "score": 3,
       "actors": [
         "thejesh23"
@@ -113,22 +157,22 @@
       "types": [
         "fork"
       ],
-      "last_activity": "2026-12-30T14:40:21Z",
+      "last_activity": "2026-12-31T14:45:18Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "25456815481",
+          "id": "25583857926",
           "actor": "thejesh23",
-          "repo": "excalidraw/excalidraw",
+          "repo": "electron/electron",
           "type": "fork",
-          "at": "2026-12-30T14:40:21Z",
-          "detail": "thejesh23/excalidraw"
+          "at": "2026-12-31T14:45:18Z",
+          "detail": "thejesh23/electron"
         }
       ]
     },
     {
-      "repo": "krahets/hello-algo",
-      "url": "https://github.com/krahets/hello-algo",
+      "repo": "ant-design/ant-design",
+      "url": "https://github.com/ant-design/ant-design",
       "score": 3,
       "actors": [
         "thejesh23"
@@ -136,22 +180,22 @@
       "types": [
         "fork"
       ],
-      "last_activity": "2026-12-30T14:38:41Z",
+      "last_activity": "2026-12-31T12:10:32Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "25456628279",
+          "id": "25570316162",
           "actor": "thejesh23",
-          "repo": "krahets/hello-algo",
+          "repo": "ant-design/ant-design",
           "type": "fork",
-          "at": "2026-12-30T14:38:41Z",
-          "detail": "thejesh23/hello-algo"
+          "at": "2026-12-31T12:10:32Z",
+          "detail": "thejesh23/ant-design"
         }
       ]
     },
     {
-      "repo": "iptv-org/iptv",
-      "url": "https://github.com/iptv-org/iptv",
+      "repo": "louislam/uptime-kuma",
+      "url": "https://github.com/louislam/uptime-kuma",
       "score": 3,
       "actors": [
         "thejesh23"
@@ -159,22 +203,22 @@
       "types": [
         "fork"
       ],
-      "last_activity": "2026-12-30T14:31:32Z",
+      "last_activity": "2026-12-31T12:02:53Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "25455818086",
+          "id": "25569659998",
           "actor": "thejesh23",
-          "repo": "iptv-org/iptv",
+          "repo": "louislam/uptime-kuma",
           "type": "fork",
-          "at": "2026-12-30T14:31:32Z",
-          "detail": "thejesh23/iptv"
+          "at": "2026-12-31T12:02:53Z",
+          "detail": "thejesh23/uptime-kuma"
         }
       ]
     },
     {
-      "repo": "harry0703/MoneyPrinterTurbo",
-      "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+      "repo": "valeriansaliou/sonic",
+      "url": "https://github.com/valeriansaliou/sonic",
       "score": 3,
       "actors": [
         "thejesh23"
@@ -182,22 +226,22 @@
       "types": [
         "fork"
       ],
-      "last_activity": "2026-12-30T14:30:27Z",
+      "last_activity": "2026-12-31T10:45:46Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "25455694756",
+          "id": "25563214927",
           "actor": "thejesh23",
-          "repo": "harry0703/MoneyPrinterTurbo",
+          "repo": "valeriansaliou/sonic",
           "type": "fork",
-          "at": "2026-12-30T14:30:27Z",
-          "detail": "thejesh23/MoneyPrinterTurbo"
+          "at": "2026-12-31T10:45:46Z",
+          "detail": "thejesh23/sonic"
         }
       ]
     },
     {
-      "repo": "thedotmack/claude-mem",
-      "url": "https://github.com/thedotmack/claude-mem",
+      "repo": "iced-rs/iced",
+      "url": "https://github.com/iced-rs/iced",
       "score": 3,
       "actors": [
         "thejesh23"
@@ -205,22 +249,22 @@
       "types": [
         "fork"
       ],
-      "last_activity": "2026-12-30T14:30:14Z",
+      "last_activity": "2026-12-31T10:40:26Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "25455679496",
+          "id": "25562769568",
           "actor": "thejesh23",
-          "repo": "thedotmack/claude-mem",
+          "repo": "iced-rs/iced",
           "type": "fork",
-          "at": "2026-12-30T14:30:14Z",
-          "detail": "thejesh23/claude-mem"
+          "at": "2026-12-31T10:40:26Z",
+          "detail": "thejesh23/iced"
         }
       ]
     },
     {
-      "repo": "Snailclimb/JavaGuide",
-      "url": "https://github.com/Snailclimb/JavaGuide",
+      "repo": "flameshot-org/flameshot",
+      "url": "https://github.com/flameshot-org/flameshot",
       "score": 3,
       "actors": [
         "thejesh23"
@@ -228,22 +272,22 @@
       "types": [
         "fork"
       ],
-      "last_activity": "2026-12-30T13:43:42Z",
+      "last_activity": "2026-12-31T10:35:27Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "25450520207",
+          "id": "25562355964",
           "actor": "thejesh23",
-          "repo": "Snailclimb/JavaGuide",
+          "repo": "flameshot-org/flameshot",
           "type": "fork",
-          "at": "2026-12-30T13:43:42Z",
-          "detail": "thejesh23/JavaGuide"
+          "at": "2026-12-31T10:35:27Z",
+          "detail": "thejesh23/flameshot"
         }
       ]
     },
     {
-      "repo": "ruanyf/weekly",
-      "url": "https://github.com/ruanyf/weekly",
+      "repo": "squidfunk/mkdocs-material",
+      "url": "https://github.com/squidfunk/mkdocs-material",
       "score": 3,
       "actors": [
         "thejesh23"
@@ -251,22 +295,22 @@
       "types": [
         "fork"
       ],
-      "last_activity": "2026-12-30T13:42:47Z",
+      "last_activity": "2026-12-31T10:35:18Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "25450421424",
+          "id": "25562343453",
           "actor": "thejesh23",
-          "repo": "ruanyf/weekly",
+          "repo": "squidfunk/mkdocs-material",
           "type": "fork",
-          "at": "2026-12-30T13:42:47Z",
-          "detail": "thejesh23/weekly"
+          "at": "2026-12-31T10:35:18Z",
+          "detail": "thejesh23/mkdocs-material"
         }
       ]
     },
     {
-      "repo": "Genymobile/scrcpy",
-      "url": "https://github.com/Genymobile/scrcpy",
+      "repo": "leptos-rs/leptos",
+      "url": "https://github.com/leptos-rs/leptos",
       "score": 3,
       "actors": [
         "thejesh23"
@@ -274,22 +318,22 @@
       "types": [
         "fork"
       ],
-      "last_activity": "2026-12-30T13:23:01Z",
+      "last_activity": "2026-12-31T10:32:13Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "25448294251",
+          "id": "25562083633",
           "actor": "thejesh23",
-          "repo": "Genymobile/scrcpy",
+          "repo": "leptos-rs/leptos",
           "type": "fork",
-          "at": "2026-12-30T13:23:01Z",
-          "detail": "thejesh23/scrcpy"
+          "at": "2026-12-31T10:32:13Z",
+          "detail": "thejesh23/leptos"
         }
       ]
     },
     {
-      "repo": "garrytan/gstack",
-      "url": "https://github.com/garrytan/gstack",
+      "repo": "Dao-AILab/flash-attention",
+      "url": "https://github.com/Dao-AILab/flash-attention",
       "score": 3,
       "actors": [
         "thejesh23"
@@ -297,210 +341,246 @@
       "types": [
         "fork"
       ],
-      "last_activity": "2026-12-30T08:52:01Z",
+      "last_activity": "2026-12-31T10:24:48Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "25421111064",
+          "id": "25561462298",
           "actor": "thejesh23",
-          "repo": "garrytan/gstack",
+          "repo": "Dao-AILab/flash-attention",
           "type": "fork",
-          "at": "2026-12-30T08:52:01Z",
-          "detail": "thejesh23/gstack"
+          "at": "2026-12-31T10:24:48Z",
+          "detail": "thejesh23/flash-attention"
         }
       ]
     },
     {
-      "repo": "dbourdeau/cyphersolver",
-      "url": "https://github.com/dbourdeau/cyphersolver",
-      "score": 1,
-      "actors": [
-        "dbourdeau"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-30T20:05:04Z",
-      "event_count": 9,
-      "evidence": [
-        {
-          "id": "31875740893",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-30T20:05:04Z",
-          "detail": "refs/heads/writeup-arabe44"
-        },
-        {
-          "id": "31864314951",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-30T18:51:38Z",
-          "detail": "refs/heads/musayyar1200"
-        },
-        {
-          "id": "31866303886",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-30T16:19:52Z",
-          "detail": "refs/heads/writeup-arabe44"
-        },
-        {
-          "id": "31850455923",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-30T14:38:16Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "31849882384",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-30T14:34:24Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "31839740489",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-30T13:22:13Z",
-          "detail": "refs/heads/writeup-arabe44"
-        },
-        {
-          "id": "31838825276",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-30T13:15:42Z",
-          "detail": "refs/heads/oracle-4941"
-        },
-        {
-          "id": "31863152275",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2026-12-30T06:49:18Z",
-          "detail": "refs/heads/claude/inspiring-darwin-40qdlx"
-        }
-      ]
-    },
-    {
-      "repo": "thejesh23/InvokeAI",
-      "url": "https://github.com/thejesh23/InvokeAI",
-      "score": 1,
+      "repo": "ruby/ruby",
+      "url": "https://github.com/ruby/ruby",
+      "score": 3,
       "actors": [
         "thejesh23"
       ],
       "types": [
-        "push"
+        "fork"
       ],
-      "last_activity": "2026-12-30T14:57:31Z",
+      "last_activity": "2026-12-31T10:24:03Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "31875418955",
+          "id": "25561397760",
           "actor": "thejesh23",
-          "repo": "thejesh23/InvokeAI",
-          "type": "push",
-          "at": "2026-12-30T14:57:31Z",
-          "detail": "refs/heads/fix/string-split-negative-stray-bracket"
+          "repo": "ruby/ruby",
+          "type": "fork",
+          "at": "2026-12-31T10:24:03Z",
+          "detail": "thejesh23/ruby"
         }
       ]
     },
     {
-      "repo": "thejesh23/copilot-for-engineers",
-      "url": "https://github.com/thejesh23/copilot-for-engineers",
-      "score": 1,
+      "repo": "usebruno/bruno",
+      "url": "https://github.com/usebruno/bruno",
+      "score": 3,
       "actors": [
         "thejesh23"
       ],
       "types": [
-        "push"
+        "fork"
       ],
-      "last_activity": "2026-12-30T10:00:26Z",
+      "last_activity": "2026-12-31T10:20:42Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "31856117561",
+          "id": "25561114544",
           "actor": "thejesh23",
-          "repo": "thejesh23/copilot-for-engineers",
-          "type": "push",
-          "at": "2026-12-30T10:00:26Z",
-          "detail": "refs/heads/main"
+          "repo": "usebruno/bruno",
+          "type": "fork",
+          "at": "2026-12-31T10:20:42Z",
+          "detail": "thejesh23/bruno"
         }
       ]
     },
     {
-      "repo": "DeanChensj/DeanChensj",
-      "url": "https://github.com/DeanChensj/DeanChensj",
-      "score": 1,
-      "actors": [
-        "DeanChensj"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2026-12-30T09:59:06Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "31828367437",
-          "actor": "DeanChensj",
-          "repo": "DeanChensj/DeanChensj",
-          "type": "push",
-          "at": "2026-12-30T09:59:06Z",
-          "detail": "refs/heads/main"
-        }
-      ]
-    },
-    {
-      "repo": "thejesh23/reverse-api-engineer",
-      "url": "https://github.com/thejesh23/reverse-api-engineer",
-      "score": 1,
+      "repo": "qishibo/AnotherRedisDesktopManager",
+      "url": "https://github.com/qishibo/AnotherRedisDesktopManager",
+      "score": 3,
       "actors": [
         "thejesh23"
       ],
       "types": [
-        "push"
+        "fork"
       ],
-      "last_activity": "2026-12-30T05:43:43Z",
+      "last_activity": "2026-12-31T10:19:12Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "31854867618",
+          "id": "25560989395",
           "actor": "thejesh23",
-          "repo": "thejesh23/reverse-api-engineer",
-          "type": "push",
-          "at": "2026-12-30T05:43:43Z",
-          "detail": "refs/heads/fix/isolation-shared-error-body"
+          "repo": "qishibo/AnotherRedisDesktopManager",
+          "type": "fork",
+          "at": "2026-12-31T10:19:12Z",
+          "detail": "thejesh23/AnotherRedisDesktopManager"
         }
       ]
     },
     {
-      "repo": "alreadydone/section-conjecture",
-      "url": "https://github.com/alreadydone/section-conjecture",
-      "score": 1,
+      "repo": "Tencent/ncnn",
+      "url": "https://github.com/Tencent/ncnn",
+      "score": 3,
       "actors": [
-        "alreadydone"
+        "thejesh23"
       ],
       "types": [
-        "push"
+        "fork"
       ],
-      "last_activity": "2026-12-30T03:46:34Z",
+      "last_activity": "2026-12-31T10:18:54Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "31808781872",
-          "actor": "alreadydone",
-          "repo": "alreadydone/section-conjecture",
-          "type": "push",
-          "at": "2026-12-30T03:46:34Z",
-          "detail": "refs/heads/bridge-modsh-stacks"
+          "id": "25560964211",
+          "actor": "thejesh23",
+          "repo": "Tencent/ncnn",
+          "type": "fork",
+          "at": "2026-12-31T10:18:54Z",
+          "detail": "thejesh23/ncnn"
+        }
+      ]
+    },
+    {
+      "repo": "RSSNext/Folo",
+      "url": "https://github.com/RSSNext/Folo",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-31T10:15:59Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25560717819",
+          "actor": "thejesh23",
+          "repo": "RSSNext/Folo",
+          "type": "fork",
+          "at": "2026-12-31T10:15:59Z",
+          "detail": "thejesh23/Folo"
+        }
+      ]
+    },
+    {
+      "repo": "tiann/KernelSU",
+      "url": "https://github.com/tiann/KernelSU",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-31T10:13:54Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25560540705",
+          "actor": "thejesh23",
+          "repo": "tiann/KernelSU",
+          "type": "fork",
+          "at": "2026-12-31T10:13:54Z",
+          "detail": "thejesh23/KernelSU"
+        }
+      ]
+    },
+    {
+      "repo": "NaiboWang/EasySpider",
+      "url": "https://github.com/NaiboWang/EasySpider",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-31T10:04:22Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25559721220",
+          "actor": "thejesh23",
+          "repo": "NaiboWang/EasySpider",
+          "type": "fork",
+          "at": "2026-12-31T10:04:22Z",
+          "detail": "thejesh23/EasySpider"
+        }
+      ]
+    },
+    {
+      "repo": "p0deje/Maccy",
+      "url": "https://github.com/p0deje/Maccy",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-31T10:01:58Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25559514974",
+          "actor": "thejesh23",
+          "repo": "p0deje/Maccy",
+          "type": "fork",
+          "at": "2026-12-31T10:01:58Z",
+          "detail": "thejesh23/Maccy"
+        }
+      ]
+    },
+    {
+      "repo": "subframe7536/maple-font",
+      "url": "https://github.com/subframe7536/maple-font",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-31T10:01:54Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25559509658",
+          "actor": "thejesh23",
+          "repo": "subframe7536/maple-font",
+          "type": "fork",
+          "at": "2026-12-31T10:01:54Z",
+          "detail": "thejesh23/maple-font"
+        }
+      ]
+    },
+    {
+      "repo": "chartjs/Chart.js",
+      "url": "https://github.com/chartjs/Chart.js",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-31T10:01:39Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25559489349",
+          "actor": "thejesh23",
+          "repo": "chartjs/Chart.js",
+          "type": "fork",
+          "at": "2026-12-31T10:01:39Z",
+          "detail": "thejesh23/Chart.js"
         }
       ]
     }
