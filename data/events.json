@@ -1,5 +1,53 @@
 [
   {
+    "id": "32079139383",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2027-01-01T15:54:18Z",
+    "detail": "refs/heads/five-writeups-2026-12-31"
+  },
+  {
+    "id": "32068954437",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2027-01-01T14:30:54Z",
+    "detail": "refs/heads/read-bar-75-40"
+  },
+  {
+    "id": "32075957362",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2027-01-01T14:22:54Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "32071422601",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2027-01-01T13:46:11Z",
+    "detail": "refs/heads/writeup-arabe44"
+  },
+  {
+    "id": "32067965014",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2027-01-01T13:16:26Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "32058622892",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2027-01-01T12:59:59Z",
+    "detail": "refs/heads/writeup-arabe44"
+  },
+  {
     "id": "32000278068",
     "actor": "dbourdeau",
     "repo": "dbourdeau/cyphersolver",
@@ -48,6 +96,14 @@
     "detail": "refs/heads/main"
   },
   {
+    "id": "32078738531",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-31T20:54:01Z",
+    "detail": "refs/heads/main"
+  },
+  {
     "id": "31965005051",
     "actor": "DeanChensj",
     "repo": "DeanChensj/jiangshan-map",
@@ -87,6 +143,22 @@
     "at": "2026-12-31T14:20:30Z"
   },
   {
+    "id": "32078376363",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-31T13:37:04Z",
+    "detail": "refs/heads/claude/brave-maxwell-dclid4"
+  },
+  {
+    "id": "32072288606",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-31T12:46:08Z",
+    "detail": "refs/heads/main"
+  },
+  {
     "id": "25570316162",
     "actor": "thejesh23",
     "repo": "ant-design/ant-design",
@@ -101,6 +173,22 @@
     "type": "fork",
     "at": "2026-12-31T12:02:53Z",
     "detail": "thejesh23/uptime-kuma"
+  },
+  {
+    "id": "32059370287",
+    "actor": "thejesh23",
+    "repo": "thejesh23/maple-font",
+    "type": "push",
+    "at": "2026-12-31T11:28:10Z",
+    "detail": "refs/heads/fix/family-name-case"
+  },
+  {
+    "id": "32045755671",
+    "actor": "thejesh23",
+    "repo": "thejesh23/jumpserver",
+    "type": "push",
+    "at": "2026-12-31T11:16:47Z",
+    "detail": "refs/heads/fix/es-commands-missing-daily-index"
   },
   {
     "id": "25563486088",
@@ -262,6 +350,14 @@
     "detail": "thejesh23/spacemacs"
   },
   {
+    "id": "32003608276",
+    "actor": "thejesh23",
+    "repo": "thejesh23/lede",
+    "type": "push",
+    "at": "2026-12-31T09:53:48Z",
+    "detail": "refs/heads/ddns-check"
+  },
+  {
     "id": "25558791295",
     "actor": "thejesh23",
     "repo": "youzan/vant",
@@ -324,6 +420,14 @@
     "type": "fork",
     "at": "2026-12-31T09:35:06Z",
     "detail": "thejesh23/LLMs-from-scratch"
+  },
+  {
+    "id": "32047596713",
+    "actor": "thejesh23",
+    "repo": "thejesh23/lede",
+    "type": "push",
+    "at": "2026-12-31T09:33:18Z",
+    "detail": "refs/heads/ddns-check"
   },
   {
     "id": "25556897056",
@@ -470,6 +574,14 @@
     "detail": "thejesh23/Kingfisher"
   },
   {
+    "id": "32071872594",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-31T07:52:22Z",
+    "detail": "refs/heads/oracle-4941"
+  },
+  {
     "id": "31987623974",
     "actor": "DeanChensj",
     "repo": "DeanChensj/jiangshan-map",
@@ -485,11 +597,35 @@
     "at": "2026-12-31T07:43:48Z"
   },
   {
+    "id": "32015387382",
+    "actor": "DeanChensj",
+    "repo": "DeanChensj/jiangshan-map",
+    "type": "push",
+    "at": "2026-12-31T07:29:14Z",
+    "detail": "refs/heads/fix/tang-dao-coverage"
+  },
+  {
+    "id": "32067001952",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-31T07:11:18Z",
+    "detail": "refs/heads/review-20261231a"
+  },
+  {
     "id": "31959736964",
     "actor": "DeanChensj",
     "repo": "DeanChensj/jiangshan-map",
     "type": "push",
     "at": "2026-12-31T06:39:50Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "32017929274",
+    "actor": "thejesh23",
+    "repo": "thejesh23/git-log-ai",
+    "type": "push",
+    "at": "2026-12-31T05:54:20Z",
     "detail": "refs/heads/main"
   },
   {
@@ -517,6 +653,22 @@
     "detail": "refs/heads/main"
   },
   {
+    "id": "32026837475",
+    "actor": "DeanChensj",
+    "repo": "DeanChensj/jiangshan-map",
+    "type": "push",
+    "at": "2026-12-31T01:17:58Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "32072437018",
+    "actor": "DeanChensj",
+    "repo": "DeanChensj/jiangshan-map",
+    "type": "push",
+    "at": "2026-12-31T01:07:39Z",
+    "detail": "refs/heads/main"
+  },
+  {
     "id": "31917697378",
     "actor": "DeanChensj",
     "repo": "yxjsxy/jiangshan-map",
@@ -539,6 +691,22 @@
     "type": "push",
     "at": "2026-12-31T00:47:19Z",
     "detail": "refs/heads/main"
+  },
+  {
+    "id": "32068391131",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-31T00:35:00Z",
+    "detail": "refs/heads/main"
+  },
+  {
+    "id": "32065007979",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-31T00:08:34Z",
+    "detail": "refs/heads/oracle-4941"
   },
   {
     "id": "25513756752",
@@ -634,6 +802,14 @@
     "type": "push",
     "at": "2026-12-30T18:23:34Z",
     "detail": "refs/heads/main"
+  },
+  {
+    "id": "32055476008",
+    "actor": "dbourdeau",
+    "repo": "dbourdeau/cyphersolver",
+    "type": "push",
+    "at": "2026-12-30T18:06:02Z",
+    "detail": "refs/heads/review-20261230b"
   },
   {
     "id": "31903006716",
@@ -794,6 +970,14 @@
     "type": "fork",
     "at": "2026-12-30T14:30:14Z",
     "detail": "thejesh23/claude-mem"
+  },
+  {
+    "id": "32013355348",
+    "actor": "thejesh23",
+    "repo": "thejesh23/awesome-llm-apps",
+    "type": "push",
+    "at": "2026-12-30T13:57:33Z",
+    "detail": "refs/heads/fix/notary-project-dir"
   },
   {
     "id": "31974356479",
@@ -19302,202 +19486,5 @@
     "type": "push",
     "at": "2026-12-02T19:13:11Z",
     "detail": "refs/heads/main"
-  },
-  {
-    "id": "29088211377",
-    "actor": "DeanChensj",
-    "repo": "DeanChensj/jiangshan-map",
-    "type": "push",
-    "at": "2026-12-02T16:07:23Z",
-    "detail": "refs/heads/main"
-  },
-  {
-    "id": "29037648731",
-    "actor": "DeanChensj",
-    "repo": "DeanChensj/jiangshan-map",
-    "type": "push",
-    "at": "2026-12-02T13:53:38Z",
-    "detail": "refs/heads/main"
-  },
-  {
-    "id": "29033536913",
-    "actor": "ruanyf",
-    "repo": "ruanyf/articles",
-    "type": "push",
-    "at": "2026-12-02T13:17:07Z",
-    "detail": "refs/heads/master"
-  },
-  {
-    "id": "29033219557",
-    "actor": "DeanChensj",
-    "repo": "DeanChensj/jiangshan-map",
-    "type": "push",
-    "at": "2026-12-02T13:14:27Z",
-    "detail": "refs/heads/main"
-  },
-  {
-    "id": "29038191686",
-    "actor": "DeanChensj",
-    "repo": "DeanChensj/jiangshan-map",
-    "type": "push",
-    "at": "2026-12-02T12:59:26Z",
-    "detail": "refs/heads/main"
-  },
-  {
-    "id": "28994969897",
-    "actor": "DeanChensj",
-    "repo": "xr843/jiangshan-map",
-    "type": "push",
-    "at": "2026-12-02T12:51:08Z",
-    "detail": "refs/heads/data/buddhist-northern-wei"
-  },
-  {
-    "id": "29051971481",
-    "actor": "DeanChensj",
-    "repo": "xr843/jiangshan-map",
-    "type": "push",
-    "at": "2026-12-02T12:47:59Z",
-    "detail": "refs/heads/data/buddhist-northern-wei"
-  },
-  {
-    "id": "29028661165",
-    "actor": "DeanChensj",
-    "repo": "xr843/jiangshan-map",
-    "type": "push",
-    "at": "2026-12-02T12:44:24Z",
-    "detail": "refs/heads/data/buddhist-northern-wei"
-  },
-  {
-    "id": "29002350250",
-    "actor": "DeanChensj",
-    "repo": "DeanChensj/jiangshan-map",
-    "type": "push",
-    "at": "2026-12-02T12:29:12Z",
-    "detail": "refs/heads/main"
-  },
-  {
-    "id": "29048619731",
-    "actor": "DeanChensj",
-    "repo": "DeanChensj/jiangshan-map",
-    "type": "push",
-    "at": "2026-12-02T12:26:20Z",
-    "detail": "refs/heads/fix/mobile-genealogy-restore"
-  },
-  {
-    "id": "29041547893",
-    "actor": "thejesh23",
-    "repo": "thejesh23/git-log-ai",
-    "type": "push",
-    "at": "2026-12-02T11:35:50Z",
-    "detail": "refs/heads/main"
-  },
-  {
-    "id": "29014771073",
-    "actor": "DeanChensj",
-    "repo": "DeanChensj/jiangshan-map",
-    "type": "push",
-    "at": "2026-12-02T10:57:56Z",
-    "detail": "refs/heads/main"
-  },
-  {
-    "id": "29035397105",
-    "actor": "DeanChensj",
-    "repo": "DeanChensj/jiangshan-map",
-    "type": "push",
-    "at": "2026-12-02T10:47:09Z",
-    "detail": "refs/heads/fix/ming-province-borders"
-  },
-  {
-    "id": "29014499412",
-    "actor": "DeanChensj",
-    "repo": "DeanChensj/jiangshan-map",
-    "type": "push",
-    "at": "2026-12-02T09:47:06Z",
-    "detail": "refs/heads/feat/relic-qingming"
-  },
-  {
-    "id": "28999254709",
-    "actor": "DeanChensj",
-    "repo": "DeanChensj/jiangshan-map",
-    "type": "push",
-    "at": "2026-12-02T09:46:46Z",
-    "detail": "refs/heads/main"
-  },
-  {
-    "id": "29025390758",
-    "actor": "DeanChensj",
-    "repo": "DeanChensj/jiangshan-map",
-    "type": "push",
-    "at": "2026-12-02T09:23:29Z",
-    "detail": "refs/heads/main"
-  },
-  {
-    "id": "21981242228",
-    "actor": "Evostructs",
-    "repo": "google-gemini/demolab",
-    "type": "star",
-    "at": "2026-12-02T09:08:13Z"
-  },
-  {
-    "id": "29008489749",
-    "actor": "DeanChensj",
-    "repo": "DeanChensj/jiangshan-map",
-    "type": "push",
-    "at": "2026-12-02T08:54:33Z",
-    "detail": "refs/heads/main"
-  },
-  {
-    "id": "21978229396",
-    "actor": "zzzs",
-    "repo": "elementalsouls/Claude-BugHunter",
-    "type": "star",
-    "at": "2026-12-02T08:36:52Z"
-  },
-  {
-    "id": "29029208244",
-    "actor": "DeanChensj",
-    "repo": "DeanChensj/jiangshan-map",
-    "type": "push",
-    "at": "2026-12-02T05:42:20Z",
-    "detail": "refs/heads/feat/relic-qingming"
-  },
-  {
-    "id": "29028655661",
-    "actor": "DeanChensj",
-    "repo": "DeanChensj/jiangshan-map",
-    "type": "push",
-    "at": "2026-12-02T05:35:53Z",
-    "detail": "refs/heads/main"
-  },
-  {
-    "id": "28969409889",
-    "actor": "DeanChensj",
-    "repo": "DeanChensj/jiangshan-map",
-    "type": "push",
-    "at": "2026-12-02T05:20:40Z",
-    "detail": "refs/heads/main"
-  },
-  {
-    "id": "21960469189",
-    "actor": "alreadydone",
-    "repo": "SkidanovAlex/leaneval-deepseek",
-    "type": "star",
-    "at": "2026-12-02T05:03:28Z"
-  },
-  {
-    "id": "28966936056",
-    "actor": "DeanChensj",
-    "repo": "DeanChensj/jiangshan-map",
-    "type": "push",
-    "at": "2026-12-02T04:56:14Z",
-    "detail": "refs/heads/main"
-  },
-  {
-    "id": "28978523786",
-    "actor": "ruanyf",
-    "repo": "ruanyf/articles",
-    "type": "push",
-    "at": "2026-12-02T04:16:54Z",
-    "detail": "refs/heads/master"
   }
 ]

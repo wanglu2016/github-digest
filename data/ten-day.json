@@ -1,17 +1,16 @@
 {
-  "generated_at": "2027-01-01T03:49:00.933176Z",
+  "generated_at": "2027-01-01T18:53:33.947570Z",
   "user": "wanglu2016",
   "following_count": 12,
   "successful_count": 12,
   "errors": [],
   "possibly_truncated_users": [
-    "dbourdeau",
     "Trinkle23897"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-22T03:49:00.933176Z",
+  "window_start": "2026-12-22T18:53:33.947570Z",
   "days": 10,
-  "candidate_count": 177,
+  "candidate_count": 174,
   "candidates": [
     {
       "repo": "thejesh23/sigdrift",
@@ -521,116 +520,6 @@
       ]
     },
     {
-      "repo": "JosiahPark/paper-lib-entire-catalog",
-      "url": "https://github.com/JosiahPark/paper-lib-entire-catalog",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-22T15:54:16Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24432662572",
-          "actor": "alreadydone",
-          "repo": "JosiahPark/paper-lib-entire-catalog",
-          "type": "star",
-          "at": "2026-12-22T15:54:16Z"
-        }
-      ]
-    },
-    {
-      "repo": "AxiomMath/AnalyticRankExpDecay",
-      "url": "https://github.com/AxiomMath/AnalyticRankExpDecay",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-22T14:50:24Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24423832633",
-          "actor": "alreadydone",
-          "repo": "AxiomMath/AnalyticRankExpDecay",
-          "type": "star",
-          "at": "2026-12-22T14:50:24Z"
-        }
-      ]
-    },
-    {
-      "repo": "AxiomMath/BCHM",
-      "url": "https://github.com/AxiomMath/BCHM",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-22T14:49:36Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24423727361",
-          "actor": "alreadydone",
-          "repo": "AxiomMath/BCHM",
-          "type": "star",
-          "at": "2026-12-22T14:49:36Z"
-        }
-      ]
-    },
-    {
-      "repo": "b-mehta/OpenAIproofs",
-      "url": "https://github.com/b-mehta/OpenAIproofs",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-22T11:03:12Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24394403601",
-          "actor": "alreadydone",
-          "repo": "b-mehta/OpenAIproofs",
-          "type": "star",
-          "at": "2026-12-22T11:03:12Z"
-        }
-      ]
-    },
-    {
-      "repo": "silverdavi/lonely-runner",
-      "url": "https://github.com/silverdavi/lonely-runner",
-      "score": 4,
-      "actors": [
-        "alreadydone"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-22T11:01:15Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "24394165080",
-          "actor": "alreadydone",
-          "repo": "silverdavi/lonely-runner",
-          "type": "star",
-          "at": "2026-12-22T11:01:15Z"
-        }
-      ]
-    },
-    {
       "repo": "angular/angular",
       "url": "https://github.com/angular/angular",
       "score": 3,
@@ -650,6 +539,121 @@
           "type": "fork",
           "at": "2026-12-31T15:19:24Z",
           "detail": "thejesh23/angular"
+        }
+      ]
+    },
+    {
+      "repo": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-31T15:08:43Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25586000520",
+          "actor": "thejesh23",
+          "repo": "tt-a1i/archify",
+          "type": "fork",
+          "at": "2026-12-31T15:08:43Z",
+          "detail": "thejesh23/archify"
+        }
+      ]
+    },
+    {
+      "repo": "electron/electron",
+      "url": "https://github.com/electron/electron",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-31T14:45:18Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25583857926",
+          "actor": "thejesh23",
+          "repo": "electron/electron",
+          "type": "fork",
+          "at": "2026-12-31T14:45:18Z",
+          "detail": "thejesh23/electron"
+        }
+      ]
+    },
+    {
+      "repo": "ant-design/ant-design",
+      "url": "https://github.com/ant-design/ant-design",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-31T12:10:32Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25570316162",
+          "actor": "thejesh23",
+          "repo": "ant-design/ant-design",
+          "type": "fork",
+          "at": "2026-12-31T12:10:32Z",
+          "detail": "thejesh23/ant-design"
+        }
+      ]
+    },
+    {
+      "repo": "louislam/uptime-kuma",
+      "url": "https://github.com/louislam/uptime-kuma",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-31T12:02:53Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25569659998",
+          "actor": "thejesh23",
+          "repo": "louislam/uptime-kuma",
+          "type": "fork",
+          "at": "2026-12-31T12:02:53Z",
+          "detail": "thejesh23/uptime-kuma"
+        }
+      ]
+    },
+    {
+      "repo": "valeriansaliou/sonic",
+      "url": "https://github.com/valeriansaliou/sonic",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-31T10:45:46Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25563214927",
+          "actor": "thejesh23",
+          "repo": "valeriansaliou/sonic",
+          "type": "fork",
+          "at": "2026-12-31T10:45:46Z",
+          "detail": "thejesh23/sonic"
         }
       ]
     }
