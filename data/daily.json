@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:51:05.536758Z",
+  "generated_at": "2027-01-01T03:49:00.933176Z",
   "user": "wanglu2016",
   "following_count": 12,
   "successful_count": 12,
@@ -9,9 +9,9 @@
     "Trinkle23897"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-30T18:51:05.536758Z",
+  "window_start": "2026-12-31T03:49:00.933176Z",
   "days": 1,
-  "candidate_count": 55,
+  "candidate_count": 56,
   "candidates": [
     {
       "repo": "rgrluo/anytts-zh",
@@ -76,28 +76,6 @@
           "repo": "hannob/passportcerts",
           "type": "star",
           "at": "2026-12-31T07:43:48Z"
-        }
-      ]
-    },
-    {
-      "repo": "leepokai/Codync",
-      "url": "https://github.com/leepokai/Codync",
-      "score": 4,
-      "actors": [
-        "bolechen"
-      ],
-      "types": [
-        "star"
-      ],
-      "last_activity": "2026-12-30T23:59:54Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "25513756752",
-          "actor": "bolechen",
-          "repo": "leepokai/Codync",
-          "type": "star",
-          "at": "2026-12-30T23:59:54Z"
         }
       ]
     },
@@ -581,6 +559,29 @@
           "type": "fork",
           "at": "2026-12-31T10:01:39Z",
           "detail": "thejesh23/Chart.js"
+        }
+      ]
+    },
+    {
+      "repo": "emberjs/ember.js",
+      "url": "https://github.com/emberjs/ember.js",
+      "score": 3,
+      "actors": [
+        "thejesh23"
+      ],
+      "types": [
+        "fork"
+      ],
+      "last_activity": "2026-12-31T10:00:45Z",
+      "event_count": 1,
+      "evidence": [
+        {
+          "id": "25559418575",
+          "actor": "thejesh23",
+          "repo": "emberjs/ember.js",
+          "type": "fork",
+          "at": "2026-12-31T10:00:45Z",
+          "detail": "thejesh23/ember.js"
         }
       ]
     }
