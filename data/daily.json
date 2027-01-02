@@ -1,17 +1,49 @@
 {
-  "generated_at": "2027-01-01T18:53:33.947570Z",
+  "generated_at": "2027-01-02T03:30:43.079185Z",
   "user": "wanglu2016",
   "following_count": 12,
   "successful_count": 12,
   "errors": [],
   "possibly_truncated_users": [
+    "dbourdeau",
     "Trinkle23897"
   ],
   "note": "Public events only; API can lag and caps per-user history. Scores prioritize event types, not project quality.",
-  "window_start": "2026-12-31T18:53:33.947570Z",
+  "window_start": "2027-01-01T03:30:43.079185Z",
   "days": 1,
-  "candidate_count": 3,
+  "candidate_count": 4,
   "candidates": [
+    {
+      "repo": "sail-sg/envpool",
+      "url": "https://github.com/sail-sg/envpool",
+      "score": 1,
+      "actors": [
+        "Trinkle23897"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2027-01-01T21:30:03Z",
+      "event_count": 2,
+      "evidence": [
+        {
+          "id": "32113546617",
+          "actor": "Trinkle23897",
+          "repo": "sail-sg/envpool",
+          "type": "push",
+          "at": "2027-01-01T21:30:03Z",
+          "detail": "refs/heads/jiayi/robotics-time-limits"
+        },
+        {
+          "id": "32113224775",
+          "actor": "Trinkle23897",
+          "repo": "sail-sg/envpool",
+          "type": "push",
+          "at": "2027-01-01T21:27:34Z",
+          "detail": "refs/heads/jiayi/robotics-time-limits"
+        }
+      ]
+    },
     {
       "repo": "dbourdeau/cyphersolver",
       "url": "https://github.com/dbourdeau/cyphersolver",
@@ -22,9 +54,49 @@
       "types": [
         "push"
       ],
-      "last_activity": "2027-01-01T15:54:18Z",
-      "event_count": 12,
+      "last_activity": "2027-01-01T21:03:43Z",
+      "event_count": 13,
       "evidence": [
+        {
+          "id": "32124436329",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2027-01-01T21:03:43Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "32119925118",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2027-01-01T20:23:08Z",
+          "detail": "refs/heads/review-20270101d"
+        },
+        {
+          "id": "32089207884",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2027-01-01T18:28:04Z",
+          "detail": "refs/heads/review-20270101b"
+        },
+        {
+          "id": "32083380474",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2027-01-01T17:45:00Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "32115514498",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2027-01-01T17:26:13Z",
+          "detail": "refs/heads/main"
+        },
         {
           "id": "32079139383",
           "actor": "dbourdeau",
@@ -34,83 +106,20 @@
           "detail": "refs/heads/five-writeups-2026-12-31"
         },
         {
+          "id": "32095407374",
+          "actor": "dbourdeau",
+          "repo": "dbourdeau/cyphersolver",
+          "type": "push",
+          "at": "2027-01-01T15:03:26Z",
+          "detail": "refs/heads/main"
+        },
+        {
           "id": "32068954437",
           "actor": "dbourdeau",
           "repo": "dbourdeau/cyphersolver",
           "type": "push",
           "at": "2027-01-01T14:30:54Z",
           "detail": "refs/heads/read-bar-75-40"
-        },
-        {
-          "id": "32075957362",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2027-01-01T14:22:54Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "32071422601",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2027-01-01T13:46:11Z",
-          "detail": "refs/heads/writeup-arabe44"
-        },
-        {
-          "id": "32067965014",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2027-01-01T13:16:26Z",
-          "detail": "refs/heads/main"
-        },
-        {
-          "id": "32058622892",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2027-01-01T12:59:59Z",
-          "detail": "refs/heads/writeup-arabe44"
-        },
-        {
-          "id": "32000278068",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2027-01-01T02:04:19Z",
-          "detail": "refs/heads/writeup-arabe44"
-        },
-        {
-          "id": "31996920606",
-          "actor": "dbourdeau",
-          "repo": "dbourdeau/cyphersolver",
-          "type": "push",
-          "at": "2027-01-01T01:34:29Z",
-          "detail": "refs/heads/main"
-        }
-      ]
-    },
-    {
-      "repo": "Trinkle23897/beating-neural-nets",
-      "url": "https://github.com/Trinkle23897/beating-neural-nets",
-      "score": 1,
-      "actors": [
-        "Trinkle23897"
-      ],
-      "types": [
-        "push"
-      ],
-      "last_activity": "2027-01-01T00:06:23Z",
-      "event_count": 1,
-      "evidence": [
-        {
-          "id": "31992533929",
-          "actor": "Trinkle23897",
-          "repo": "Trinkle23897/beating-neural-nets",
-          "type": "push",
-          "at": "2027-01-01T00:06:23Z",
-          "detail": "refs/heads/main"
         }
       ]
     },
@@ -124,15 +133,46 @@
       "types": [
         "push"
       ],
-      "last_activity": "2026-12-31T20:14:39Z",
+      "last_activity": "2027-01-01T20:26:35Z",
       "event_count": 1,
       "evidence": [
         {
-          "id": "31965005051",
+          "id": "32112440688",
           "actor": "DeanChensj",
           "repo": "DeanChensj/jiangshan-map",
           "type": "push",
-          "at": "2026-12-31T20:14:39Z",
+          "at": "2027-01-01T20:26:35Z",
+          "detail": "refs/heads/main"
+        }
+      ]
+    },
+    {
+      "repo": "Trinkle23897/learning-beyond-gradients",
+      "url": "https://github.com/Trinkle23897/learning-beyond-gradients",
+      "score": 1,
+      "actors": [
+        "Trinkle23897"
+      ],
+      "types": [
+        "push"
+      ],
+      "last_activity": "2027-01-01T19:37:54Z",
+      "event_count": 2,
+      "evidence": [
+        {
+          "id": "32106519817",
+          "actor": "Trinkle23897",
+          "repo": "Trinkle23897/learning-beyond-gradients",
+          "type": "push",
+          "at": "2027-01-01T19:37:54Z",
+          "detail": "refs/heads/main"
+        },
+        {
+          "id": "32098501686",
+          "actor": "Trinkle23897",
+          "repo": "Trinkle23897/learning-beyond-gradients",
+          "type": "push",
+          "at": "2027-01-01T19:37:02Z",
           "detail": "refs/heads/main"
         }
       ]
